@@ -1,6 +1,6 @@
 import { randomInt, randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
-import { forwardContactSubmission } from "@/lib/contact-submission";
+import { saveAndNotifyContactSubmission } from "@/lib/contact-submission";
 import {
   buildMaturityResult,
   getPublicMaturityQuestions,
@@ -128,7 +128,7 @@ export async function POST(request: Request) {
         throw new Error("The scan summary exceeds the contact message limit.");
       }
 
-      const contact = await forwardContactSubmission(
+      const contact = await saveAndNotifyContactSubmission(
         {
           name: record.name,
           email: record.email,
@@ -385,7 +385,7 @@ async function saveFeedback(
       );
     }
 
-    const contact = await forwardContactSubmission(
+    const contact = await saveAndNotifyContactSubmission(
       {
         name: record.name,
         email: record.email,

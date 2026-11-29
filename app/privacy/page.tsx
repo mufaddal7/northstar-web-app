@@ -29,8 +29,7 @@ export default function PrivacyPage() {
           If you subscribe, we collect your email address, your consent and the
           signup source so we can send occasional Northstar news and insights.
           Newsletter addresses are stored in a private Postgres database hosted
-          through Neon and recorded in our Google Sheets contact-management
-          system. We do not use contact enquiry details for newsletters unless
+          through Neon. We do not use contact enquiry details for newsletters unless
           you separately opt in. You can ask us to remove your address at any
           time by emailing{" "}
           <a
@@ -50,10 +49,9 @@ export default function PrivacyPage() {
           email you a copy of the report, and follow up about your business
           needs. If you send feedback, we store
           the rating and comment with the scan and send them as a separate
-          inquiry under Business modernization scan. Scan details are sent to
-          our contact management service and stored in a private Postgres
-          database hosted through Neon. Do not submit confidential or sensitive
-          business information.
+          inquiry under Business modernization scan. Scan details are stored as
+          text records in a private Postgres database hosted through Neon. Do
+          not submit confidential or sensitive business information.
         </p>
         <h2 className="mt-10 font-display text-2xl">Website analytics</h2>
         <p className="mt-3 leading-7 text-muted">

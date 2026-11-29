@@ -2,7 +2,6 @@ import { neon } from "@neondatabase/serverless";
 import type { NewsletterSource } from "@/lib/newsletter-ui-state";
 
 type NewsletterRow = {
-  google_sheet_synced_at: string | Date | null;
   welcome_email_sent_at: string | Date | null;
 };
 
@@ -30,7 +29,6 @@ async function ensureTable() {
         subscribed_at TIMESTAMPTZ NOT NULL,
         consented_at TIMESTAMPTZ NOT NULL,
         source TEXT NOT NULL,
-        google_sheet_synced_at TIMESTAMPTZ,
         welcome_email_sent_at TIMESTAMPTZ
       )
     `
@@ -80,9 +78,6 @@ export async function registerNewsletterSubscriber({
   if (inserted.length) {
     return {
       alreadySubscribed: false,
-      googleSheetSynced: Boolean(
-        (inserted[0] as NewsletterRow).google_sheet_synced_at,
-      ),
       welcomeEmailSent: Boolean(
         (inserted[0] as NewsletterRow).welcome_email_sent_at,
       ),
@@ -90,7 +85,7 @@ export async function registerNewsletterSubscriber({
   }
 
   const existing = await db`
-    SELECT google_sheet_synced_at, welcome_email_sent_at
+    SELECT welcome_email_sent_at
     FROM newsletter_subscribers
     WHERE email = ${email}
     LIMIT 1
@@ -101,24 +96,10 @@ export async function registerNewsletterSubscriber({
 
   return {
     alreadySubscribed: true,
-    googleSheetSynced: Boolean(
-      (existing[0] as NewsletterRow).google_sheet_synced_at,
-    ),
     welcomeEmailSent: Boolean(
       (existing[0] as NewsletterRow).welcome_email_sent_at,
     ),
   };
-}
-
-export async function markNewsletterGoogleSheetSynced(email: string) {
-  await ensureTable();
-  const rows = await getSql()`
-    UPDATE newsletter_subscribers
-    SET google_sheet_synced_at = NOW()
-    WHERE email = ${email}
-    RETURNING email
-  `;
-  return rows.length > 0;
 }
 
 export async function markNewsletterWelcomeEmailSent(email: string) {

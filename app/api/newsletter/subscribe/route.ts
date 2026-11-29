@@ -1,8 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
-import { forwardContactSubmission } from "@/lib/contact-submission";
 import {
-  markNewsletterGoogleSheetSynced,
   markNewsletterWelcomeEmailSent,
   registerNewsletterSubscriber,
 } from "@/lib/newsletter-store";
@@ -70,44 +68,6 @@ export async function POST(request: Request) {
       consentedAt,
       source,
     });
-
-    if (!subscription.googleSheetSynced) {
-      const description = [
-        "News Letter Subscription",
-        "Northstar website signup.",
-        "Explicit email opt-in recorded.",
-        `Consent time: ${consentedAt}`,
-        `Signup source: ${source}`,
-      ].join("\n");
-      const forwarded = await forwardContactSubmission(
-        {
-          name: "Website newsletter subscriber",
-          email,
-          company: "Website signup",
-          interest: "Something else",
-          challenge: description,
-        },
-        requestId,
-      );
-
-      if (!forwarded.success) {
-        return NextResponse.json(
-          {
-            message:
-              "Your email is saved, but we couldn’t finish adding it to the newsletter list. Please try again.",
-            requestId,
-          },
-          { status: forwarded.status },
-        );
-      }
-
-      const synced = await markNewsletterGoogleSheetSynced(email);
-      if (!synced) {
-        throw new Error(
-          "The newsletter subscription was forwarded but its sync status could not be recorded.",
-        );
-      }
-    }
 
     if (!subscription.welcomeEmailSent) {
       const welcomeEmail = createNewsletterWelcomeEmail(

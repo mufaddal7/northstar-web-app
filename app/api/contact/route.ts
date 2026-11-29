@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { randomUUID } from "node:crypto";
-import { forwardContactSubmission } from "@/lib/contact-submission";
+import { saveAndNotifyContactSubmission } from "@/lib/contact-submission";
 import { sendEmail } from "@/lib/email-service";
 import { createContactAcknowledgementEmail } from "@/lib/emails/contact-acknowledgement";
 
@@ -94,7 +94,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const submission = await forwardContactSubmission(
+    const submission = await saveAndNotifyContactSubmission(
       {
         ...values,
         source:

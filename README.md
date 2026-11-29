@@ -174,8 +174,6 @@ Add the required environment variables.
 Example:
 
 ```env
-GOOGLE_SCRIPT_URL=https://script.google.com/macros/s/AKfycbwfL3Zbrk7oXY-7QjPHj7hBVShAQEPFXA1uS5AbRYdnvVFvUWReaM_-4GTPbbtWFEFP/exec
-GOOGLE_SCRIPT_SECRET=replace-with-your-app-script-secret
 DATABASE_URL=replace-with-database-url
 GOOGLE_OAUTH_CLIENT_ID=replace-with-google-oauth-client-id
 GOOGLE_OAUTH_CLIENT_SECRET=replace-with-google-oauth-client-secret
@@ -185,7 +183,9 @@ EMAIL_REPLY_TO=hello@northstar53.com
 CONTACT_NOTIFICATION_EMAIL=burhanuddin@northstar53.com
 ```
 
-The Gmail API credentials must belong to a Google Cloud OAuth client with the
+Contact inquiries are stored as text records in the private Neon Postgres
+database, and `CONTACT_NOTIFICATION_EMAIL` receives internal contact
+notifications. The Gmail API credentials must belong to a Google Cloud OAuth client with the
 Gmail API enabled. Authorize the `hello@northstar53.com` mailbox with the
 `https://www.googleapis.com/auth/gmail.send` scope and retain its refresh token.
 `EMAIL_FROM` must be that mailbox or a configured Gmail send-as alias. The app
