@@ -16,10 +16,12 @@ export function ContactForm({
   initialInterest = "",
   source = "contact_form",
   submitLabel = "Start the conversation",
+  compact = false,
 }: {
   initialInterest?: string;
   source?: string;
   submitLabel?: string;
+  compact?: boolean;
 }) {
   const formId = useId();
   const pathname = usePathname();
@@ -80,7 +82,7 @@ export function ContactForm({
     }
   }
   return (
-    <form className="space-y-5" onSubmit={submit}>
+    <form className={compact ? "space-y-3.5" : "space-y-5"} onSubmit={submit}>
       <div className="absolute -left-[9999px]" aria-hidden="true">
         <label htmlFor={`${formId}-website`}>Website</label>
         <input
@@ -90,7 +92,7 @@ export function ContactForm({
           autoComplete="off"
         />
       </div>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-2">
         <Field
           id={`${formId}-name`}
           label="Name"
@@ -111,11 +113,12 @@ export function ContactForm({
           label="Company"
           name="company"
           autoComplete="organization"
-          required
+          required={!compact}
+          optional={compact}
         />
       </div>
       <div className="grid gap-2">
-        <label className="text-sm font-semibold" htmlFor={`${formId}-interest`}>What are you looking for?</label>
+        <label className="text-sm font-semibold" htmlFor={`${formId}-interest`}>What would you like help with?</label>
         <select className="min-h-12 w-full rounded-sm border border-border bg-surface px-3 text-foreground outline-none transition focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20" id={`${formId}-interest`} name="interest" required defaultValue={initialInterest}>
           <option value="" disabled>
             Select an option
@@ -133,18 +136,21 @@ export function ContactForm({
         </select>
       </div>
       <div className="grid gap-2">
-        <label className="text-sm font-semibold" htmlFor={`${formId}-challenge`}>Tell us about your challenge</label>
+        <label className="text-sm font-semibold" htmlFor={`${formId}-challenge`}>
+          Tell us about your challenge{compact ? " (optional)" : ""}
+        </label>
         <textarea
-          className="w-full rounded-sm border border-border bg-surface px-3 py-3 text-foreground outline-none transition focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20"
+          className="w-full rounded-sm border border-border bg-surface px-3 py-2.5 text-foreground outline-none transition focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20"
           id={`${formId}-challenge`}
           name="challenge"
-          rows={6}
+          rows={compact ? 3 : 6}
           maxLength={2000}
-          required
+          placeholder={compact ? "A sentence is enough to get started." : undefined}
+          required={!compact}
         />
       </div>
       <button
-        className="inline-flex min-h-12 items-center justify-center rounded-sm bg-brand-gold px-5 py-3 text-sm font-bold text-brand-navy transition-colors hover:bg-brand-gold-light disabled:cursor-wait disabled:opacity-70"
+        className="inline-flex min-h-12 w-full items-center justify-center rounded-sm bg-brand-gold px-5 py-3 text-sm font-bold text-brand-navy transition-colors hover:bg-brand-gold-light disabled:cursor-wait disabled:opacity-70 sm:w-auto"
         type="submit"
         disabled={status === "loading" || status === "success"}
       >
@@ -170,6 +176,7 @@ function Field({
   type = "text",
   autoComplete,
   required,
+  optional = false,
 }: {
   id: string;
   label: string;
@@ -177,10 +184,14 @@ function Field({
   type?: string;
   autoComplete?: string;
   required?: boolean;
+  optional?: boolean;
 }) {
   return (
     <div className="grid gap-2">
-      <label className="text-sm font-semibold" htmlFor={id}>{label}</label>
+      <label className="text-sm font-semibold" htmlFor={id}>
+        {label}
+        {optional ? <span className="ml-1 font-normal text-muted">(optional)</span> : null}
+      </label>
       <input
         className="min-h-12 w-full rounded-sm border border-border bg-surface px-3 text-foreground outline-none transition focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20"
         id={id}

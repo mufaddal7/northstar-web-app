@@ -73,14 +73,16 @@ export function ContactDialog({
           </button>
         </div>
         <div className="p-4 sm:p-8">
-          <p className="mb-6 text-sm leading-6 text-muted" id={descriptionId}>
-            Share a little context. We’ll get back to you and discuss the right
-            next step. There’s no obligation.
+          <p className="mb-5 text-sm leading-6 text-muted" id={descriptionId}>
+            Start with your goal. Name, email and one area of focus are enough;
+            context is welcome but optional.
           </p>
           <ContactForm
+            compact
             initialInterest={initialInterest}
             key={formKey}
             source="inquiry_dialog"
+            submitLabel="Send my inquiry"
           />
         </div>
       </dialog>

@@ -60,7 +60,8 @@ export async function POST(request: Request) {
       ]),
     ) as Record<(typeof fields)[number], string>;
 
-    if (fields.some((field) => !values[field])) {
+    const requiredFields = ["name", "email", "interest"] as const;
+    if (requiredFields.some((field) => !values[field])) {
       return NextResponse.json(
         { message: "Please complete all fields." },
         { status: 400 },

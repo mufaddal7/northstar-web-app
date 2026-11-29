@@ -6,7 +6,8 @@ import { ContactForm } from "@/components/contact-form";
 import { trackEvent } from "@/lib/analytics";
 
 const promptSeenKey = "northstar-inquiry-prompt-seen";
-const scrollThreshold = 0.35;
+const scrollThreshold = 0.5;
+const promptDelay = 30000;
 
 export function InquiryPrompt() {
   const pathname = usePathname();
@@ -33,6 +34,12 @@ export function InquiryPrompt() {
       const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
       if (progress < scrollThreshold) return;
 
+      openPrompt();
+    }
+
+    const delay = window.setTimeout(openPrompt, promptDelay);
+
+    function openPrompt() {
       try {
         window.sessionStorage.setItem(promptSeenKey, "true");
       } catch {
@@ -41,10 +48,14 @@ export function InquiryPrompt() {
       setOpen(true);
       trackEvent("inquiry_prompt_view", { page_path: pathname });
       window.removeEventListener("scroll", handleScroll);
+      window.clearTimeout(delay);
     }
 
     window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      window.clearTimeout(delay);
+    };
   }, [pathname]);
 
   useEffect(() => {
@@ -65,20 +76,20 @@ export function InquiryPrompt() {
     <dialog
       aria-describedby={descriptionId}
       aria-labelledby={titleId}
-      className="m-auto max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-[42rem] overflow-y-auto rounded-sm border border-brand-gold/40 bg-surface p-0 text-foreground shadow-2xl backdrop:bg-brand-navy/75 backdrop:backdrop-blur-sm"
+      className="m-auto max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-[38rem] overflow-y-auto rounded-sm border border-brand-gold/40 bg-surface p-0 text-foreground shadow-2xl backdrop:bg-brand-navy/75 backdrop:backdrop-blur-sm"
       onCancel={close}
       onClick={(event) => {
         if (event.target === event.currentTarget) close();
       }}
       ref={dialogRef}
     >
-      <div className="flex items-start justify-between gap-4 border-b border-border bg-surface px-5 py-5 sm:px-8">
+      <div className="flex items-start justify-between gap-3 border-b border-border bg-surface px-4 py-4 sm:px-6">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-gold">
-            Let&apos;s make a useful start
+            A quick first step
           </p>
           <h2 className="mt-1 font-display text-2xl sm:text-3xl" id={titleId}>
-            Have a business challenge in mind?
+            What would you like to improve?
           </h2>
         </div>
         <button
@@ -90,12 +101,12 @@ export function InquiryPrompt() {
           ×
         </button>
       </div>
-      <div className="p-5 sm:p-8">
-        <p className="mb-6 max-w-2xl text-sm leading-6 text-muted" id={descriptionId}>
-          Tell us what you want to improve. We&apos;ll follow up with a practical
+      <div className="p-4 sm:p-6">
+        <p className="mb-5 max-w-2xl text-sm leading-6 text-muted" id={descriptionId}>
+          Share your goal in under a minute. We&apos;ll reply with a practical
           next step, not a sales script.
         </p>
-        <ContactForm source="scroll_inquiry" />
+        <ContactForm compact source="scroll_inquiry" submitLabel="Send my inquiry" />
       </div>
     </dialog>
   );
