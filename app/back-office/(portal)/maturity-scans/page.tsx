@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BackOfficeCell, BackOfficeTable, BackOfficeTableRow } from "@/components/back-office-records";
 import { GmailEmailLink } from "@/components/gmail-email-link";
 import { requireBackOfficePermission } from "@/lib/back-office/guards";
@@ -13,15 +14,23 @@ export default async function MaturityScansPage() {
       <h1 className="mt-3 font-display text-5xl tracking-[-0.04em]">Maturity scans</h1>
       <p className="mt-4 max-w-2xl leading-7 text-muted">Completed business modernization assessments captured by the website.</p>
       <div className="mt-8">
-        <BackOfficeTable headers={["Completed", "Contact", "Company", "Score", "Level", "Email status"]} empty="No maturity scans have been completed yet.">
+        <BackOfficeTable headers={["Completed", "Contact", "Company", "Score", "Level", "Email status", ""]} empty="No maturity scans have been completed yet.">
           {scans.map((scan) => (
             <BackOfficeTableRow key={scan.scanId}>
               <BackOfficeCell muted>{formatDate(scan.createdAt)}</BackOfficeCell>
-              <BackOfficeCell><span className="font-semibold">{scan.name}</span><br /><span className="text-xs"><GmailEmailLink email={scan.email} /></span></BackOfficeCell>
+              <BackOfficeCell><Link className="font-semibold underline underline-offset-4" href={`/back-office/maturity-scans/${scan.scanId}`}>{scan.name}</Link><br /><span className="text-xs"><GmailEmailLink email={scan.email} /></span></BackOfficeCell>
               <BackOfficeCell>{scan.company}</BackOfficeCell>
               <BackOfficeCell><span className="font-semibold">{scan.result.score}%</span></BackOfficeCell>
               <BackOfficeCell muted>{scan.result.level}</BackOfficeCell>
               <BackOfficeCell muted>{scan.reportEmailStatus === "sent" ? "Sent" : "Pending"}</BackOfficeCell>
+              <BackOfficeCell>
+                <Link
+                  className="inline-flex min-h-10 items-center rounded-sm border border-border px-3 py-2 text-sm font-bold text-foreground transition-colors hover:border-brand-gold hover:bg-surface-muted"
+                  href={`/back-office/maturity-scans/${scan.scanId}`}
+                >
+                  View scan
+                </Link>
+              </BackOfficeCell>
             </BackOfficeTableRow>
           ))}
         </BackOfficeTable>
