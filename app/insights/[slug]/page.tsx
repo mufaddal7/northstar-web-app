@@ -5,9 +5,9 @@ import { ArrowUpRight } from "@/components/icons";
 import {
   ErpAiAdoptionRoadmap,
   ErpAiLoop,
-} from "@/components/erp-ai-infographics";
-import { SapErpPortfolio } from "@/components/sap-erp-portfolio";
-import { ContactDialog } from "@/components/contact-dialog";
+} from "@/components/erp";
+import { SapErpPortfolio } from "@/components/erp";
+import { ContactDialog } from "@/components/lead-capture";
 import {
   Eyebrow,
   PageHero,

@@ -5,7 +5,7 @@ import {
   ForwardDeployedIcon,
   GlobeIcon,
 } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
+import { CtaBand } from "@/components/sections";
 import { PageHero, Section, SectionHeading, Shell, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 

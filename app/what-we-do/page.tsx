@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
-import { ModelDiagram } from "@/components/model-diagram";
+import { CtaBand } from "@/components/sections";
+import { ModelDiagram } from "@/components/sections";
 import { PageHero, Section, SectionHeading, Shell, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { pillars } from "@/lib/site-data";

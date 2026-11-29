@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { AgenticAiWorkflowDiagram } from "@/components/case-study-diagrams";
-import { CtaBand } from "@/components/cta-band";
+import { AgenticAiWorkflowDiagram } from "@/components/case-studies";
+import { CtaBand } from "@/components/sections";
 import {
   ButtonLink,
   Eyebrow,

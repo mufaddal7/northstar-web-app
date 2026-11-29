@@ -1,7 +1,7 @@
 import { revalidatePath } from "next/cache";
-import { BackOfficeUserForm } from "@/components/back-office-user-form";
+import { BackOfficeUserForm } from "@/components/back-office";
 import { Card, Shell } from "@/components/ui";
-import { GmailEmailLink } from "@/components/gmail-email-link";
+import { GmailEmailLink } from "@/components/back-office";
 import { requireBackOfficePermission } from "@/lib/back-office/guards";
 import {
   BACK_OFFICE_ROLES,

@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { BackOfficeLoginForm } from "@/components/back-office-login-form";
+import { BackOfficeLoginForm } from "@/components/back-office";
 import { authenticateBackOfficeUser, recordBackOfficeAudit } from "@/lib/back-office/rbac";
 import { establishBackOfficeSession, getCurrentBackOfficeUser } from "@/lib/back-office/session";
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { MaturityScan } from "@/components/maturity-scan";
+import { MaturityScan } from "@/components/lead-capture";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata(

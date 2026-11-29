@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { MaturityScanReport } from "@/components/maturity-scan-report";
+import { MaturityScanReport } from "@/components/lead-capture";
 import { requireBackOfficePermission } from "@/lib/back-office/guards";
 import { PERMISSIONS } from "@/lib/back-office/rbac";
 import { getMaturityScan } from "@/lib/maturity-scan-store";

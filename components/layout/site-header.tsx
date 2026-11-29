@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
-import { Brand } from "@/components/brand";
-import { ContactDialog } from "@/components/contact-dialog";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { Brand } from "@/components/layout";
+import { ContactDialog } from "@/components/lead-capture";
+import { ThemeToggle } from "@/components/layout";
 import { pillars } from "@/lib/site-data";
 
 type MenuLink = {

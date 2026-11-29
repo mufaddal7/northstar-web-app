@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { AgenticAiSection } from "@/components/agentic-ai-section";
-import { ContactDialog } from "@/components/contact-dialog";
-import { CtaBand } from "@/components/cta-band";
-import { ErpPeriodicTablePromo } from "@/components/erp-periodic-table-promo";
-import { HomeBulletin } from "@/components/home-bulletin";
-import { ImplementationJourney } from "@/components/implementation-journey";
+import { AgenticAiSection } from "@/components/home";
+import { ContactDialog } from "@/components/lead-capture";
+import { CtaBand } from "@/components/sections";
+import { ErpPeriodicTablePromo } from "@/components/erp";
+import { HomeBulletin } from "@/components/home";
+import { ImplementationJourney } from "@/components/erp";
 import {
   ButtonLink,
   Eyebrow,

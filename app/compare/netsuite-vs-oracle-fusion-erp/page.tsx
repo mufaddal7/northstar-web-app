@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { ContactDialog } from "@/components/contact-dialog";
+import { ContactDialog } from "@/components/lead-capture";
 import { Eyebrow, PageHero, Section, SectionHeading, Shell } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site-data";

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
-import { ErpPeriodicTable } from "@/components/erp-periodic-table";
+import { CtaBand } from "@/components/sections";
+import { ErpPeriodicTable } from "@/components/erp";
 import { Section, Shell } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site-data";

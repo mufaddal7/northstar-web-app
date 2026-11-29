@@ -4,6 +4,7 @@
 - **Workspace:** Work only in the active Next.js App Router codebase; ignore legacy `v1`, `v2`, and `v3` folders.
 - **Brand & Tokens:** Maintain Northstar’s navy-and-gold palette, theme tokens, logos, fonts, and light/dark mode support. Never hard-code surface colors where theme variables exist.
 - **Components & Styling:** Compose pages using `Shell`, `Section`, `PageHero`, `SectionHeading`, `ButtonLink`, and `CtaBand`. Scope Tailwind/CSS locally; modify global CSS only for site-wide tokens or base styles.
+- **Component Organization:** Keep components grouped by responsibility or domain under `components/`, including `ui` for stateless reusable primitives, `icons`, `layout`, `forms`, `back-office`, `lead-capture`, and page/domain groups. Each group must expose its public components through an `index.ts` barrel, and consumers should import from the group barrel rather than individual implementation files. Add new stateful components to the most specific domain group instead of the `ui` library.
 - **Data & Security:** Keep secrets in environment variables. Use durable external storage (never local filesystem) for persistent state on Vercel.
 - Back-office data and identity records must use the Neon-backed stores. Never expose them through public routes or `NEXT_PUBLIC_*` variables.
 - The restricted back office is entered only through `/back-office/login`; do not add a public navigation link to it.

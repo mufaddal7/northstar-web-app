@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { ContactDialog } from "@/components/contact-dialog";
-import { ContactForm } from "@/components/contact-form";
-import { CtaBand } from "@/components/cta-band";
-import { ImplementationJourney } from "@/components/implementation-journey";
-import { ErpPeriodicTablePromo } from "@/components/erp-periodic-table-promo";
+import { ContactDialog } from "@/components/lead-capture";
+import { ContactForm } from "@/components/forms";
+import { CtaBand } from "@/components/sections";
+import { ImplementationJourney } from "@/components/erp";
+import { ErpPeriodicTablePromo } from "@/components/erp";
 import {
   ButtonLink,
   Eyebrow,

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
+import { CtaBand } from "@/components/sections";
 import { PageHero, Section, SectionHeading, Shell } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { getPillar, pillars } from "@/lib/site-data";

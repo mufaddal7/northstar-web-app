@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { BackOfficeShell } from "@/components/back-office-shell";
+import { BackOfficeShell } from "@/components/back-office";
 import { getCurrentBackOfficeUser } from "@/lib/back-office/session";
 
 export default async function BackOfficePortalLayout({

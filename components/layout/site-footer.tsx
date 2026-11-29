@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Brand } from "@/components/brand";
-import { NewsletterForm } from "@/components/newsletter-form";
+import { Brand } from "@/components/layout";
+import { NewsletterForm } from "@/components/forms";
 import { Shell } from "@/components/ui";
 import { BOOKING_URL, WHATSAPP_URL } from "@/lib/site-data";
 

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { ErpEnvironmentArchitecture } from "@/components/erp-environment-architecture";
-import { ErpPeriodicTablePromo } from "@/components/erp-periodic-table-promo";
-import { CtaBand } from "@/components/cta-band";
+import { ErpEnvironmentArchitecture } from "@/components/erp";
+import { ErpPeriodicTablePromo } from "@/components/erp";
+import { CtaBand } from "@/components/sections";
 import {
   ButtonLink,
   Eyebrow,

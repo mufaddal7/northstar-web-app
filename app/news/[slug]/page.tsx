@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ArrowUpRight } from "@/components/icons";
-import { ContactDialog } from "@/components/contact-dialog";
+import { ContactDialog } from "@/components/lead-capture";
 import { Eyebrow, PageHero, Section, Shell } from "@/components/ui";
 import { getNewsStory, newsStories } from "@/lib/news-content";
 import { pageMetadata } from "@/lib/metadata";

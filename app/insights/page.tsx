@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
-import { ErpPeriodicTablePromo } from "@/components/erp-periodic-table-promo";
+import { CtaBand } from "@/components/sections";
+import { ErpPeriodicTablePromo } from "@/components/erp";
 import { Card, PageHero, Section, Shell, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { insightArticles, insightTopics } from "@/lib/site-data";

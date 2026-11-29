@@ -1,5 +1,5 @@
-import { BackOfficeCell, BackOfficeTable, BackOfficeTableRow, parseContactRecord } from "@/components/back-office-records";
-import { GmailEmailLink } from "@/components/gmail-email-link";
+import { BackOfficeCell, BackOfficeTable, BackOfficeTableRow, parseContactRecord } from "@/components/back-office";
+import { GmailEmailLink } from "@/components/back-office";
 import { requireBackOfficePermission } from "@/lib/back-office/guards";
 import { PERMISSIONS } from "@/lib/back-office/rbac";
 import { listContactSubmissions } from "@/lib/contact-store";

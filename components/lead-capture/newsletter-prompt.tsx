@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { NewsletterForm } from "@/components/newsletter-form";
+import { NewsletterForm } from "@/components/forms";
 import {
   maturityScanPromptDismissedEvent,
   maturityScanPromptDismissedKey,

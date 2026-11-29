@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef, useState, type KeyboardEvent } from "react";
 import styles from "./erp-module-word-map.module.css";
 import { erpModuleWordTerms } from "@/lib/erp-module-data";

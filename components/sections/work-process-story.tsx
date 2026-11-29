@@ -1,4 +1,4 @@
-import styles from "@/components/work-process-story.module.css";
+import styles from "@/components/sections/work-process-story.module.css";
 import { processSteps } from "@/lib/site-data";
 
 export function WorkProcessStory() {

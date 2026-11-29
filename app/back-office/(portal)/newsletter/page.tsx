@@ -1,6 +1,6 @@
-import { BackOfficeCell, BackOfficeTable, BackOfficeTableRow } from "@/components/back-office-records";
-import { CopyEmailsButton } from "@/components/copy-emails-button";
-import { GmailEmailLink } from "@/components/gmail-email-link";
+import { BackOfficeCell, BackOfficeTable, BackOfficeTableRow } from "@/components/back-office";
+import { CopyEmailsButton } from "@/components/back-office";
+import { GmailEmailLink } from "@/components/back-office";
 import { requireBackOfficePermission } from "@/lib/back-office/guards";
 import { PERMISSIONS } from "@/lib/back-office/rbac";
 import { listNewsletterSubscribers } from "@/lib/newsletter-store";

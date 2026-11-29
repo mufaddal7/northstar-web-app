@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ButtonLink, Eyebrow, Shell } from "@/components/ui";
-import { MaturityScanReport } from "@/components/maturity-scan-report";
+import { MaturityScanReport } from "@/components/lead-capture";
 import type { MaturityScanResult } from "@/lib/maturity-scan";
 
 type PublicQuestion = {

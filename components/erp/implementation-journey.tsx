@@ -1,4 +1,4 @@
-import styles from "@/components/implementation-journey.module.css";
+import styles from "@/components/erp/implementation-journey.module.css";
 
 const steps = [
   {

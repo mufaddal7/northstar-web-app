@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { BackOfficePasswordResetForm } from "@/components/back-office-password-reset-form";
+import { BackOfficePasswordResetForm } from "@/components/back-office";
 import { createBackOfficePasswordResetToken, consumeBackOfficePasswordResetToken, recordBackOfficeAudit, resetBackOfficePassword } from "@/lib/back-office/rbac";
 import { establishBackOfficeSession, getCurrentBackOfficeUser } from "@/lib/back-office/session";
 import { createBackOfficePasswordResetEmail } from "@/lib/emails/back-office-access";

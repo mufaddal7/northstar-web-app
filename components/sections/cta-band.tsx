@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "@/components/icons";
-import { ContactDialog } from "@/components/contact-dialog";
+import { ContactDialog } from "@/components/lead-capture";
 import { ButtonLink, Eyebrow, Shell } from "@/components/ui";
 import { BOOKING_URL } from "@/lib/site-data";
 

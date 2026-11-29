@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
-import { SiteChrome } from "@/components/site-chrome";
+import { SiteChrome } from "@/components/layout";
 import { SITE_URL } from "@/lib/site-data";
 
 export const metadata: Metadata = {

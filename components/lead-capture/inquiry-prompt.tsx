@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { ContactForm } from "@/components/contact-form";
+import { ContactForm } from "@/components/forms";
 import { trackEvent } from "@/lib/analytics";
 
 const promptSeenKey = "northstar-inquiry-prompt-seen";

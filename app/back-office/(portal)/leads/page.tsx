@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Card, Shell } from "@/components/ui";
-import { GmailEmailLink } from "@/components/gmail-email-link";
+import { GmailEmailLink } from "@/components/back-office";
 import { requireBackOfficePermission } from "@/lib/back-office/guards";
 import { PERMISSIONS } from "@/lib/back-office/rbac";
 import { listContactSubmissions } from "@/lib/contact-store";

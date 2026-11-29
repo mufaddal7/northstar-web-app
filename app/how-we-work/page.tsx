@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { ContactDialog } from "@/components/contact-dialog";
-import { CtaBand } from "@/components/cta-band";
-import { WorkProcessStory } from "@/components/work-process-story";
+import { ContactDialog } from "@/components/lead-capture";
+import { CtaBand } from "@/components/sections";
+import { WorkProcessStory } from "@/components/sections";
 import { PageHero, Section, SectionHeading, Shell, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 

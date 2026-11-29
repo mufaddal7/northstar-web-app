@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ArrowUpRight } from "@/components/icons";
-import { ContactForm } from "@/components/contact-form";
-import { CtaBand } from "@/components/cta-band";
+import { ContactForm } from "@/components/forms";
+import { CtaBand } from "@/components/sections";
 import { PageHero, Section, Shell, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { BOOKING_URL, WHATSAPP_URL } from "@/lib/site-data";

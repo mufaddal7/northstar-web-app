@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
+import { CtaBand } from "@/components/sections";
 import {
   ButtonLink,
   Card,

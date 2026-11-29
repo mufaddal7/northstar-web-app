@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "@/components/icons";
-import { CtaBand } from "@/components/cta-band";
-import { ContactForm } from "@/components/contact-form";
-import { ContactDialog } from "@/components/contact-dialog";
+import { CtaBand } from "@/components/sections";
+import { ContactForm } from "@/components/forms";
+import { ContactDialog } from "@/components/lead-capture";
 import { PageHero, Section, SectionHeading, Shell, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import {

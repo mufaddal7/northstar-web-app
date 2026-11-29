@@ -2,7 +2,7 @@
 
 import { useId, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { ContactForm } from "@/components/contact-form";
+import { ContactForm } from "@/components/forms";
 import { trackEvent } from "@/lib/analytics";
 
 export function ContactDialog({

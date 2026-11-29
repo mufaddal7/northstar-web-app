@@ -6,7 +6,7 @@ import { ArrowUpRight } from "@/components/icons";
 import {
   ErpCoreOverview,
   ErpModuleReference,
-} from "@/components/erp-module-reference";
+} from "@/components/erp";
 import {
   erpModuleGroups,
   type ModulePackaging,
