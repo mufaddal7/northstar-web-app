@@ -4,6 +4,7 @@ import { ArrowUpRight } from "@/components/icons";
 import { AgenticAiSection } from "@/components/agentic-ai-section";
 import { ContactDialog } from "@/components/contact-dialog";
 import { CtaBand } from "@/components/cta-band";
+import { ErpPeriodicTablePromo } from "@/components/erp-periodic-table-promo";
 import { HomeBulletin } from "@/components/home-bulletin";
 import { ImplementationJourney } from "@/components/implementation-journey";
 import {
@@ -14,45 +15,63 @@ import {
   Shell,
 } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
-import { WHATSAPP_URL } from "@/lib/site-data";
-import { ErpPeriodicTablePromo } from "@/components/erp-periodic-table-promo";
+import { industries, pillars, processSteps } from "@/lib/site-data";
 
 const pageTitle = "Business Transformation & Technology Services";
 const pageDescription =
-  "Northstar helps businesses modernize ERP and CRM systems, connect operational data, apply AI and automation, and build digital products around how teams work.";
+  "Northstar helps growing businesses modernize operations, turn data into decisions, apply AI responsibly and build digital capabilities that move the business forward.";
 
 export const metadata: Metadata = pageMetadata(pageTitle, pageDescription, "/");
 
-const serviceHighlights = [
+const serviceSummaries = [
   {
-    title: "ERP & business systems",
-    copy: "Connect core operations",
-    href: "/erp-implementation",
+    slug: "modernize",
+    label: "01",
+    title: "Modernize the way work gets done.",
+    description:
+      "Connect operations, customer workflows and technology foundations so teams can work with less friction.",
+    link: "Explore modernization",
   },
   {
-    title: "CRM & customer operations",
-    copy: "Improve sales and service handoffs",
-    href: "/what-we-do/modernize/crm-customer-operations",
+    slug: "intelligence",
+    label: "02",
+    title: "Turn business data into decisions.",
+    description:
+      "Create trusted reporting, useful insights and well-scoped automation that helps people act with confidence.",
+    link: "Explore data and intelligence",
   },
   {
-    title: "Data, AI & automation",
-    copy: "Turn information into useful action",
-    href: "/what-we-do/intelligence",
-  },
-  {
-    title: "Digital products & strategy",
-    copy: "Build what your business needs next",
-    href: "/what-we-do/build",
+    slug: "build",
+    label: "03",
+    title: "Build what the business needs next.",
+    description:
+      "Shape technology strategy, digital products and experiences around the opportunity in front of you.",
+    link: "Explore digital solutions",
   },
 ] as const;
 
-const challenges = [
+const focusAreas = [
+  {
+    title: "Operations are harder to coordinate than they should be",
+    copy: "We help connect systems, processes and ownership across the work that keeps the business moving.",
+  },
+  {
+    title: "Leaders cannot get a clear answer quickly",
+    copy: "We bring useful data together and shape reporting around the decisions people actually need to make.",
+  },
+  {
+    title: "The next digital idea feels difficult to start",
+    copy: "We turn an opportunity into a practical roadmap, product or modernized platform without unnecessary disruption.",
+  },
+] as const;
+
+const turningPoints = [
   {
     title: "Work is split across too many tools",
     copy: "Teams repeat data entry, reconcile different versions and lose time to handoffs between disconnected systems.",
   },
   {
-    title: "You can’t see what’s happening soon enough",
+    title: "You cannot see what is happening soon enough",
     copy: "Important questions about orders, stock, cash or delivery take too long to answer with confidence.",
   },
   {
@@ -61,169 +80,156 @@ const challenges = [
   },
 ] as const;
 
-const capabilities = [
-  {
-    eyebrow: "ERP",
-    title: "Bring core operations together.",
-    copy: "Plan an ERP implementation around your workflows, information, integrations and the people who will use it.",
-    href: "/erp-implementation",
-    link: "Explore ERP implementation",
-  },
-  {
-    eyebrow: "Data & AI",
-    title: "Make information useful.",
-    copy: "Connect trusted data to reporting, decisions and well-scoped automation opportunities.",
-    href: "/what-we-do/intelligence",
-    link: "Explore data and intelligence",
-  },
-  {
-    eyebrow: "Digital products",
-    title: "Build what your business needs next.",
-    copy: "Shape technology strategy, integrations and digital experiences around real business priorities.",
-    href: "/what-we-do/build",
-    link: "Explore digital solutions",
-  },
-] as const;
-
-const faqs = [
-  {
-    question: "Can Northstar help us choose an ERP?",
-    answer:
-      "Yes. Start with the processes, reporting needs, integrations and constraints your team has today. We can help assess what the business needs and identify the questions to resolve before choosing a platform.",
-  },
-  {
-    question: "Do you only implement ERP systems?",
-    answer:
-      "No. We also work across CRM and customer operations, data and analytics, AI and automation, technology strategy and digital engineering.",
-  },
-  {
-    question: "What should we prepare before an initial conversation?",
-    answer:
-      "A rough picture of the process that is hardest to manage is enough. You do not need a formal requirements document or a finished scope to start.",
-  },
-] as const;
+const selectedIndustries = industries.slice(0, 4);
 
 export default function HomePage() {
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-brand-navy py-12 text-white sm:py-14 lg:py-16">
+      <section className="relative isolate overflow-hidden bg-brand-navy py-[clamp(4.5rem,9vw,8.5rem)] text-white">
         <div
           aria-hidden="true"
-          className="absolute -right-36 -top-32 -z-10 h-[38rem] w-[38rem] rounded-full border border-white/10 sm:right-[-5rem]"
+          className="absolute -right-52 -top-56 -z-10 h-[42rem] w-[42rem] rounded-full border border-white/10 sm:right-[-8rem]"
         >
-          <div className="absolute inset-12 rounded-full border border-brand-gold/20" />
-          <div className="absolute inset-28 rounded-full border border-brand-gold/30" />
-          <div className="absolute inset-44 rounded-full border border-brand-gold/40" />
+          <div className="absolute inset-16 rounded-full border border-brand-gold/20" />
+          <div className="absolute inset-32 rounded-full border border-brand-gold/30" />
+          <div className="absolute inset-48 rounded-full border border-brand-gold/40" />
         </div>
-        <Shell className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+        <Shell className="grid items-end gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
           <div className="max-w-3xl">
-            <Eyebrow inverse>
-              Business transformation · Technology services
-            </Eyebrow>
-            <h1 className="font-display text-4xl leading-[1.04] tracking-[-0.045em] sm:text-6xl lg:text-7xl">
-              Make technology work for{" "}
-              <span className="text-brand-gold-light">your business.</span>
+            <Eyebrow inverse>Northstar · Business transformation</Eyebrow>
+            <h1 className="font-display text-[clamp(3rem,7vw,6.75rem)] leading-[0.98] tracking-[-0.055em]">
+              Make the next move{" "}
+              <span className="text-brand-gold-light">clearer.</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-7 text-white/75 sm:mt-7 sm:text-lg sm:leading-8">
-              From ERP and CRM to data, AI and digital products, we help you
-              solve the right problems and deliver changes your teams can use.
+            <p className="mt-7 max-w-2xl text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
+              We help businesses modernize how they work, use data and AI with
+              purpose, and build digital capabilities that support growth.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <ContactDialog
                 label="Talk through your priorities"
                 className="min-h-14 px-6"
               />
               <ButtonLink
-                href="/what-we-do"
+                href="#services"
                 secondary
                 className="min-h-14 border-white/35"
               >
-                Explore all services <ArrowUpRight />
+                See what we do <ArrowUpRight />
               </ButtonLink>
             </div>
-            <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs leading-5 text-white/55">
-              <span>Prefer to speak directly?</span>
-              <a
-                className="font-semibold text-brand-gold-light hover:underline"
-                href="tel:+916268535490"
-              >
-                +91 62685 35490
-              </a>
-              <span aria-hidden="true">·</span>
-              <a
-                className="font-semibold text-brand-gold-light hover:underline"
-                href={WHATSAPP_URL}
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                WhatsApp
-              </a>
-            </p>
           </div>
-
-          <div
-            aria-label="Overview of Northstar services"
-            className="relative mx-auto w-full max-w-xl rounded-sm border border-white/15 bg-white/[0.04] p-5 shadow-2xl shadow-black/20 backdrop-blur sm:p-7"
-          >
-            <div className="flex items-center justify-between gap-4 border-b border-white/15 pb-4">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-gold-light">
-                  Connected capabilities
-                </p>
-                <p className="mt-1 font-display text-2xl">
-                  Support for the work ahead
-                </p>
-              </div>
-              <span className="rounded-full border border-brand-gold/40 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-brand-gold-light">
-                Northstar
-              </span>
-            </div>
-            <div className="mt-5 grid grid-cols-2 gap-3">
-              {serviceHighlights.map((service, index) => (
-                <Link
-                  className="group flex min-h-24 flex-col justify-between rounded-sm border border-white/10 bg-brand-navy/70 p-3 transition-colors hover:border-brand-gold/50 sm:p-4"
-                  href={service.href}
-                  key={service.title}
-                >
-                  <span className="flex items-center justify-between text-[10px] font-bold text-brand-gold-light">
-                    0{index + 1}
-                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </span>
-                  <span>
-                    <span className="block text-xs font-semibold leading-5 text-white/90 sm:text-sm">
-                      {service.title}
-                    </span>
-                    <span className="mt-1 block text-[10px] leading-4 text-white/55 sm:text-xs">
-                      {service.copy}
-                    </span>
-                  </span>
-                </Link>
-              ))}
-            </div>
-            <p className="mt-4 border-t border-white/15 pt-4 text-xs leading-5 text-white/55">
-              Start with the challenge. We’ll help you find the right next step.
+          <div className="border-l border-brand-gold/50 pl-6 sm:pl-8">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-gold-light">
+              One partner, three connected capabilities
+            </p>
+            <p className="mt-5 font-display text-3xl leading-tight sm:text-4xl">
+              Start with the business outcome, not a software category.
+            </p>
+            <p className="mt-5 max-w-md text-sm leading-6 text-white/60">
+              Whether the answer involves systems, data, AI, strategy or a
+              digital product, we help you find the right sequence of change.
             </p>
           </div>
         </Shell>
       </section>
 
-      <Section tone="muted" className="py-8 sm:py-10">
+      <Section tone="muted" className="py-7 sm:py-9">
+        <Shell className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm font-semibold">Useful change has three parts:</p>
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+            <span>Clear priorities</span>
+            <span>Practical delivery</span>
+            <span>Teams ready to use it</span>
+          </div>
+        </Shell>
+      </Section>
+
+      <Section id="services">
         <Shell>
-          <ul className="grid gap-5 text-sm sm:grid-cols-3 sm:gap-8">
-            {[
-              "Business-first thinking",
-              "Clear priorities and practical delivery",
-              "Solutions shaped around your teams",
-            ].map((item) => (
-              <li className="flex items-center gap-3 font-semibold" key={item}>
-                <span
-                  aria-hidden="true"
-                  className="h-2 w-2 shrink-0 rounded-full bg-brand-gold"
-                />
-                {item}
-              </li>
+          <SectionHeading
+            eyebrow="What we do"
+            title="The capabilities to move your business forward."
+            copy="Choose the starting point that matches your challenge. Our services connect when the work needs more than one discipline."
+          />
+          <div className="mt-12 grid gap-4 lg:grid-cols-3">
+            {serviceSummaries.map((service) => {
+              const pillar = pillars.find(({ slug }) => slug === service.slug);
+              return (
+                <article
+                  className="flex flex-col rounded-sm border border-border p-6 sm:p-8"
+                  key={service.slug}
+                >
+                  <span className="text-xs font-bold tracking-[0.16em] text-brand-gold">
+                    {service.label}
+                  </span>
+                  <h2 className="mt-6 font-display text-2xl leading-tight sm:text-3xl">
+                    {service.title}
+                  </h2>
+                  <p className="mt-4 text-sm leading-6 text-muted">
+                    {service.description}
+                  </p>
+                  <ul className="mt-7 flex-1 divide-y divide-border border-y border-border">
+                    {pillar?.services.map((item) => (
+                      <li key={item.slug}>
+                        <Link
+                          className="group flex items-center justify-between gap-3 py-3 text-sm font-semibold transition-colors hover:text-brand-gold"
+                          href={`/what-we-do/${service.slug}/${item.slug}`}
+                        >
+                          {item.title}
+                          <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <Link
+                    className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
+                    href={`/what-we-do/${service.slug}`}
+                  >
+                    {service.link} <ArrowUpRight />
+                  </Link>
+                </article>
+              );
+            })}
+          </div>
+        </Shell>
+      </Section>
+
+      <Section tone="navy">
+        <Shell>
+          <SectionHeading
+            inverse
+            eyebrow="Where to begin"
+            title="A practical answer to a practical challenge."
+            copy="You do not need a finished requirements document. Start with the part of the business that feels hardest to manage."
+          />
+          <div className="mt-10 grid gap-3 md:grid-cols-3">
+            {focusAreas.map((area, index) => (
+              <article
+                className="rounded-sm border border-white/15 bg-white/[0.04] p-6 sm:p-7"
+                key={area.title}
+              >
+                <span className="text-xs font-bold tracking-widest text-brand-gold-light">
+                  0{index + 1}
+                </span>
+                <h2 className="mt-5 font-display text-2xl leading-tight">
+                  {area.title}
+                </h2>
+                <p className="mt-3 text-sm leading-6 text-white/65">
+                  {area.copy}
+                </p>
+              </article>
             ))}
-          </ul>
+          </div>
+          <div className="mt-8 flex flex-col gap-4 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm text-white/65">
+              Not sure which capability fits? Take the six-question maturity
+              scan.
+            </p>
+            <ButtonLink href="/maturity-scan">
+              Start the scan <ArrowUpRight />
+            </ButtonLink>
+          </div>
         </Shell>
       </Section>
 
@@ -235,19 +241,19 @@ export default function HomePage() {
             copy="If routine work depends on manual follow-up and disconnected information, it may be time to rethink how the operation fits together."
           />
           <div className="mt-10 grid gap-3 md:grid-cols-3">
-            {challenges.map((challenge, index) => (
+            {turningPoints.map((point, index) => (
               <article
                 className="rounded-sm border border-border p-6 sm:p-7"
-                key={challenge.title}
+                key={point.title}
               >
                 <span className="text-xs font-bold tracking-widest text-brand-gold">
                   0{index + 1}
                 </span>
-                <h3 className="mt-5 font-display text-2xl leading-tight">
-                  {challenge.title}
-                </h3>
+                <h2 className="mt-5 font-display text-2xl leading-tight">
+                  {point.title}
+                </h2>
                 <p className="mt-3 text-sm leading-6 text-muted">
-                  {challenge.copy}
+                  {point.copy}
                 </p>
               </article>
             ))}
@@ -255,14 +261,14 @@ export default function HomePage() {
           <div className="mt-6 flex flex-col gap-4 rounded-sm border border-brand-gold/35 bg-surface-muted p-5 sm:flex-row sm:items-center sm:justify-between sm:p-7">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-brand-gold">
-                Not sure where to start?
+                Business maturity
               </p>
-              <p className="mt-2 font-display text-2xl">
-                Take our six-question modernization scan.
-              </p>
+              <h2 className="mt-2 font-display text-2xl">
+                Get a clearer view of where to focus first.
+              </h2>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-                Get a score, a clear view of your strengths and priorities, and
-                practical next steps shaped around your answers.
+                Take our six-question modernization scan for a practical view
+                of your strengths, priorities and next steps.
               </p>
             </div>
             <Link
@@ -281,7 +287,7 @@ export default function HomePage() {
             inverse
             eyebrow="A practical implementation"
             title="A clear path from today’s process to a better one."
-            copy="ERP projects run more smoothly when people understand the decisions, dependencies and next steps, not just how to use the software."
+            copy="Change runs more smoothly when people understand the decisions, dependencies and next steps, not just the technology."
           />
           <div className="mt-12 rounded-sm bg-surface p-5 text-foreground sm:p-8 lg:p-10">
             <ImplementationJourney />
@@ -292,51 +298,6 @@ export default function HomePage() {
           >
             See how we work <ArrowUpRight />
           </Link>
-        </Shell>
-      </Section>
-
-      <Section id="services">
-        <Shell>
-          <SectionHeading
-            eyebrow="Beyond one implementation"
-            title="The right support for your next business challenge."
-            copy="ERP is one part of a connected technology landscape. Bring in the capabilities you need now, and keep a clear path for what comes next."
-          />
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
-            {capabilities.map((capability, index) => (
-              <article
-                className="flex flex-col rounded-sm border border-border p-6 sm:p-8"
-                key={capability.title}
-              >
-                <span className="text-xs font-bold uppercase tracking-[0.16em] text-brand-gold">
-                  0{index + 1} · {capability.eyebrow}
-                </span>
-                <h3 className="mt-6 font-display text-2xl leading-tight">
-                  {capability.title}
-                </h3>
-                <p className="mt-3 flex-1 text-sm leading-6 text-muted">
-                  {capability.copy}
-                </p>
-                <Link
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-                  href={capability.href}
-                >
-                  {capability.link} <ArrowUpRight />
-                </Link>
-              </article>
-            ))}
-          </div>
-          <div className="mt-7 flex flex-col gap-3 border-t border-border pt-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-muted">
-              Not sure whether you need ERP or CRM?
-            </p>
-            <Link
-              className="inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-              href="/erp-vs-crm"
-            >
-              Compare ERP and CRM <ArrowUpRight />
-            </Link>
-          </div>
         </Shell>
       </Section>
 
@@ -366,78 +327,74 @@ export default function HomePage() {
           </div>
         </Shell>
       </Section>
-      <Section tone="muted">
-        <Shell className="grid gap-10 md:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+
+      <Section id="how-we-work">
+        <Shell className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
-            <Eyebrow>Make the change manageable</Eyebrow>
-            <h2 className="font-display text-3xl leading-tight tracking-[-0.035em] sm:text-5xl">
-              Good implementation is about more than configuration.
-            </h2>
-            <p className="mt-5 leading-7 text-muted">
-              The system is only useful when the process, information and people
-              around it are ready to work together.
-            </p>
-            <ContactDialog
-              className="mt-7"
-              label="Talk through your challenge"
+            <SectionHeading
+              eyebrow="How we work"
+              title="From a messy question to a useful next step."
+              copy="We bring business context, technology judgment and delivery discipline together so change stays understandable."
             />
+            <Link
+              className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
+              href="/how-we-work"
+            >
+              See our approach <ArrowUpRight />
+            </Link>
           </div>
-          <div className="divide-y divide-border border-y border-border">
-            {[
-              [
-                "Start with fit",
-                "Separate essential business needs from habits that can be simplified.",
-              ],
-              [
-                "Protect the data",
-                "Plan ownership, cleanup, migration and validation before cutover.",
-              ],
-              [
-                "Prepare the people",
-                "Bring users into decisions, practice and change readiness early.",
-              ],
-              [
-                "Plan for what follows",
-                "Treat launch as a milestone, with support and improvements still ahead.",
-              ],
-            ].map(([title, copy], index) => (
-              <article className="flex gap-5 py-5" key={title}>
-                <span className="pt-1 text-xs font-bold tracking-widest text-brand-gold">
-                  0{index + 1}
+          <ol className="divide-y divide-border border-y border-border">
+            {processSteps.map(([number, title, description]) => (
+              <li className="grid gap-3 py-5 sm:grid-cols-[4rem_9rem_1fr] sm:items-start sm:gap-5" key={number}>
+                <span className="text-xs font-bold tracking-widest text-brand-gold">
+                  {number}
                 </span>
-                <div>
-                  <h3 className="font-display text-xl">{title}</h3>
-                  <p className="mt-1 text-sm leading-6 text-muted">{copy}</p>
-                </div>
-              </article>
+                <h2 className="font-display text-2xl">{title}</h2>
+                <p className="text-sm leading-6 text-muted">{description}</p>
+              </li>
             ))}
-          </div>
+          </ol>
         </Shell>
       </Section>
-      <ErpPeriodicTablePromo />
 
-      <Section>
-        <Shell className="grid gap-10 md:grid-cols-[0.7fr_1.3fr] lg:gap-16">
-          <SectionHeading
-            eyebrow="Questions before you begin"
-            title="Start with the questions that matter."
-          />
-          <div className="divide-y divide-border border-y border-border">
-            {faqs.map(({ question, answer }) => (
-              <details className="group py-5" key={question}>
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-semibold marker:hidden">
-                  {question}
-                  <span
-                    aria-hidden="true"
-                    className="text-xl text-brand-gold transition-transform group-open:rotate-45"
-                  >
-                    +
-                  </span>
-                </summary>
-                <p className="mt-3 max-w-3xl text-sm leading-7 text-muted">
-                  {answer}
+      <Section tone="muted">
+        <Shell>
+          <ErpPeriodicTablePromo />
+        </Shell>
+      </Section>
+
+      <Section id="industries" tone="muted">
+        <Shell>
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+            <SectionHeading
+              eyebrow="Industries"
+              title="Context matters to good transformation."
+              copy="We start with how your industry actually operates, then shape the right technology response."
+            />
+            <Link
+              className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
+              href="/industries"
+            >
+              View all industries <ArrowUpRight />
+            </Link>
+          </div>
+          <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {selectedIndustries.map((industry) => (
+              <Link
+                className="group rounded-sm border border-border bg-surface p-5 transition-colors hover:border-brand-gold sm:p-6"
+                href={`/industries#${industry.slug}`}
+                key={industry.slug}
+              >
+                <h2 className="font-display text-xl leading-tight transition-colors group-hover:text-brand-gold">
+                  {industry.title}
+                </h2>
+                <p className="mt-3 text-sm leading-6 text-muted">
+                  {industry.summary}
                 </p>
-              </details>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-brand-gold">
+                  Explore <ArrowUpRight />
+                </span>
+              </Link>
             ))}
           </div>
         </Shell>
@@ -446,8 +403,8 @@ export default function HomePage() {
       <HomeBulletin />
 
       <CtaBand
-        title="Don’t start with a software demo. Start with the work."
-        copy="Tell us where your current process is getting stuck. We’ll help you find a practical next step, whether that means ERP or another solution."
+        title="Make the next decision with more clarity."
+        copy="Tell us what is getting in the way. We will help you identify the most useful place to begin, without forcing a predetermined technology answer."
       />
     </>
   );
