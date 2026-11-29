@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
-import { Breadcrumbs } from "@/components/breadcrumbs";
-import { ServiceWorker } from "@/components/service-worker";
-import { InquiryPrompt } from "@/components/inquiry-prompt";
-import { NewsletterPrompt } from "@/components/newsletter-prompt";
-import { AnalyticsTracker } from "@/components/analytics-tracker";
+import { SiteChrome } from "@/components/site-chrome";
 import { SITE_URL } from "@/lib/site-data";
 
 export const metadata: Metadata = {
@@ -82,14 +76,7 @@ export default function RootLayout({
         <a className="sr-only fixed left-4 top-[-100px] z-[100] bg-brand-gold px-4 py-3 text-brand-navy focus:top-4 focus:not-sr-only" href="#main-content">
           Skip to content
         </a>
-        <SiteHeader />
-        <Breadcrumbs />
-        <main id="main-content">{children}</main>
-        <SiteFooter />
-        <InquiryPrompt />
-        <NewsletterPrompt />
-        <AnalyticsTracker />
-        <ServiceWorker />
+        <SiteChrome>{children}</SiteChrome>
         <script type="application/ld+json">{structuredData}</script>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-TY80VCFXKZ"

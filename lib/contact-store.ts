@@ -17,7 +17,7 @@ function getSql() {
   return sql;
 }
 
-async function ensureTable() {
+export async function ensureContactTable() {
   if (!tableReady) {
     tableReady = getSql()`
       CREATE TABLE IF NOT EXISTS contact_inquiries (
@@ -39,7 +39,7 @@ export async function saveContactSubmission(
   values: ContactSubmission,
   requestId: string,
 ) {
-  await ensureTable();
+  await ensureContactTable();
 
   const record = [
     `Request ID: ${requestId}`,
@@ -59,4 +59,19 @@ export async function saveContactSubmission(
     INSERT INTO contact_inquiries (request_id, record)
     VALUES (${requestId}::uuid, ${record})
   `;
+}
+
+export async function listContactSubmissions(limit = 100) {
+  await ensureContactTable();
+  const rows = await getSql()`
+    SELECT request_id, created_at, record
+    FROM contact_inquiries
+    ORDER BY created_at DESC
+    LIMIT ${Math.min(Math.max(limit, 1), 200)}
+  `;
+  return rows as Array<{
+    request_id: string;
+    created_at: string;
+    record: string;
+  }>;
 }

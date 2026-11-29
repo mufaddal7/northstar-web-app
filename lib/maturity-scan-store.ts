@@ -35,7 +35,7 @@ function getSql() {
   return sql;
 }
 
-async function ensureTable() {
+export async function ensureMaturityScanTable() {
   if (!tableReady) {
     tableReady = getSql()`
       CREATE TABLE IF NOT EXISTS maturity_scan_records (
@@ -55,7 +55,7 @@ async function ensureTable() {
 export async function getMaturityScan(
   scanId: string,
 ): Promise<MaturityScanRecord | undefined> {
-  await ensureTable();
+  await ensureMaturityScanTable();
   const rows = await getSql()`
     SELECT record
     FROM maturity_scan_records
@@ -65,8 +65,21 @@ export async function getMaturityScan(
   return rows[0]?.record as MaturityScanRecord | undefined;
 }
 
+export async function listMaturityScans(limit = 100) {
+  await ensureMaturityScanTable();
+  const rows = await getSql()`
+    SELECT record
+    FROM maturity_scan_records
+    ORDER BY (record->>'createdAt') DESC
+    LIMIT ${Math.min(Math.max(limit, 1), 200)}
+  `;
+  return rows
+    .map((row) => row.record as MaturityScanRecord)
+    .filter((record) => record?.scanId && record.email);
+}
+
 export async function saveMaturityScan(record: MaturityScanRecord) {
-  await ensureTable();
+  await ensureMaturityScanTable();
   await getSql()`
     INSERT INTO maturity_scan_records (scan_id, record)
     VALUES (${record.scanId}::uuid, ${JSON.stringify(record)}::jsonb)
@@ -75,7 +88,7 @@ export async function saveMaturityScan(record: MaturityScanRecord) {
 }
 
 export async function setMaturityContactSaved(scanId: string) {
-  await ensureTable();
+  await ensureMaturityScanTable();
   const rows = await getSql()`
     UPDATE maturity_scan_records
     SET record = jsonb_set(record, '{contactStatus}', '"saved"'::jsonb, true)
@@ -86,7 +99,7 @@ export async function setMaturityContactSaved(scanId: string) {
 }
 
 export async function setMaturityReportEmailSent(scanId: string) {
-  await ensureTable();
+  await ensureMaturityScanTable();
   const rows = await getSql()`
     UPDATE maturity_scan_records
     SET record = jsonb_set(
@@ -105,7 +118,7 @@ export async function saveMaturityFeedback(
   scanId: string,
   feedback: NonNullable<MaturityScanRecord["feedback"]>,
 ) {
-  await ensureTable();
+  await ensureMaturityScanTable();
   const rows = await getSql()`
     UPDATE maturity_scan_records
     SET record = jsonb_set(

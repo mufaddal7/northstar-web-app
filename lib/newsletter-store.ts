@@ -21,7 +21,7 @@ function getSql() {
   return sql;
 }
 
-async function ensureTable() {
+export async function ensureNewsletterTable() {
   if (!tableReady) {
     tableReady = getSql()`
       CREATE TABLE IF NOT EXISTS newsletter_subscribers (
@@ -56,7 +56,7 @@ export async function registerNewsletterSubscriber({
   consentedAt: string;
   source: NewsletterSource;
 }) {
-  await ensureTable();
+  await ensureNewsletterTable();
   const db = getSql();
   const inserted = await db`
     INSERT INTO newsletter_subscribers (
@@ -103,7 +103,7 @@ export async function registerNewsletterSubscriber({
 }
 
 export async function markNewsletterWelcomeEmailSent(email: string) {
-  await ensureTable();
+  await ensureNewsletterTable();
   const rows = await getSql()`
     UPDATE newsletter_subscribers
     SET welcome_email_sent_at = NOW()
@@ -111,4 +111,21 @@ export async function markNewsletterWelcomeEmailSent(email: string) {
     RETURNING email
   `;
   return rows.length > 0;
+}
+
+export async function listNewsletterSubscribers(limit = 100) {
+  await ensureNewsletterTable();
+  const rows = await getSql()`
+    SELECT email, subscribed_at, consented_at, source, welcome_email_sent_at
+    FROM newsletter_subscribers
+    ORDER BY subscribed_at DESC
+    LIMIT ${Math.min(Math.max(limit, 1), 10000)}
+  `;
+  return rows as Array<{
+    email: string;
+    subscribed_at: string;
+    consented_at: string;
+    source: string;
+    welcome_email_sent_at: string | null;
+  }>;
 }

@@ -376,3 +376,35 @@ Tailwind entry point, design tokens and browser-level defaults.
 The Northstar palette and font tokens are defined in `app/globals.css`. Light
 and dark surface tokens respond to the system preference and can be overridden
 with the theme control in the header; the preference is stored in the browser.
+
+## Back-office operations portal
+
+The restricted back office lives at `/back-office/login` and is intentionally
+not linked from the public website. It uses Neon Postgres for users, roles,
+permissions, revocable sessions and audit-ready identity records. Sessions use
+an HTTP-only, same-site cookie containing a random token whose SHA-256 hash is
+stored server-side. Passwords are salted and hashed with `scrypt`.
+
+Set these server-only variables before first login:
+
+```env
+BACK_OFFICE_BOOTSTRAP_EMAIL=owner@example.com
+BACK_OFFICE_BOOTSTRAP_PASSWORD=use-a-unique-password-of-at-least-16-characters
+```
+
+On the first back-office authentication request, the bootstrap credentials
+create one `owner` account if no back-office user exists. The bootstrap
+password is never returned or displayed. Remove or rotate the bootstrap
+variables after the initial account is created. Additional users must be
+created from the protected Users screen and receive a least-privilege role
+from the permission registry.
+
+New users receive their sign-in details by email and must replace the temporary
+password on first sign-in. Existing users can reset their password from the
+back-office header or request a single-use reset email from the sign-in page.
+Reset requests only issue links for active accounts and never create accounts.
+
+The current portal provides the secure shell, permission checks, user
+management and a unified lead inbox. The inbox reads inquiries, maturity scans
+and newsletter subscriptions from the existing private stores without exposing
+stored submissions through public routes.
