@@ -9,19 +9,20 @@ import { newsStories } from "@/lib/news-content";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
     "",
-    "/erp-implementation",
-    "/erp-architecture-data-security",
-    "/erp-modules",
-    "/erp-periodic-table",
+    "/erp",
+    "/erp/fundamentals/what-is-erp",
+    "/erp/fundamentals/erp-vs-crm",
+    "/erp/implementation",
+    "/erp/implementation/erpnext",
+    "/erp/modules",
+    "/erp/modules/periodic-table",
+    "/erp/architecture/reference",
+    "/erp/architecture/data-security",
     "/agentic-ai-comparison",
     "/ai-agent-vs-agentic-ai",
-    "/erp-reference-architecture",
-    "/erp-implementation/erpnext",
-    "/erp-vs-crm",
-    "/what-is-erp",
-    "/compare",
-    "/compare/netsuite-vs-oracle-fusion-erp",
-    "/compare/odoo-vs-netsuite",
+    "/erp/comparisons",
+    "/erp/comparisons/netsuite-vs-oracle-fusion-erp",
+    "/erp/comparisons/odoo-vs-netsuite",
     "/what-we-do",
     "/how-we-work",
     "/maturity-scan",
@@ -43,9 +44,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority:
         path === ""
           ? 1
-          : path === "/erp-implementation"
+          : path === "/erp/implementation"
             ? 0.9
-            : path === "/erp-vs-crm"
+            : path === "/erp/fundamentals/erp-vs-crm"
               ? 0.8
               : 0.7,
     })),

@@ -17,7 +17,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata(
   "ERP Architecture and Data Security",
   "Explore how ERP implementations can separate development, UAT and staging from live operations, isolate each client’s production data, and assess optional end-to-end encryption.",
-  "/erp-architecture-data-security",
+  "/erp/architecture/data-security",
 );
 
 const commitments = [
@@ -60,7 +60,7 @@ export default function ErpArchitectureDataSecurityPage() {
         }
         description="A clear environment pipeline, isolated client production data and an optional encryption design for supported workflows."
       >
-        <ButtonLink href="/erp-implementation" secondary className="border-white/30 text-white hover:bg-white/10">
+        <ButtonLink href="/erp/implementation" secondary className="border-white/30 text-white hover:bg-white/10">
           Explore ERP implementation
         </ButtonLink>
       </PageHero>
@@ -182,7 +182,7 @@ export default function ErpArchitectureDataSecurityPage() {
           </div>
           <Link
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface"
-            href="/erp-implementation"
+            href="/erp/implementation"
           >
             ERP implementation
             <ArrowUpRight />

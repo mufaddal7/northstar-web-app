@@ -19,7 +19,7 @@ export function ErpPeriodicTablePromo() {
         </div>
         <Link
           className="inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-brand-gold px-4 py-2 text-sm font-bold text-brand-navy transition-colors hover:bg-brand-gold-light"
-          href="/erp-periodic-table"
+          href="/erp/modules/periodic-table"
         >
           Explore the table <ArrowUpRight />
         </Link>

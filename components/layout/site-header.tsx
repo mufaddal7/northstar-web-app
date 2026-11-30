@@ -38,18 +38,18 @@ const menuGroups: MenuGroup[] = [
       },
       {
         label: "ERPNext implementation",
-        href: "/erp-implementation/erpnext",
+        href: "/erp/implementation/erpnext",
       },
       {
         label: "ERP modules",
-        href: "/erp-modules",
+        href: "/erp/modules",
       },
       {
         label: "ERP architecture & security",
-        href: "/erp-architecture-data-security",
+        href: "/erp/architecture/data-security",
       },
-      { label: "ERP comparisons", href: "/compare" },
-      { label: "ERP vs CRM", href: "/erp-vs-crm" },
+      { label: "ERP comparisons", href: "/erp/comparisons" },
+      { label: "ERP vs CRM", href: "/erp/fundamentals/erp-vs-crm" },
     ],
     columns: pillars.map((pillar) => ({
       title: pillar.name,
@@ -101,10 +101,10 @@ const menuGroups: MenuGroup[] = [
 ];
 
 const mobileLinks = [
-  { label: "ERP", href: "/erp-implementation" },
-  { label: "ERP modules", href: "/erp-modules" },
-  { label: "ERP architecture & security", href: "/erp-architecture-data-security" },
-  { label: "ERP comparisons", href: "/compare" },
+  { label: "ERP", href: "/erp" },
+  { label: "ERP modules", href: "/erp/modules" },
+  { label: "ERP architecture & security", href: "/erp/architecture/data-security" },
+  { label: "ERP comparisons", href: "/erp/comparisons" },
   { label: "🚀 Business modernization scan", href: "/maturity-scan" },
   { label: "Industries", href: "/industries" },
   { label: "News", href: "/news" },
@@ -187,7 +187,7 @@ export function SiteHeader() {
         >
           <Link
             className="rounded-sm px-3 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold focus-visible:bg-surface-muted"
-            href="/erp-implementation"
+            href="/erp"
             onClick={() => setActiveMenu(null)}
             onFocus={() => setActiveMenu(null)}
             onMouseEnter={() => setActiveMenu(null)}

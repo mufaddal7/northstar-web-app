@@ -17,7 +17,7 @@ const pageDescription =
 export const metadata: Metadata = pageMetadata(
   pageTitle,
   pageDescription,
-  "/erp-implementation/erpnext",
+  "/erp/implementation/erpnext",
 );
 
 const serviceSchema = {
@@ -31,7 +31,7 @@ const serviceSchema = {
     name: "Northstar",
     url: SITE_URL,
   },
-  url: `${SITE_URL}/erp-implementation/erpnext`,
+  url: `${SITE_URL}/erp/implementation/erpnext`,
 };
 
 const businessAreas = [

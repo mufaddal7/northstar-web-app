@@ -6,7 +6,7 @@ import { Eyebrow, PageHero, Section, SectionHeading, Shell } from "@/components/
 import { pageMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site-data";
 
-const pagePath = "/compare/netsuite-vs-oracle-fusion-erp";
+const pagePath = "/erp/comparisons/netsuite-vs-oracle-fusion-erp";
 const pageTitle =
   "NetSuite vs Oracle Fusion Cloud ERP: Which One Fits Your Business?";
 const pageDescription =
@@ -198,7 +198,7 @@ export default function NetSuiteVsOracleFusionPage() {
           />
           <Link
             className="inline-flex min-h-12 items-center gap-2 text-sm font-bold text-brand-gold-light hover:underline"
-            href="/compare"
+            href="/erp/comparisons"
           >
             All comparisons <ArrowUpRight className="h-4 w-4" />
           </Link>

@@ -79,7 +79,7 @@ export const insightContent: Record<InsightSlug, InsightContent> = {
       copy:
         "Northstar begins with process fit, information flows and adoption needs. The result is a practical view of what to improve now and what, if anything, should change in the system.",
       label: "Explore ERP implementation",
-      href: "/erp-implementation",
+      href: "/erp/implementation",
     },
     cta: {
       title: "Find out whether your ERP needs tuning or a new direction.",

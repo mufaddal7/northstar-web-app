@@ -14,7 +14,7 @@ const pageDescription =
 export const metadata: Metadata = pageMetadata(
   pageTitle,
   pageDescription,
-  "/erp-modules",
+  "/erp/modules",
 );
 
 export default function ErpModulesPage() {
@@ -40,7 +40,7 @@ export default function ErpModulesPage() {
           </div>
           <Link
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface-muted"
-            href="/erp-implementation"
+            href="/erp/implementation"
           >
             Explore ERP implementation
             <ArrowUpRight />

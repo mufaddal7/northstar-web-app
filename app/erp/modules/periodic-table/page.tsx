@@ -10,7 +10,7 @@ import { SITE_URL } from "@/lib/site-data";
 const pageTitle = "The Periodic Table of ERP | ERP Capability Map and all ERP Modules";
 const pageDescription =
   "Explore the business capabilities, data foundations and intelligent workflows that make up a modern ERP operating model.";
-const pagePath = "/erp-periodic-table";
+const pagePath = "/erp/modules/periodic-table";
 
 const baseMetadata = pageMetadata(pageTitle, pageDescription, pagePath);
 
@@ -61,7 +61,7 @@ export default function ErpPeriodicTablePage() {
           </div>
           <Link
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface"
-            href="/erp-modules"
+            href="/erp/modules"
           >
             Browse ERP modules <ArrowUpRight />
           </Link>

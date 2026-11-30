@@ -23,7 +23,7 @@ const pageDescription =
 export const metadata: Metadata = pageMetadata(
   pageTitle,
   pageDescription,
-  "/erp-implementation",
+  "/erp/implementation",
 );
 
 const serviceSchema = {
@@ -37,7 +37,7 @@ const serviceSchema = {
     name: "Northstar",
     url: SITE_URL,
   },
-  url: `${SITE_URL}/erp-implementation`,
+  url: `${SITE_URL}/erp/implementation`,
 };
 
 const businessAreas = [
@@ -202,7 +202,7 @@ export default function ErpImplementationPage() {
           </div>
           <Link
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface"
-            href="/erp-reference-architecture"
+            href="/erp/architecture/reference"
           >
             View reference architecture <ArrowUpRight />
           </Link>
@@ -232,7 +232,7 @@ export default function ErpImplementationPage() {
           </div>
           <Link
             className="mt-7 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-            href="/erp-modules"
+            href="/erp/modules"
           >
             Explore the full ERP module guide
             <ArrowUpRight />
@@ -306,14 +306,14 @@ export default function ErpImplementationPage() {
           <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-1">
             <Link
               className="inline-flex min-h-12 items-center justify-between gap-3 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold focus-visible:outline-offset-2"
-              href="/erp-architecture-data-security#environment-isolation"
+              href="/erp/architecture/data-security#environment-isolation"
             >
               On-demand environment isolation
               <ArrowUpRight />
             </Link>
             <Link
               className="inline-flex min-h-12 items-center justify-between gap-3 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold focus-visible:outline-offset-2"
-              href="/erp-architecture-data-security#end-to-end-encryption"
+              href="/erp/architecture/data-security#end-to-end-encryption"
             >
               End-to-end encryption options
               <ArrowUpRight />
@@ -337,7 +337,7 @@ export default function ErpImplementationPage() {
           </div>
           <Link
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface"
-            href="/erp-implementation/erpnext"
+            href="/erp/implementation/erpnext"
           >
             ERPNext implementation <ArrowUpRight />
           </Link>
@@ -358,14 +358,14 @@ export default function ErpImplementationPage() {
             </p>
             <Link
               className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-              href="/what-is-erp"
+              href="/erp/fundamentals/what-is-erp"
             >
               New to ERP? Read the plain-language guide <ArrowUpRight />
             </Link>
           </div>
           <Link
             className="inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-            href="/erp-vs-crm"
+            href="/erp/fundamentals/erp-vs-crm"
           >
             Compare ERP and CRM <ArrowUpRight />
           </Link>

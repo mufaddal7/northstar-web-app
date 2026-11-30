@@ -111,7 +111,7 @@ export const maturityQuestions: MaturityQuestion[] = [
         nextStep:
           "Inventory the systems and hand-offs in one priority workflow, including who owns each record.",
         serviceLabel: "ERP implementation",
-        serviceHref: "/erp-implementation",
+        serviceHref: "/erp/implementation",
       },
       {
         id: "managed-interfaces",
@@ -139,7 +139,7 @@ export const maturityQuestions: MaturityQuestion[] = [
         nextStep:
           "Choose one recurring file-based hand-off and assess its volume, error handling and source-of-truth needs.",
         serviceLabel: "ERP implementation",
-        serviceHref: "/erp-implementation",
+        serviceHref: "/erp/implementation",
       },
       {
         id: "intentional-architecture",
@@ -342,7 +342,7 @@ export const maturityQuestions: MaturityQuestion[] = [
         nextStep:
           "Identify affected roles and give them a way to practice and report issues before and after launch.",
         serviceLabel: "ERP implementation",
-        serviceHref: "/erp-implementation",
+        serviceHref: "/erp/implementation",
       },
       {
         id: "embedded-ownership",
@@ -356,7 +356,7 @@ export const maturityQuestions: MaturityQuestion[] = [
         nextStep:
           "Use adoption evidence and user feedback to prioritize the next improvement cycle.",
         serviceLabel: "ERP implementation",
-        serviceHref: "/erp-implementation",
+        serviceHref: "/erp/implementation",
       },
       {
         id: "late-involvement",
@@ -384,7 +384,7 @@ export const maturityQuestions: MaturityQuestion[] = [
         nextStep:
           "Review recurring user feedback with process owners and convert the most important themes into improvements.",
         serviceLabel: "ERP implementation",
-        serviceHref: "/erp-implementation",
+        serviceHref: "/erp/implementation",
       },
       {
         id: "local-champions",
@@ -398,7 +398,7 @@ export const maturityQuestions: MaturityQuestion[] = [
         nextStep:
           "Give champions a defined role, involve managers and plan support for users who need more help.",
         serviceLabel: "ERP implementation",
-        serviceHref: "/erp-implementation",
+        serviceHref: "/erp/implementation",
       },
     ],
   },

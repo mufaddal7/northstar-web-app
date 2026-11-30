@@ -8,13 +8,13 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata(
   "ERP Software Comparisons for Business Leaders",
   "Compare ERP platforms and business systems by fit, capability, implementation needs and total cost. Start with Northstar’s practical ERP comparisons.",
-  "/compare",
+  "/erp/comparisons",
 );
 
 const comparisons = [
   {
     category: "ERP platforms",
-    href: "/compare/netsuite-vs-oracle-fusion-erp",
+    href: "/erp/comparisons/netsuite-vs-oracle-fusion-erp",
     title: "NetSuite vs Oracle Fusion Cloud ERP",
     summary:
       "Compare product scope, modules, pricing considerations and implementation factors to decide which Oracle ERP is a better fit for your operating model.",
@@ -22,7 +22,7 @@ const comparisons = [
   },
   {
     category: "ERP platforms",
-    href: "/compare/odoo-vs-netsuite",
+    href: "/erp/comparisons/odoo-vs-netsuite",
     title: "Odoo vs NetSuite",
     summary:
       "Compare Odoo Enterprise and NetSuite across functional scale, five-year cost, deployment control, APIs, DevOps and ownership risk.",
@@ -38,7 +38,7 @@ const comparisons = [
   },
   {
     category: "Business systems",
-    href: "/erp-vs-crm",
+    href: "/erp/fundamentals/erp-vs-crm",
     title: "ERP vs CRM",
     summary:
       "Understand how ERP and CRM support different work, where their responsibilities meet, and when connecting both systems makes sense.",

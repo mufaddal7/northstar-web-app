@@ -13,7 +13,7 @@ import {
 import { pageMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site-data";
 
-const pagePath = "/what-is-erp";
+const pagePath = "/erp/fundamentals/what-is-erp";
 const pageTitle = "What Is ERP? Meaning, Modules, Benefits & Examples";
 const pageDescription =
   "Learn what ERP means, how enterprise resource planning software works, common modules and benefits, and how to decide whether ERP is right for your business.";
@@ -508,7 +508,7 @@ export default function WhatIsErpPage() {
             businesses use separate products together. See{" "}
             <Link
               className="font-semibold text-brand-gold underline underline-offset-2"
-              href="/erp-vs-crm"
+              href="/erp/fundamentals/erp-vs-crm"
             >
               ERP vs CRM: how the systems differ
             </Link>{" "}
@@ -591,7 +591,7 @@ export default function WhatIsErpPage() {
             </p>
             <Link
               className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-              href="/compare"
+              href="/erp/comparisons"
             >
               Explore ERP comparisons
               <ArrowUpRight className="h-4 w-4" />
@@ -639,7 +639,7 @@ export default function WhatIsErpPage() {
             For a practical overview of delivery, see{" "}
             <Link
               className="font-semibold text-brand-gold underline underline-offset-2"
-              href="/erp-implementation"
+              href="/erp/implementation"
             >
               how ERP implementation works
             </Link>

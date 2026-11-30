@@ -93,7 +93,7 @@ export function ErpModuleExplorer() {
         </p>
         <Link
           className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-          href="/erp-reference-architecture"
+          href="/erp/architecture/reference"
         >
           View the full reference architecture <ArrowUpRight />
         </Link>

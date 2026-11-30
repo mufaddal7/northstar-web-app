@@ -454,7 +454,7 @@ export const industries = [
       "Cost, margin and delivery reporting",
     ],
     services: [
-      ["ERP implementation", "/erp-implementation"],
+      ["ERP implementation", "/erp/implementation"],
       [
         "Process & workflow optimization",
         "/what-we-do/modernize/process-workflow-optimization",
@@ -476,7 +476,7 @@ export const industries = [
       "Margin, stock and service-level visibility",
     ],
     services: [
-      ["ERP implementation", "/erp-implementation"],
+      ["ERP implementation", "/erp/implementation"],
       [
         "CRM & customer operations",
         "/what-we-do/modernize/crm-customer-operations",
@@ -498,7 +498,7 @@ export const industries = [
       "Sales and customer behaviour reporting",
     ],
     services: [
-      ["ERP implementation", "/erp-implementation"],
+      ["ERP implementation", "/erp/implementation"],
       [
         "CRM & customer operations",
         "/what-we-do/modernize/crm-customer-operations",
@@ -518,7 +518,7 @@ export const industries = [
     ],
     services: [
       ["CRM & customer operations", "/what-we-do/modernize/crm-customer-operations"],
-      ["ERP implementation", "/erp-implementation"],
+      ["ERP implementation", "/erp/implementation"],
       ["Technology strategy", "/what-we-do/build/technology-strategy"],
     ],
   },
@@ -533,7 +533,7 @@ export const industries = [
       "Completion status, proof of delivery and customer communication",
     ],
     services: [
-      ["ERP implementation", "/erp-implementation"],
+      ["ERP implementation", "/erp/implementation"],
       [
         "Process & workflow optimization",
         "/what-we-do/modernize/process-workflow-optimization",

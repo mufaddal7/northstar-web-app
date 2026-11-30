@@ -7,7 +7,7 @@ import { Eyebrow, PageHero, Section, SectionHeading, Shell } from "@/components/
 import { pageMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site-data";
 
-const pagePath = "/compare/odoo-vs-netsuite";
+const pagePath = "/erp/comparisons/odoo-vs-netsuite";
 const pageTitle = "Odoo vs NetSuite: Which ERP Fits a Growing Business?";
 const pageDescription =
   "Compare Odoo Enterprise and Oracle NetSuite for a 150-employee manufacturing and distribution business across India, the US and UAE, including capability, TCO, architecture, APIs and implementation risk.";
@@ -188,7 +188,7 @@ export default function OdooVsNetSuitePage() {
         <div className="flex flex-col gap-3 sm:flex-row">
           <a className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-white/35 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/10" href="#quick-verdict">Compare the options</a>
           <ContactDialog initialInterest="ERP implementation" label="Discuss your ERP shortlist" />
-          <Link className="inline-flex min-h-12 items-center gap-2 text-sm font-bold text-brand-gold-light hover:underline" href="/compare">All comparisons <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link className="inline-flex min-h-12 items-center gap-2 text-sm font-bold text-brand-gold-light hover:underline" href="/erp/comparisons">All comparisons <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
       </PageHero>
 

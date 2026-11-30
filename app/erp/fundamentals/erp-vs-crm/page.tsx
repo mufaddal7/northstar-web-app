@@ -14,7 +14,7 @@ const pageDescription =
 export const metadata: Metadata = pageMetadata(
   pageTitle,
   pageDescription,
-  "/erp-vs-crm",
+  "/erp/fundamentals/erp-vs-crm",
 );
 
 const comparisonRows = [
@@ -236,7 +236,7 @@ export default function ErpVsCrmPage() {
             <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
               <Link
                 className="inline-flex items-center gap-2 text-sm font-bold text-brand-gold-light hover:underline"
-                href="/erp-implementation"
+                href="/erp/implementation"
               >
                 Explore ERP implementation <ArrowUpRight />
               </Link>

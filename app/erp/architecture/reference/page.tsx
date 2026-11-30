@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata(
   "ERP Reference Architecture",
   "Explore a conceptual ERP reference architecture showing the ERP core, connected plugins, platform services and experience channels.",
-  "/erp-reference-architecture",
+  "/erp/architecture/reference",
 );
 
 export default function ErpReferenceArchitecturePage() {
@@ -23,10 +23,10 @@ export default function ErpReferenceArchitecturePage() {
         description="Use this conceptual blueprint to discuss how business capabilities, extensions, platform services and user channels fit together before implementation scope is confirmed."
       >
         <div className="flex flex-wrap gap-3">
-          <ButtonLink href="/erp-modules">
+          <ButtonLink href="/erp/modules">
             Explore ERP modules <ArrowUpRight />
           </ButtonLink>
-          <ButtonLink href="/erp-implementation" secondary className="border-white/30 text-white hover:bg-white/10">
+          <ButtonLink href="/erp/implementation" secondary className="border-white/30 text-white hover:bg-white/10">
             Plan an implementation <ArrowUpRight />
           </ButtonLink>
         </div>
@@ -52,7 +52,7 @@ export default function ErpReferenceArchitecturePage() {
           </div>
           <Link
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-5 py-3 text-sm font-bold transition-colors hover:border-brand-gold hover:bg-surface"
-            href="/erp-modules"
+            href="/erp/modules"
           >
             Open ERP module guide <ArrowUpRight />
           </Link>
