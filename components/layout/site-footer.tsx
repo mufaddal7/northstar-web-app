@@ -38,6 +38,7 @@ export function SiteFooter() {
             <Link href="/erp/modules">ERP modules</Link>
             <Link href="/erp/architecture/data-security">ERP architecture &amp; security</Link>
             <Link href="/erp/fundamentals/what-is-erp">What is ERP?</Link>
+            <Link href="/compare">Comparisons</Link>
             <Link href="/erp/comparisons">ERP comparisons</Link>
             <Link href="/erp/fundamentals/erp-vs-crm">ERP vs CRM</Link>
             <Link href="/what-we-do/modernize">Modernize</Link>

@@ -64,11 +64,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/compare",
-        destination: "/erp/comparisons",
-        permanent: true,
-      },
-      {
         source: "/compare/netsuite-vs-oracle-fusion-erp",
         destination: "/erp/comparisons/netsuite-vs-oracle-fusion-erp",
         permanent: true,

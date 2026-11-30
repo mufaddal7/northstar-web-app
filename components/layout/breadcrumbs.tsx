@@ -7,7 +7,7 @@ import { getPillar, getService, insightArticles, SITE_URL } from "@/lib/site-dat
 const pageLabels: Record<string, string> = {
   "/about": "About Northstar",
   "/case-studies": "Case Studies",
-  "/compare": "ERP Comparisons",
+  "/compare": "Comparisons",
   "/compare/netsuite-vs-oracle-fusion-erp":
     "NetSuite vs Oracle Fusion Cloud ERP",
   "/compare/odoo-vs-netsuite": "Odoo vs NetSuite",

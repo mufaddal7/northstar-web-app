@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/erp/modules/periodic-table",
     "/erp/architecture/reference",
     "/erp/architecture/data-security",
+    "/compare",
     "/agentic-ai-comparison",
     "/ai-agent-vs-agentic-ai",
     "/erp/comparisons",
