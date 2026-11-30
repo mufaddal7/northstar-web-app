@@ -422,7 +422,7 @@ function MenuContent({
           {menu.overview.label}
         </Link>
       ) : null}
-      {menu.featured?.length ? (
+      {/* {menu.featured?.length ? (
         <div className="mb-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-border pb-4">
           <span className="px-2 text-xs font-semibold text-muted">
             Also explore
@@ -438,7 +438,7 @@ function MenuContent({
             </Link>
           ))}
         </div>
-      ) : null}
+      ) : null} */}
       <div
         className={`grid gap-5 ${
           mobile
