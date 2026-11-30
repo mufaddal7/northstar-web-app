@@ -5,7 +5,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { Brand } from "@/components/layout";
 import { ContactDialog } from "@/components/lead-capture";
 import { ThemeToggle } from "@/components/layout";
-import { pillars } from "@/lib/site-data";
+import { insightArticles, pillars } from "@/lib/site-data";
 
 type MenuLink = {
   label: string;
@@ -68,7 +68,6 @@ const menuGroups: MenuGroup[] = [
         title: "About Northstar",
         links: [
           { label: "About", href: "/about" },
-          { label: "Case studies", href: "/case-studies" },
           { label: "News", href: "/news" },
         ],
       },
@@ -78,6 +77,27 @@ const menuGroups: MenuGroup[] = [
       },
     ],
   },
+  {
+    id: "how-we-work",
+    label: "How we work",
+    overview: { label: "How we work", href: "/how-we-work" },
+    columns: [
+      {
+        title: "Explore",
+        links: [{ label: "Case studies", href: "/case-studies" }],
+      },
+    ],
+  },
+  {
+    id: "insights",
+    label: "Insights",
+    overview: { label: "View all insights", href: "/insights" },
+    featured: insightArticles.slice(0, 3).map(({ slug, title }) => ({
+      label: title,
+      href: `/insights/${slug}`,
+    })),
+    columns: [],
+  },
 ];
 
 const mobileLinks = [
@@ -86,9 +106,7 @@ const mobileLinks = [
   { label: "ERP architecture & security", href: "/erp-architecture-data-security" },
   { label: "ERP comparisons", href: "/compare" },
   { label: "🚀 Business modernization scan", href: "/maturity-scan" },
-  { label: "How we work", href: "/how-we-work" },
   { label: "Industries", href: "/industries" },
-  { label: "Insights", href: "/insights" },
   { label: "News", href: "/news" },
   { label: "Newsletter", href: "/#newsletter" },
 ];
@@ -142,7 +160,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-surface/95 backdrop-blur-md">
       <div
-        className="relative mx-auto flex min-h-[72px] w-full max-w-[1440px] items-center justify-between gap-5 px-[clamp(1.25rem,4vw,4rem)]"
+        className="relative flex min-h-[72px] w-full items-center justify-between gap-3 px-4 sm:gap-5 sm:px-6 lg:px-8"
         onBlur={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
             setActiveMenu(null);
@@ -196,15 +214,17 @@ export function SiteHeader() {
                 onActivate={() => setActiveMenu(menu.id)}
               />
             ))}
-          <Link
-            className="rounded-sm px-3 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold focus-visible:bg-surface-muted"
-            href="/how-we-work"
-            onClick={() => setActiveMenu(null)}
-            onFocus={() => setActiveMenu(null)}
-            onMouseEnter={() => setActiveMenu(null)}
-          >
-            How we work
-          </Link>
+          {menuGroups
+            .filter(({ id }) => id === "how-we-work")
+            .map((menu) => (
+              <MenuTrigger
+                active={activeMenu === menu.id}
+                desktopPanelId={desktopPanelId}
+                key={menu.id}
+                menu={menu}
+                onActivate={() => setActiveMenu(menu.id)}
+              />
+            ))}
           <Link
             className="rounded-sm px-3 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold focus-visible:bg-surface-muted"
             href="/industries"
@@ -214,15 +234,17 @@ export function SiteHeader() {
           >
             Industries
           </Link>
-          <Link
-            className="rounded-sm px-3 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold focus-visible:bg-surface-muted"
-            href="/insights"
-            onClick={() => setActiveMenu(null)}
-            onFocus={() => setActiveMenu(null)}
-            onMouseEnter={() => setActiveMenu(null)}
-          >
-            Insights
-          </Link>
+          {menuGroups
+            .filter(({ id }) => id === "insights")
+            .map((menu) => (
+              <MenuTrigger
+                active={activeMenu === menu.id}
+                desktopPanelId={desktopPanelId}
+                key={menu.id}
+                menu={menu}
+                onActivate={() => setActiveMenu(menu.id)}
+              />
+            ))}
           {menuGroups
             .filter(({ id }) => id === "company")
             .map((menu) => (
@@ -381,22 +403,47 @@ function MenuTrigger({
   onActivate: () => void;
 }) {
   return (
-    <button
-      aria-controls={desktopPanelId}
-      aria-expanded={active}
-      className="inline-flex items-center gap-1.5 rounded-sm px-3 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold focus-visible:bg-surface-muted"
-      onClick={onActivate}
-      onFocus={onActivate}
+    <div
+      className="inline-flex items-center rounded-sm text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold focus-within:bg-surface-muted"
       onMouseEnter={onActivate}
-      type="button"
     >
-      {menu.label}
-      <ChevronDown
-        className={`h-4 w-4 transition-transform duration-200 ${
-          active ? "rotate-180" : ""
-        }`}
-      />
-    </button>
+      {menu.overview ? (
+        <Link
+          className="rounded-sm px-3 py-3 focus-visible:outline-none"
+          href={menu.overview.href}
+          onClick={() => onActivate()}
+          onFocus={onActivate}
+        >
+          {menu.label}
+        </Link>
+      ) : (
+        <button
+          aria-controls={desktopPanelId}
+          aria-expanded={active}
+          className="rounded-sm px-3 py-3 focus-visible:outline-none"
+          onClick={onActivate}
+          onFocus={onActivate}
+          type="button"
+        >
+          {menu.label}
+        </button>
+      )}
+      <button
+        aria-controls={desktopPanelId}
+        aria-expanded={active}
+        aria-label={`Expand ${menu.label} menu`}
+        className="rounded-sm px-2 py-3 focus-visible:outline-none"
+        onClick={onActivate}
+        onFocus={onActivate}
+        type="button"
+      >
+        <ChevronDown
+          className={`h-4 w-4 transition-transform duration-200 ${
+            active ? "rotate-180" : ""
+          }`}
+        />
+      </button>
+    </div>
   );
 }
 
@@ -422,23 +469,25 @@ function MenuContent({
           {menu.overview.label}
         </Link>
       ) : null}
-      {/* {menu.featured?.length ? (
-        <div className="mb-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-border pb-4">
-          <span className="px-2 text-xs font-semibold text-muted">
-            Also explore
-          </span>
-          {menu.featured.map((link) => (
-            <Link
-              className="rounded-sm px-2 py-1 text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted hover:text-brand-gold"
-              href={link.href}
-              key={link.href}
-              onClick={onNavigate}
-            >
-              {link.label}
-            </Link>
-          ))}
+      {menu.featured?.length ? (
+        <div className="mb-5 border-b border-border pb-5">
+          <p className="px-2 pb-2 text-xs font-bold uppercase tracking-[0.12em] text-brand-gold">
+            Latest insights
+          </p>
+          <div className="grid gap-2 sm:grid-cols-3">
+            {menu.featured.map((link) => (
+              <Link
+                className="rounded-sm border border-border px-3 py-3 text-sm font-semibold leading-5 text-foreground transition-colors hover:border-brand-gold hover:bg-surface-muted hover:text-brand-gold"
+                href={link.href}
+                key={link.href}
+                onClick={onNavigate}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
         </div>
-      ) : null} */}
+      ) : null}
       <div
         className={`grid gap-5 ${
           mobile
