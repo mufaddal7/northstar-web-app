@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Brand } from "@/components/layout";
 import { NewsletterForm } from "@/components/forms";
 import { Shell } from "@/components/ui";
-import { BOOKING_URL, WHATSAPP_URL } from "@/lib/site-data";
+import { BOOKING_URL, pillars, WHATSAPP_URL } from "@/lib/site-data";
 
 export function SiteFooter() {
   return (
@@ -20,8 +20,7 @@ export function SiteFooter() {
               News and insights, in your inbox.
             </h2>
             <p className="mt-2 text-sm leading-6 text-white/65">
-              Occasional perspectives on business systems, data and
-              technology.
+              Occasional perspectives on business systems, data and technology.
             </p>
           </div>
           <NewsletterForm source="footer" variant="footer" />
@@ -29,24 +28,26 @@ export function SiteFooter() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Brand inverse />
-            <p className="mt-4 max-w-xs text-sm leading-6">Transform what matters. Build what&apos;s next.</p>
+            <p className="mt-4 max-w-xs text-sm leading-6">
+              Transform what matters. Build what&apos;s next.
+            </p>
           </div>
           <div className="flex flex-col items-start gap-3 text-sm">
-            <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-brand-gold-light">What we do</p>
-            <Link href="/erp">ERP documentation</Link>
-            <Link href="/erp/implementation">ERP implementation</Link>
-            <Link href="/erp/modules">ERP modules</Link>
-            <Link href="/erp/architecture/data-security">ERP architecture &amp; security</Link>
-            <Link href="/erp/fundamentals/what-is-erp">What is ERP?</Link>
-            <Link href="/compare">Comparisons</Link>
-            <Link href="/erp/comparisons">ERP comparisons</Link>
-            <Link href="/erp/fundamentals/erp-vs-crm">ERP vs CRM</Link>
-            <Link href="/what-we-do/modernize">Modernize</Link>
-            <Link href="/what-we-do/intelligence">Intelligence</Link>
-            <Link href="/what-we-do/build">Build</Link>
+            <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-brand-gold-light">
+              What we do
+            </p>
+            <Link href="/what-we-do">All services</Link>
+            {pillars.map((pillar) => (
+              <Link key={pillar.slug} href={`/what-we-do/${pillar.slug}`}>
+                {pillar.name}
+              </Link>
+            ))}
+            <Link href="/erp">ERP</Link>
           </div>
           <div className="flex flex-col items-start gap-3 text-sm">
-            <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-brand-gold-light">Company</p>
+            <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-brand-gold-light">
+              Explore
+            </p>
             <Link href="/how-we-work">How we work</Link>
             <Link href="/industries">Industries</Link>
             <Link href="/case-studies">Case studies</Link>
@@ -55,7 +56,9 @@ export function SiteFooter() {
             <Link href="/about">About</Link>
           </div>
           <div className="flex flex-col items-start gap-3 text-sm">
-            <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-brand-gold-light">Connect</p>
+            <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-brand-gold-light">
+              Connect
+            </p>
             <a href="mailto:hello@northstar53.com">hello@northstar53.com</a>
             <a href="tel:+916268535490">+91 62685 35490</a>
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
