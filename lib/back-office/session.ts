@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { cache } from "react";
 import {
   createBackOfficeSession,
   getBackOfficeUserBySession,
@@ -22,11 +23,13 @@ export async function establishBackOfficeSession(userId: string) {
   });
 }
 
-export async function getCurrentBackOfficeUser(): Promise<BackOfficeUser | undefined> {
-  const token = (await cookies()).get(SESSION_COOKIE)?.value;
-  if (!token) return undefined;
-  return getBackOfficeUserBySession(token);
-}
+export const getCurrentBackOfficeUser = cache(
+  async (): Promise<BackOfficeUser | undefined> => {
+    const token = (await cookies()).get(SESSION_COOKIE)?.value;
+    if (!token) return undefined;
+    return getBackOfficeUserBySession(token);
+  },
+);
 
 export async function clearBackOfficeSession() {
   const cookieStore = await cookies();

@@ -94,78 +94,82 @@ export async function ensureBackOfficeSchema() {
   if (!schemaReady) {
     schemaReady = (async () => {
       const db = getSql();
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_users (
-          id UUID PRIMARY KEY,
-          email TEXT NOT NULL UNIQUE,
-          name TEXT NOT NULL,
-          password_hash TEXT NOT NULL,
-          status TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'disabled')),
-          created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-          updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-        )
-      `;
-      await db`
-        ALTER TABLE back_office_users
-        ADD COLUMN IF NOT EXISTS must_reset_password BOOLEAN NOT NULL DEFAULT FALSE
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_roles (
-          name TEXT PRIMARY KEY,
-          label TEXT NOT NULL,
-          description TEXT NOT NULL
-        )
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_permissions (
-          key TEXT PRIMARY KEY,
-          description TEXT NOT NULL
-        )
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_role_permissions (
-          role_name TEXT NOT NULL REFERENCES back_office_roles(name) ON DELETE CASCADE,
-          permission_key TEXT NOT NULL REFERENCES back_office_permissions(key) ON DELETE CASCADE,
-          PRIMARY KEY (role_name, permission_key)
-        )
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_user_roles (
-          user_id UUID NOT NULL REFERENCES back_office_users(id) ON DELETE CASCADE,
-          role_name TEXT NOT NULL REFERENCES back_office_roles(name) ON DELETE RESTRICT,
-          PRIMARY KEY (user_id, role_name)
-        )
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_sessions (
-          token_hash TEXT PRIMARY KEY,
-          user_id UUID NOT NULL REFERENCES back_office_users(id) ON DELETE CASCADE,
-          expires_at TIMESTAMPTZ NOT NULL,
-          created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-          last_seen_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-        )
-      `;
+      await Promise.all([
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_users (
+            id UUID PRIMARY KEY,
+            email TEXT NOT NULL UNIQUE,
+            name TEXT NOT NULL,
+            password_hash TEXT NOT NULL,
+            status TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'disabled')),
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+            updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+          )
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_roles (
+            name TEXT PRIMARY KEY,
+            label TEXT NOT NULL,
+            description TEXT NOT NULL
+          )
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_permissions (
+            key TEXT PRIMARY KEY,
+            description TEXT NOT NULL
+          )
+        `,
+      ]);
+      await Promise.all([
+        db`
+          ALTER TABLE back_office_users
+          ADD COLUMN IF NOT EXISTS must_reset_password BOOLEAN NOT NULL DEFAULT FALSE
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_role_permissions (
+            role_name TEXT NOT NULL REFERENCES back_office_roles(name) ON DELETE CASCADE,
+            permission_key TEXT NOT NULL REFERENCES back_office_permissions(key) ON DELETE CASCADE,
+            PRIMARY KEY (role_name, permission_key)
+          )
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_user_roles (
+            user_id UUID NOT NULL REFERENCES back_office_users(id) ON DELETE CASCADE,
+            role_name TEXT NOT NULL REFERENCES back_office_roles(name) ON DELETE RESTRICT,
+            PRIMARY KEY (user_id, role_name)
+          )
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_sessions (
+            token_hash TEXT PRIMARY KEY,
+            user_id UUID NOT NULL REFERENCES back_office_users(id) ON DELETE CASCADE,
+            expires_at TIMESTAMPTZ NOT NULL,
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+            last_seen_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+          )
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_audit_log (
+            id UUID PRIMARY KEY,
+            user_id UUID REFERENCES back_office_users(id) ON DELETE SET NULL,
+            action TEXT NOT NULL,
+            target TEXT,
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+          )
+        `,
+        db`
+          CREATE TABLE IF NOT EXISTS back_office_password_reset_tokens (
+            token_hash TEXT PRIMARY KEY,
+            user_id UUID NOT NULL REFERENCES back_office_users(id) ON DELETE CASCADE,
+            expires_at TIMESTAMPTZ NOT NULL,
+            used_at TIMESTAMPTZ,
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+          )
+        `,
+      ]);
       await db`
         CREATE INDEX IF NOT EXISTS back_office_sessions_user_id_idx
           ON back_office_sessions(user_id)
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_audit_log (
-          id UUID PRIMARY KEY,
-          user_id UUID REFERENCES back_office_users(id) ON DELETE SET NULL,
-          action TEXT NOT NULL,
-          target TEXT,
-          created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-        )
-      `;
-      await db`
-        CREATE TABLE IF NOT EXISTS back_office_password_reset_tokens (
-          token_hash TEXT PRIMARY KEY,
-          user_id UUID NOT NULL REFERENCES back_office_users(id) ON DELETE CASCADE,
-          expires_at TIMESTAMPTZ NOT NULL,
-          used_at TIMESTAMPTZ,
-          created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-        )
       `;
       await seedBackOfficeRegistry();
     })()
@@ -183,29 +187,27 @@ export async function ensureBackOfficeSchema() {
 
 async function seedBackOfficeRegistry() {
   const db = getSql();
-  for (const { name, label, description } of BACK_OFFICE_ROLES) {
-    await db`
+  await Promise.all([
+    ...BACK_OFFICE_ROLES.map(({ name, label, description }) => db`
       INSERT INTO back_office_roles (name, label, description)
       VALUES (${name}, ${label}, ${description})
       ON CONFLICT (name) DO UPDATE SET label = EXCLUDED.label, description = EXCLUDED.description
-    `;
-  }
-  for (const permission of Object.values(PERMISSIONS)) {
-    await db`
+    `),
+    ...Object.values(PERMISSIONS).map((permission) => db`
       INSERT INTO back_office_permissions (key, description)
       VALUES (${permission}, ${permission})
       ON CONFLICT (key) DO NOTHING
-    `;
-  }
-  for (const [role, permissions] of Object.entries(rolePermissions)) {
-    for (const permission of permissions) {
-      await db`
+    `),
+  ]);
+  await Promise.all(
+    Object.entries(rolePermissions).flatMap(([role, permissions]) =>
+      permissions.map((permission) => db`
         INSERT INTO back_office_role_permissions (role_name, permission_key)
         VALUES (${role}, ${permission})
         ON CONFLICT DO NOTHING
-      `;
-    }
-  }
+      `),
+    ),
+  );
 }
 
 async function bootstrapOwner() {
