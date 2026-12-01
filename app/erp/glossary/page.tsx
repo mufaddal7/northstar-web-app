@@ -3,13 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
 import { CtaBand } from "@/components/sections";
 import { ErpGlossary } from "@/components/erp";
-import {
-  ButtonLink,
-  Eyebrow,
-  PageHero,
-  Section,
-  Shell,
-} from "@/components/ui";
+import { Eyebrow, Section, Shell } from "@/components/ui";
 import glossaryData from "@/lib/erp-glossary-data.json";
 import { pageMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site-data";
@@ -45,7 +39,12 @@ const structuredData = {
     {
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "ERP", item: `${SITE_URL}/erp` },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "ERP",
+          item: `${SITE_URL}/erp`,
+        },
         {
           "@type": "ListItem",
           position: 2,
@@ -64,66 +63,20 @@ export default function ErpGlossaryPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <PageHero
-        dark
-        eyebrow="ERP reference library"
-        title={
-          <>
-            ERP terms, explained{" "}
-            <span className="text-brand-gold">for the people using them.</span>
-          </>
-        }
-        description="Search clear, vendor-neutral definitions for ERP abbreviations, concepts and capabilities. Each entry includes a practical example so teams can connect the language to real business work."
-      >
-        <div className="flex flex-wrap gap-3">
-          <ButtonLink href="/erp/fundamentals/what-is-erp">
-            Start with ERP fundamentals <ArrowUpRight />
-          </ButtonLink>
-          <ButtonLink
-            href="/erp/modules"
-            secondary
-            className="border-white/30 text-white hover:bg-white/10"
-          >
-            Browse ERP modules <ArrowUpRight />
-          </ButtonLink>
-        </div>
-      </PageHero>
-
-      <Section tone="muted" className="!py-8 sm:!py-10">
-        <Shell>
-          <div className="grid gap-4 sm:grid-cols-3">
-            {[
-              ["413", "glossary entries"],
-              ["14", "knowledge domains"],
-              ["3", "complexity levels"],
-            ].map(([value, label]) => (
-              <div className="border-l-2 border-brand-gold pl-4" key={label}>
-                <p className="font-display text-3xl text-foreground">{value}</p>
-                <p className="mt-1 text-sm text-muted">{label}</p>
-              </div>
-            ))}
-          </div>
-        </Shell>
-      </Section>
-
-      <Section>
-        <Shell>
-          <div className="mb-10 max-w-3xl">
-            <Eyebrow>How to use this glossary</Eyebrow>
-            <h2 className="mt-2 font-display text-3xl leading-tight sm:text-5xl">
-              Find the term behind the workflow.
-            </h2>
-            <p className="mt-4 leading-7 text-muted">
-              ERP products use different labels for similar capabilities. Use
-              the glossary to understand the shared language, then validate
-              how a specific platform, edition or jurisdiction defines the
-              process.
-            </p>
-          </div>
-          <ErpGlossary />
-        </Shell>
-      </Section>
-
+      {/* <Shell> */}
+      <div className="max-w-3xl">
+        <Eyebrow>How to use this glossary</Eyebrow>
+        <h2 className="mt-2 font-display text-3xl leading-tight sm:text-5xl">
+          Find the term behind the workflow.
+        </h2>
+        <p className="mt-4 leading-7 text-muted">
+          ERP products use different labels for similar capabilities. Use the
+          glossary to understand the shared language, then validate how a
+          specific platform, edition or jurisdiction defines the process.
+        </p>
+      </div>
+      <ErpGlossary />
+      {/* </Shell> */}
       <Section tone="muted">
         <Shell className="grid gap-4 md:grid-cols-[1fr_auto] md:items-center">
           <div>

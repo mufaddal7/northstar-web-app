@@ -245,7 +245,7 @@ export function ErpGlossary() {
         </button>
       </div>
 
-      <div className="grid gap-3 md:grid-cols-2">
+      <div className="grid gap-3 md:grid-cols-3 lg:grid-cols-4">
         {filteredEntries.map((entry) => (
           <article
             className="scroll-mt-32 rounded-lg border border-border bg-surface p-5"
