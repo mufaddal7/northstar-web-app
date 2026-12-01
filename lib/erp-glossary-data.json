@@ -1,0 +1,3306 @@
+[
+  {
+    "term": "2-way match",
+    "full": "Two-way matching",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Comparing a supplier invoice with its purchase order before approval.",
+    "example": "Check billed price and quantity against PO terms."
+  },
+  {
+    "term": "3-way match",
+    "full": "Three-way matching",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Comparing purchase order, receipt and supplier invoice to validate billing.",
+    "example": "Hold billing for 100 units when only 95 were received."
+  },
+  {
+    "term": "3PL",
+    "full": "Third-Party Logistics",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Outsourcing logistics activities to an external provider.",
+    "example": "A logistics partner stores and ships online orders."
+  },
+  {
+    "term": "4-way match",
+    "full": "Four-way matching",
+    "category": "Procurement & Supplier Management",
+    "level": "Advanced",
+    "definition": "Matching purchase order, receipt, invoice and inspection or acceptance evidence.",
+    "example": "Pay only quantities accepted after quality inspection."
+  },
+  {
+    "term": "4PL",
+    "full": "Fourth-Party Logistics",
+    "category": "Inventory & Warehousing",
+    "level": "Advanced",
+    "definition": "A logistics integrator coordinating providers and supply-chain logistics across a broader network.",
+    "example": "One partner manages several warehouses and carriers."
+  },
+  {
+    "term": "ABAC",
+    "full": "Attribute-Based Access Control",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Evaluating access using attributes of users, resources, actions and context.",
+    "example": "Allow invoice access only to employees assigned to the invoice's company."
+  },
+  {
+    "term": "ABC analysis",
+    "full": "ABC inventory analysis",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Classifying inventory by relative importance, often annual consumption value.",
+    "example": "Count high-value A items more frequently."
+  },
+  {
+    "term": "Accounting period",
+    "full": "Accounting period",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "A time interval for posting and reporting accounting activity.",
+    "example": "Close the November ledger after reconciliation."
+  },
+  {
+    "term": "Accrual",
+    "full": "Accrual accounting",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Recognizing income and expenses when earned or incurred, not simply when cash moves.",
+    "example": "Record December electricity before the January payment."
+  },
+  {
+    "term": "Agentic ERP",
+    "full": "Agentic ERP",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Emerging approach embedding AI agents into ERP workflows to plan or execute authorized tasks.",
+    "example": "Investigate a stock shortage and propose purchasing actions."
+  },
+  {
+    "term": "Aging",
+    "full": "Receivables or payables aging",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Grouping outstanding balances by how long they are due or overdue.",
+    "example": "Show unpaid invoices in 0–30 and 31–60 day buckets."
+  },
+  {
+    "term": "AI",
+    "full": "Artificial Intelligence",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Beginner",
+    "definition": "Techniques enabling systems to perform tasks associated with human intelligence.",
+    "example": "Classify incoming supplier invoices automatically."
+  },
+  {
+    "term": "AI agent",
+    "full": "AI agent",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Software using AI to choose and perform actions toward a goal within defined permissions and constraints.",
+    "example": "Prepare a draft replenishment request for human approval."
+  },
+  {
+    "term": "AMC",
+    "full": "Annual Maintenance Contract",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "An agreement for specified maintenance services over a year.",
+    "example": "Provide quarterly servicing under a yearly contract."
+  },
+  {
+    "term": "Amortization",
+    "full": "Amortization",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Systematic allocation of an intangible asset's depreciable amount over its useful life, or repayment of debt in lending contexts.",
+    "example": "Expense a qualifying software license over its useful life."
+  },
+  {
+    "term": "Anomaly detection",
+    "full": "Anomaly detection",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Identifying unusual patterns or observations for investigation.",
+    "example": "Flag duplicate or unexpectedly high vendor payments."
+  },
+  {
+    "term": "AP",
+    "full": "Accounts Payable",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Amounts owed to suppliers and other creditors.",
+    "example": "An unpaid vendor bill of ₹20,000 appears in AP."
+  },
+  {
+    "term": "API",
+    "full": "Application Programming Interface",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Defined interface through which software components exchange data or invoke operations.",
+    "example": "An online store creates sales orders through ERP APIs."
+  },
+  {
+    "term": "API gateway",
+    "full": "API gateway",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Entry point managing API routing and cross-cutting controls such as authentication and rate limits.",
+    "example": "Expose authorized ERP services to partner applications."
+  },
+  {
+    "term": "APS",
+    "full": "Advanced Planning and Scheduling",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "Planning and scheduling using constraints, optimization or advanced heuristics.",
+    "example": "Sequence orders to minimize changeover while meeting due dates."
+  },
+  {
+    "term": "AQL",
+    "full": "Acceptance Quality Limit",
+    "category": "Quality & Asset Management",
+    "level": "Advanced",
+    "definition": "Sampling-plan parameter associated with acceptable process quality levels, not a guarantee about each lot.",
+    "example": "Choose a defined sampling plan for incoming inspection."
+  },
+  {
+    "term": "AR",
+    "full": "Accounts Receivable",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Amounts owed to the business by customers.",
+    "example": "A customer invoice due next month appears in AR."
+  },
+  {
+    "term": "AS-IS",
+    "full": "Current-state process",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Description of how a business operates today.",
+    "example": "Document the existing spreadsheet purchase process."
+  },
+  {
+    "term": "ASN",
+    "full": "Advance Shipping Notice",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Notification from a supplier describing an upcoming shipment.",
+    "example": "Receive pallet counts before the truck arrives."
+  },
+  {
+    "term": "ATO",
+    "full": "Assemble to Order",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Assembling stocked components into a final product after an order.",
+    "example": "Configure a PC from available parts."
+  },
+  {
+    "term": "ATP",
+    "full": "Available to Promise",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Quantity or date that can be committed using available and relevant planned supply after considering commitments.",
+    "example": "Promise 50 units next Friday based on receipts and existing orders."
+  },
+  {
+    "term": "ATS",
+    "full": "Applicant Tracking System",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Software managing candidates and recruitment stages.",
+    "example": "Track applications from interview to offer."
+  },
+  {
+    "term": "Audit trail",
+    "full": "Audit trail",
+    "category": "Tax, Compliance & Governance",
+    "level": "Beginner",
+    "definition": "Chronological evidence of relevant changes and actions within a system.",
+    "example": "Record who changed a bank account and when."
+  },
+  {
+    "term": "Available stock",
+    "full": "Available stock",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Quantity usable for new demand under defined reservation and stock-status rules.",
+    "example": "100 on hand minus 30 reserved leaves 70 available, if all are usable."
+  },
+  {
+    "term": "AWB",
+    "full": "Air Waybill",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Air cargo transport document evidencing carriage arrangements; generally non-negotiable.",
+    "example": "Track an air shipment using its AWB number."
+  },
+  {
+    "term": "Backflush",
+    "full": "Backflush consumption",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "Automatically recording material consumption from production events and predefined quantities.",
+    "example": "Completion of one chair deducts four legs based on BOM rules."
+  },
+  {
+    "term": "Backorder",
+    "full": "Backorder",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "Unfulfilled demand retained for later delivery when supply becomes available.",
+    "example": "Ship eight units now and two next week."
+  },
+  {
+    "term": "Batch / Lot",
+    "full": "Batch or lot number",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Identifier for a group of units produced or received together.",
+    "example": "Trace 500 bottles made on the same production run."
+  },
+  {
+    "term": "Batch production",
+    "full": "Batch production",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Manufacturing a specified group of items together in a production run.",
+    "example": "Produce 1,000 units in one mixing cycle."
+  },
+  {
+    "term": "BI",
+    "full": "Business Intelligence",
+    "category": "Data, Reporting & Analytics",
+    "level": "Beginner",
+    "definition": "Tools and practices for turning business data into reports and insights.",
+    "example": "Build a monthly regional sales dashboard."
+  },
+  {
+    "term": "Big bang",
+    "full": "Big-bang rollout",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Switching all designated users, sites or modules at one major transition point.",
+    "example": "Move all five branches to ERP on the same date."
+  },
+  {
+    "term": "Bin",
+    "full": "Storage bin",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Specific storage position within a warehouse.",
+    "example": "Store SKU A123 in aisle 4, rack B."
+  },
+  {
+    "term": "Blanket PO",
+    "full": "Blanket Purchase Order",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "A purchasing arrangement for repeated releases over a period or agreed limit.",
+    "example": "Order packaging as needed against annual terms."
+  },
+  {
+    "term": "BOL / B/L",
+    "full": "Bill of Lading",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Transport document evidencing receipt and carriage terms, with title functions in certain forms.",
+    "example": "A carrier issues a bill of lading for an ocean shipment."
+  },
+  {
+    "term": "BOM",
+    "full": "Bill of Materials",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Structured list of components and quantities required to make or assemble a product.",
+    "example": "A chair needs four legs, a seat and screws."
+  },
+  {
+    "term": "Bottleneck",
+    "full": "Bottleneck",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Resource or step limiting overall process throughput.",
+    "example": "Painting limits factory output despite excess assembly capacity."
+  },
+  {
+    "term": "BPR",
+    "full": "Business Process Reengineering",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Fundamental redesign of business processes to improve outcomes.",
+    "example": "Replace duplicate manual order entry with a single integrated workflow."
+  },
+  {
+    "term": "BRD",
+    "full": "Business Requirements Document",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Document describing business needs, objectives and requirements.",
+    "example": "Define the need for centralized inventory visibility."
+  },
+  {
+    "term": "BRS",
+    "full": "Bank Reconciliation Statement",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "A statement reconciling bank records with accounting cash balances.",
+    "example": "Identify deposits in transit and outstanding cheques."
+  },
+  {
+    "term": "BS",
+    "full": "Balance Sheet",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Statement of assets, liabilities and equity at a specified date.",
+    "example": "The year-end balance sheet lists cash, loans and stock."
+  },
+  {
+    "term": "Budget",
+    "full": "Budget",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "An approved financial plan for a period.",
+    "example": "Limit annual marketing spending to ₹10 lakh."
+  },
+  {
+    "term": "Bullwhip effect",
+    "full": "Bullwhip effect",
+    "category": "Supply Chain & Logistics",
+    "level": "Advanced",
+    "definition": "Amplification of demand variability upstream in a supply chain.",
+    "example": "Small retail demand changes cause larger factory order swings."
+  },
+  {
+    "term": "Business rule",
+    "full": "Business rule",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "A condition governing how a system validates or acts on data.",
+    "example": "A credit sale cannot exceed the customer's approved limit."
+  },
+  {
+    "term": "Business unit",
+    "full": "Business unit",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "An internal organizational segment with assigned operations or reporting responsibility.",
+    "example": "A retail division reports its own revenue."
+  },
+  {
+    "term": "By-product",
+    "full": "By-product",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Secondary output arising from a main production process.",
+    "example": "Sell sawdust generated during timber processing."
+  },
+  {
+    "term": "CAPA",
+    "full": "Corrective and Preventive Action",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Structured actions addressing causes of problems and preventing recurrence or potential issues.",
+    "example": "Change supplier inspection rules after a root-cause investigation."
+  },
+  {
+    "term": "CAPEX",
+    "full": "Capital Expenditure",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Expenditure on qualifying long-term assets rather than immediate operating expenses.",
+    "example": "Purchase a production machine and capitalize eligible cost."
+  },
+  {
+    "term": "CCC",
+    "full": "Cash Conversion Cycle",
+    "category": "Finance & Accounting",
+    "level": "Advanced",
+    "definition": "Estimated time cash is tied up in operations, typically DIO plus DSO minus DPO.",
+    "example": "60 inventory days + 30 collection days − 45 payment days = 45 days."
+  },
+  {
+    "term": "CDC",
+    "full": "Change Data Capture",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Identifying and capturing changes to source data for downstream processing.",
+    "example": "Replicate newly posted invoice changes to analytics."
+  },
+  {
+    "term": "CFS",
+    "full": "Cash Flow Statement",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Statement explaining cash movements from operating, investing and financing activities.",
+    "example": "A machinery purchase is generally an investing outflow."
+  },
+  {
+    "term": "CGST",
+    "full": "Central Goods and Services Tax",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Indian central GST component generally applicable to intra-state taxable supplies.",
+    "example": "An eligible local sale includes CGST and SGST."
+  },
+  {
+    "term": "CI/CD",
+    "full": "Continuous Integration / Continuous Delivery or Deployment",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Automated practices for integrating, testing and preparing or deploying software changes.",
+    "example": "Run tests and release approved ERP integration changes."
+  },
+  {
+    "term": "CMMS",
+    "full": "Computerized Maintenance Management System",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Software for maintenance work orders, schedules and asset service records.",
+    "example": "Schedule monthly machine lubrication."
+  },
+  {
+    "term": "Co-product",
+    "full": "Co-product",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "A planned valuable output produced alongside other outputs in a process.",
+    "example": "A refinery produces multiple saleable fuels."
+  },
+  {
+    "term": "COA",
+    "full": "Certificate of Analysis",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Document reporting test results against product or batch specifications; distinct from Chart of Accounts.",
+    "example": "A chemical supplier provides purity test results."
+  },
+  {
+    "term": "COA",
+    "full": "Chart of Accounts",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Structured list of account codes used to classify financial entries.",
+    "example": "Account 4000 represents sales revenue."
+  },
+  {
+    "term": "COGS",
+    "full": "Cost of Goods Sold",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Cost attributable to goods sold during a reporting period.",
+    "example": "A ₹600 item sold for ₹1,000 has ₹600 COGS."
+  },
+  {
+    "term": "Company code",
+    "full": "Company code",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "An organizational unit used for independent financial accounting in some ERPs.",
+    "example": "Two subsidiaries maintain separate books."
+  },
+  {
+    "term": "Composable ERP",
+    "full": "Composable ERP",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "ERP architecture assembled from modular capabilities that can be combined or replaced through defined interfaces.",
+    "example": "Use separate finance, warehouse and CRM services."
+  },
+  {
+    "term": "Configuration",
+    "full": "Configuration",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "Adjusting built-in settings without changing source code.",
+    "example": "Define approval thresholds and fiscal periods."
+  },
+  {
+    "term": "Consignment",
+    "full": "Consignment inventory",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Stock held by one party while ownership remains with another until agreed conditions occur.",
+    "example": "Pay the vendor when consigned parts are consumed."
+  },
+  {
+    "term": "Consolidation",
+    "full": "Financial consolidation",
+    "category": "Finance & Accounting",
+    "level": "Advanced",
+    "definition": "Combining group financial statements with appropriate adjustments and eliminations.",
+    "example": "Eliminate qualifying sales between subsidiaries."
+  },
+  {
+    "term": "Conversational ERP",
+    "full": "Conversational ERP",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Interacting with ERP capabilities through natural-language interfaces.",
+    "example": "Ask which items are below safety stock."
+  },
+  {
+    "term": "Copilot",
+    "full": "AI copilot",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "AI assistant embedded in user workflows to provide suggestions or help complete tasks.",
+    "example": "Suggest a response to an overdue customer account query."
+  },
+  {
+    "term": "Cost center",
+    "full": "Cost center",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "An organizational dimension used to collect and report costs.",
+    "example": "Track IT department spending separately."
+  },
+  {
+    "term": "CPQ",
+    "full": "Configure, Price, Quote",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "Software for configuring valid product combinations and generating accurate prices and quotations.",
+    "example": "Price a custom machine with selectable accessories."
+  },
+  {
+    "term": "CR",
+    "full": "Change Request",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Formal proposal to modify approved requirements, scope or system behavior.",
+    "example": "Request additional warehouse reports after scope approval."
+  },
+  {
+    "term": "Credit limit",
+    "full": "Credit limit",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Maximum credit exposure permitted for a customer under defined rules.",
+    "example": "Block orders exceeding a ₹2 lakh limit."
+  },
+  {
+    "term": "Credit note",
+    "full": "Credit note",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "A document reducing an amount billed, often for returns or billing corrections.",
+    "example": "Issue a ₹500 credit for damaged goods."
+  },
+  {
+    "term": "CRM",
+    "full": "Customer Relationship Management",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Systems and processes for managing customer interactions and sales relationships.",
+    "example": "Track enquiries and follow-up calls."
+  },
+  {
+    "term": "Cross-docking",
+    "full": "Cross-docking",
+    "category": "Inventory & Warehousing",
+    "level": "Advanced",
+    "definition": "Transferring inbound goods to outbound shipments with little or no storage.",
+    "example": "Move incoming cartons directly to store delivery trucks."
+  },
+  {
+    "term": "CRP",
+    "full": "Capacity Requirements Planning",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "Evaluating resource capacity needed to execute a production plan.",
+    "example": "Check whether planned orders overload the welding station."
+  },
+  {
+    "term": "CTC",
+    "full": "Cost to Company",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Total employer compensation cost under the employer's defined structure.",
+    "example": "Include salary, eligible employer contributions and benefits."
+  },
+  {
+    "term": "CTP",
+    "full": "Capable to Promise",
+    "category": "Supply Chain & Logistics",
+    "level": "Advanced",
+    "definition": "Determining feasible order commitments considering production, materials and capacity constraints.",
+    "example": "Calculate the earliest date a custom unit can be made."
+  },
+  {
+    "term": "Customization",
+    "full": "Customization",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "Extending or modifying standard software behavior to meet specific needs.",
+    "example": "Add a custom warranty approval module."
+  },
+  {
+    "term": "Cutover",
+    "full": "Cutover",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Controlled transition from an old system or process to the new one.",
+    "example": "Freeze legacy transactions, load final data and switch users."
+  },
+  {
+    "term": "Cycle count",
+    "full": "Cycle counting",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Regular counting of selected inventory instead of counting all items at once.",
+    "example": "Count fast-moving items every week."
+  },
+  {
+    "term": "Cycle time",
+    "full": "Cycle time",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Time taken to complete a defined production or process cycle.",
+    "example": "A machine completes one unit every three minutes."
+  },
+  {
+    "term": "D2C / DTC",
+    "full": "Direct to Consumer",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Selling directly to end consumers without a conventional intermediary.",
+    "example": "A brand sells through its own online store."
+  },
+  {
+    "term": "Dashboard",
+    "full": "Dashboard",
+    "category": "Data, Reporting & Analytics",
+    "level": "Beginner",
+    "definition": "Visual view of selected metrics and operational information.",
+    "example": "Show revenue, overdue invoices and stockouts."
+  },
+  {
+    "term": "Data cleansing",
+    "full": "Data cleansing",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Identifying and correcting inaccurate, incomplete or duplicate data.",
+    "example": "Merge duplicate supplier entries before migration."
+  },
+  {
+    "term": "Data governance",
+    "full": "Data governance",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Policies, ownership and controls governing data quality, usage and protection.",
+    "example": "Assign finance ownership of the chart of accounts."
+  },
+  {
+    "term": "Data lake",
+    "full": "Data lake",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Repository for large volumes of data in varied formats, often retained in relatively raw form.",
+    "example": "Store machine logs and exported ERP records."
+  },
+  {
+    "term": "Data lineage",
+    "full": "Data lineage",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Documented path of data from sources through transformations to its usage.",
+    "example": "Trace a dashboard revenue value back to ledger records."
+  },
+  {
+    "term": "Data mart",
+    "full": "Data mart",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Focused analytical data store or model for a business domain.",
+    "example": "A finance mart contains ledger and budget data."
+  },
+  {
+    "term": "Data migration",
+    "full": "Data migration",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Controlled transfer and transformation of data between systems.",
+    "example": "Import customers, items and opening balances from a legacy ERP."
+  },
+  {
+    "term": "Data quality",
+    "full": "Data quality",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Fitness of data for its intended purpose, including accuracy and completeness.",
+    "example": "Detect missing tax identifiers and duplicate items."
+  },
+  {
+    "term": "Debit note",
+    "full": "Debit note",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "A document communicating a debit or claim adjustment; treatment depends on context.",
+    "example": "Notify a supplier of a purchase return claim."
+  },
+  {
+    "term": "Deferred revenue",
+    "full": "Deferred revenue",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Consideration received or due before the related performance obligation is satisfied.",
+    "example": "Annual software fees are recognized over the service period."
+  },
+  {
+    "term": "Demand planning",
+    "full": "Demand planning",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Estimating future customer demand using history, market signals and assumptions.",
+    "example": "Forecast seasonal air-conditioner sales."
+  },
+  {
+    "term": "Depreciation",
+    "full": "Depreciation",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Systematic allocation of a tangible asset's depreciable amount over its useful life.",
+    "example": "Allocate a machine's cost less residual value over five years."
+  },
+  {
+    "term": "DevOps",
+    "full": "Development and Operations",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Practices improving collaboration, automation and reliability in software delivery and operations.",
+    "example": "Automate deployment of ERP extensions and monitoring."
+  },
+  {
+    "term": "Digital twin",
+    "full": "Digital twin",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Data-connected digital representation of a physical asset, process or system used for monitoring or simulation.",
+    "example": "Simulate the effect of machine downtime on factory throughput."
+  },
+  {
+    "term": "Dimension",
+    "full": "Analytical dimension",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Attribute used to group, filter or analyze measures.",
+    "example": "Analyze revenue by region, product and month."
+  },
+  {
+    "term": "DIO",
+    "full": "Days Inventory Outstanding",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Estimated days inventory is held, commonly calculated from average inventory and COGS.",
+    "example": "A lower DIO can indicate faster inventory movement."
+  },
+  {
+    "term": "Discount",
+    "full": "Discount",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Reduction from a listed or agreed price.",
+    "example": "Apply 10% discount to a bulk order."
+  },
+  {
+    "term": "Discrete manufacturing",
+    "full": "Discrete manufacturing",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Production of countable individual products or assemblies.",
+    "example": "Assemble bicycles from components."
+  },
+  {
+    "term": "DO / DN",
+    "full": "Delivery Order / Delivery Note",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "A document authorizing or recording goods delivery, depending on the system.",
+    "example": "The warehouse issues a delivery note for shipped items."
+  },
+  {
+    "term": "Document lifecycle",
+    "full": "Document lifecycle",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "The states a business document passes through from creation to completion.",
+    "example": "A requisition moves from draft to approved to ordered."
+  },
+  {
+    "term": "Downtime",
+    "full": "Downtime",
+    "category": "Quality & Asset Management",
+    "level": "Beginner",
+    "definition": "Time during which a resource is unavailable for its intended operation.",
+    "example": "A machine stops for two hours due to a fault."
+  },
+  {
+    "term": "DPO",
+    "full": "Days Payable Outstanding",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Estimated average time taken to pay suppliers, using payables and an appropriate cost base.",
+    "example": "A 45-day DPO reflects supplier payment timing."
+  },
+  {
+    "term": "DR",
+    "full": "Disaster Recovery",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Plans and capabilities for restoring technology services after major disruptions.",
+    "example": "Recover ERP in a secondary environment after an outage."
+  },
+  {
+    "term": "Dr / Cr",
+    "full": "Debit / Credit",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Two sides of double-entry accounting; their effect depends on account type.",
+    "example": "Cash received debits cash and credits receivables."
+  },
+  {
+    "term": "Drill-down",
+    "full": "Drill-down analysis",
+    "category": "Data, Reporting & Analytics",
+    "level": "Beginner",
+    "definition": "Moving from summarized information to more detailed levels.",
+    "example": "Click regional sales to see store-level results."
+  },
+  {
+    "term": "Drill-through",
+    "full": "Drill-through analysis",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Navigating from a metric to a related detailed report or underlying records.",
+    "example": "Open the invoices contributing to an overdue balance."
+  },
+  {
+    "term": "DRP",
+    "full": "Distribution Requirements Planning",
+    "category": "Supply Chain & Logistics",
+    "level": "Advanced",
+    "definition": "Time-phased planning of replenishment across distribution locations.",
+    "example": "Schedule factory-to-warehouse transfers based on regional demand."
+  },
+  {
+    "term": "DSO",
+    "full": "Days Sales Outstanding",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Estimated average collection time for credit sales, based on receivables and credit revenue.",
+    "example": "A rising DSO may indicate slower collections."
+  },
+  {
+    "term": "Dunning",
+    "full": "Dunning",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Structured follow-up of overdue receivables.",
+    "example": "Send reminders before escalating an unpaid invoice."
+  },
+  {
+    "term": "DWH / DW",
+    "full": "Data Warehouse",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Central analytical data store integrating curated information from multiple sources.",
+    "example": "Combine ERP and CRM data for reporting."
+  },
+  {
+    "term": "E-invoicing",
+    "full": "Electronic invoicing",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Structured electronic invoice issuance or reporting according to business or regulatory requirements.",
+    "example": "Submit prescribed Indian GST invoice data for registration where applicable."
+  },
+  {
+    "term": "E-way bill",
+    "full": "Electronic way bill",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Indian GST transport-related electronic document required for specified goods movements.",
+    "example": "Generate an e-way bill where the movement requires one."
+  },
+  {
+    "term": "EAM",
+    "full": "Enterprise Asset Management",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Managing physical assets across their lifecycle, maintenance, cost and performance.",
+    "example": "Track factory equipment from acquisition to retirement."
+  },
+  {
+    "term": "EBITDA",
+    "full": "Earnings Before Interest, Taxes, Depreciation and Amortization",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Earnings measure excluding those specified expenses; not equivalent to cash flow.",
+    "example": "Management compares EBITDA across business units."
+  },
+  {
+    "term": "EBOM",
+    "full": "Engineering Bill of Materials",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "BOM reflecting an engineering design structure.",
+    "example": "Design engineers specify parts in the CAD assembly."
+  },
+  {
+    "term": "ECN / ECO",
+    "full": "Engineering Change Notice / Engineering Change Order",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "Controlled notification or authorization of product engineering changes; exact roles vary by system.",
+    "example": "Approve a revised component and set its effective date."
+  },
+  {
+    "term": "EDA",
+    "full": "Event-Driven Architecture",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Architecture where components react to published business or system events.",
+    "example": "An order-confirmed event triggers fulfillment processing."
+  },
+  {
+    "term": "EDI",
+    "full": "Electronic Data Interchange",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Standardized computer-to-computer exchange of business documents.",
+    "example": "Exchange purchase orders and invoices with a retailer."
+  },
+  {
+    "term": "ELT",
+    "full": "Extract, Load, Transform",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Loading extracted data into a target before performing transformations there.",
+    "example": "Load raw ERP transactions into a cloud warehouse, then model them."
+  },
+  {
+    "term": "Embedding",
+    "full": "Vector embedding",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Numerical representation capturing features or meaning for similarity-based retrieval or modeling.",
+    "example": "Find relevant ERP help articles based on a user's question."
+  },
+  {
+    "term": "Encryption",
+    "full": "Data encryption",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Transforming data into protected form using cryptographic algorithms and keys.",
+    "example": "Encrypt database backups and network connections."
+  },
+  {
+    "term": "EOQ",
+    "full": "Economic Order Quantity",
+    "category": "Procurement & Supplier Management",
+    "level": "Advanced",
+    "definition": "Model estimating order size that balances ordering and holding costs under simplifying assumptions.",
+    "example": "Calculate economical replenishment lot size for stable demand."
+  },
+  {
+    "term": "EPM",
+    "full": "Enterprise Performance Management",
+    "category": "Finance & Accounting",
+    "level": "Advanced",
+    "definition": "Processes and systems for planning, consolidation and performance management.",
+    "example": "Run group budgeting and financial consolidation workflows."
+  },
+  {
+    "term": "ERP",
+    "full": "Enterprise Resource Planning",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "Integrated software for managing core business processes and their shared data.",
+    "example": "A sales invoice updates customer dues, inventory and accounting."
+  },
+  {
+    "term": "ERP II",
+    "full": "Extended Enterprise Resource Planning",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "ERP extended beyond internal functions to suppliers, customers and external collaboration.",
+    "example": "A supplier portal shares demand forecasts with vendors."
+  },
+  {
+    "term": "ESB",
+    "full": "Enterprise Service Bus",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Integration architecture or middleware routing and transforming messages between applications.",
+    "example": "Route supplier invoices between ERP and legacy finance systems."
+  },
+  {
+    "term": "ESS",
+    "full": "Employee Self-Service",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Features allowing employees to access and manage permitted personal information and requests.",
+    "example": "An employee submits leave online."
+  },
+  {
+    "term": "ETL",
+    "full": "Extract, Transform, Load",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Extracting data, transforming it and loading it into a target system.",
+    "example": "Clean supplier codes before loading a warehouse."
+  },
+  {
+    "term": "ETO",
+    "full": "Engineer to Order",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Designing and producing a solution for individual customer requirements.",
+    "example": "Engineer a bespoke industrial machine."
+  },
+  {
+    "term": "FA",
+    "full": "Fixed Assets",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Long-lived tangible or intangible assets managed in an asset register.",
+    "example": "Maintain the purchase date and book value of machinery."
+  },
+  {
+    "term": "FEFO",
+    "full": "First Expired, First Out",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Stock rotation prioritizing items with earliest expiry dates.",
+    "example": "Dispatch medicines expiring next month before newer stock."
+  },
+  {
+    "term": "FG",
+    "full": "Finished Goods",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Completed products ready for sale or distribution, subject to release rules.",
+    "example": "Packed cabinets ready for dispatch."
+  },
+  {
+    "term": "FIFO",
+    "full": "First In, First Out",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Stock rotation or costing method using earliest units or costs first, depending on context.",
+    "example": "Issue older stock first; FIFO costing assigns oldest cost layers to sales."
+  },
+  {
+    "term": "Fill rate",
+    "full": "Order fill rate",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Share of demand fulfilled under defined quantity, order-line or order-based criteria.",
+    "example": "Ship 90 of 100 requested units immediately for a 90% unit fill rate."
+  },
+  {
+    "term": "Fiscal year",
+    "full": "Fiscal year",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "A financial reporting year defined by the organization and applicable rules.",
+    "example": "An April-to-March reporting cycle."
+  },
+  {
+    "term": "Fit-gap",
+    "full": "Fit-gap analysis",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Assessment of requirements against standard software capabilities and identified gaps.",
+    "example": "Determine whether native payroll covers a required allowance."
+  },
+  {
+    "term": "Fit-to-standard",
+    "full": "Fit-to-standard",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "Adopting supported standard ERP processes where practical instead of customizing heavily.",
+    "example": "Use native purchase approvals rather than bespoke code."
+  },
+  {
+    "term": "Forecast",
+    "full": "Financial forecast",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "An updated projection of future financial results based on current assumptions.",
+    "example": "Revise next quarter's revenue after new orders arrive."
+  },
+  {
+    "term": "FP&A",
+    "full": "Financial Planning and Analysis",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Planning, budgeting, forecasting and analyzing business performance.",
+    "example": "Model expected margins under three demand scenarios."
+  },
+  {
+    "term": "FQC",
+    "full": "Final Quality Control",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Inspection or testing of finished output before release.",
+    "example": "Verify product dimensions and packaging."
+  },
+  {
+    "term": "FRD",
+    "full": "Functional Requirements Document",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Document specifying required system behaviors and functional capabilities.",
+    "example": "Describe how sales credit approvals must work."
+  },
+  {
+    "term": "Freight",
+    "full": "Freight",
+    "category": "Supply Chain & Logistics",
+    "level": "Beginner",
+    "definition": "Transportation of goods or the associated shipping charge.",
+    "example": "Record the cost of truck delivery."
+  },
+  {
+    "term": "FSM",
+    "full": "Field Service Management",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Managing field work, technicians, scheduling and service jobs.",
+    "example": "Assign a technician to repair a customer's equipment."
+  },
+  {
+    "term": "FTE",
+    "full": "Full-Time Equivalent",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Workforce measure expressing working hours relative to a standard full-time schedule.",
+    "example": "Two half-time employees equal one FTE."
+  },
+  {
+    "term": "FTL",
+    "full": "Full Truckload",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Freight arrangement using a dedicated or full truck capacity.",
+    "example": "Send a dedicated truck for a large shipment."
+  },
+  {
+    "term": "FX",
+    "full": "Foreign Exchange",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Conversion between currencies and related exchange-rate effects.",
+    "example": "Revalue an outstanding USD invoice at period end."
+  },
+  {
+    "term": "GAAP",
+    "full": "Generally Accepted Accounting Principles",
+    "category": "Tax, Compliance & Governance",
+    "level": "Advanced",
+    "definition": "Accounting principles and standards applicable in a particular reporting framework or jurisdiction.",
+    "example": "Prepare statements under US GAAP where required."
+  },
+  {
+    "term": "GenAI",
+    "full": "Generative Artificial Intelligence",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "AI that generates content such as text, code or images based on learned patterns.",
+    "example": "Draft a purchase-order summary from structured ERP data."
+  },
+  {
+    "term": "GL",
+    "full": "General Ledger",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Central accounting record of posted financial transactions organized by account.",
+    "example": "An electricity bill debits expense and credits payable."
+  },
+  {
+    "term": "Go-live",
+    "full": "Go-live",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Point when a system begins use for actual business operations.",
+    "example": "Start posting real orders in ERP on Monday."
+  },
+  {
+    "term": "Golden record",
+    "full": "Golden record",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Trusted consolidated representation of an entity derived from governed sources.",
+    "example": "Merge duplicate customer records into an approved canonical profile."
+  },
+  {
+    "term": "GraphQL",
+    "full": "GraphQL",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "API query language and execution model allowing clients to request specified data fields.",
+    "example": "Retrieve only customer name and open invoices."
+  },
+  {
+    "term": "GRC",
+    "full": "Governance, Risk and Compliance",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Coordinated management of organizational oversight, risks and regulatory obligations.",
+    "example": "Monitor access conflicts and compliance evidence."
+  },
+  {
+    "term": "GRN",
+    "full": "Goods Received Note",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "A record confirming receipt of purchased goods.",
+    "example": "Record 95 of 100 ordered units on arrival."
+  },
+  {
+    "term": "Gross margin",
+    "full": "Gross margin",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Revenue less cost of goods sold, often expressed as a percentage of revenue.",
+    "example": "₹1,000 revenue and ₹600 COGS give 40% gross margin."
+  },
+  {
+    "term": "Gross pay",
+    "full": "Gross pay",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Employee earnings before applicable deductions.",
+    "example": "Basic pay plus eligible allowances and bonus."
+  },
+  {
+    "term": "GST",
+    "full": "Goods and Services Tax",
+    "category": "Tax, Compliance & Governance",
+    "level": "Beginner",
+    "definition": "Consumption tax on qualifying supplies of goods and services in applicable jurisdictions.",
+    "example": "Apply the correct Indian GST treatment to an invoice."
+  },
+  {
+    "term": "GSTIN",
+    "full": "Goods and Services Tax Identification Number",
+    "category": "Tax, Compliance & Governance",
+    "level": "Beginner",
+    "definition": "Indian identifier assigned to a GST registration.",
+    "example": "Validate a registered supplier's GSTIN."
+  },
+  {
+    "term": "Guardrails",
+    "full": "AI guardrails",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Technical and procedural constraints governing AI behavior, permissions and outputs.",
+    "example": "Prohibit an AI assistant from posting payments without approval."
+  },
+  {
+    "term": "HA",
+    "full": "High Availability",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Design intended to keep a service available despite certain component failures.",
+    "example": "Use redundant database nodes and failover."
+  },
+  {
+    "term": "Hallucination",
+    "full": "AI hallucination",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Plausible-sounding but unsupported or incorrect generated content.",
+    "example": "An assistant invents an invoice number; verify against ERP records."
+  },
+  {
+    "term": "HCM",
+    "full": "Human Capital Management",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Broader approach and systems for workforce administration, development and talent management.",
+    "example": "Manage recruitment, performance and succession."
+  },
+  {
+    "term": "Headless ERP",
+    "full": "Headless ERP",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "ERP capabilities exposed through interfaces with front-end experiences decoupled from core business processing.",
+    "example": "Build a custom sales portal backed by ERP APIs."
+  },
+  {
+    "term": "HITL",
+    "full": "Human in the Loop",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Design requiring human judgment or approval at specified points in automated processes.",
+    "example": "An accountant reviews an AI-generated journal proposal before posting."
+  },
+  {
+    "term": "HRIS",
+    "full": "Human Resource Information System",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "System primarily managing employee information and core HR administration.",
+    "example": "Store employment history and organizational structure."
+  },
+  {
+    "term": "HRMS",
+    "full": "Human Resource Management System",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Software for managing employee records and HR processes.",
+    "example": "Maintain leave balances and employee profiles."
+  },
+  {
+    "term": "HSN",
+    "full": "Harmonized System of Nomenclature",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Commodity classification codes used for goods, including in India's GST context.",
+    "example": "Classify goods under the applicable HSN code."
+  },
+  {
+    "term": "Hybrid cloud",
+    "full": "Hybrid cloud",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Integrated use of private and public cloud environments.",
+    "example": "Keep sensitive workloads privately hosted while using cloud analytics."
+  },
+  {
+    "term": "Hyperautomation",
+    "full": "Hyperautomation",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Coordinated use of multiple automation technologies across business processes.",
+    "example": "Combine workflow, APIs and document AI for invoice processing."
+  },
+  {
+    "term": "Hypercare",
+    "full": "Hypercare",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Intensive, temporary support immediately after implementation.",
+    "example": "Provide dedicated support during the first month-end close."
+  },
+  {
+    "term": "IaaS",
+    "full": "Infrastructure as a Service",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "On-demand compute, storage and networking infrastructure.",
+    "example": "Host an ERP application on cloud virtual machines."
+  },
+  {
+    "term": "IAM",
+    "full": "Identity and Access Management",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Managing identities, authentication, authorization and access lifecycle.",
+    "example": "Disable ERP access when an employee leaves."
+  },
+  {
+    "term": "IBP",
+    "full": "Integrated Business Planning",
+    "category": "Supply Chain & Logistics",
+    "level": "Advanced",
+    "definition": "Planning approach connecting demand, supply, financial and strategic decisions.",
+    "example": "Evaluate a supply shortage's impact on revenue and margin."
+  },
+  {
+    "term": "IC elimination",
+    "full": "Intercompany elimination",
+    "category": "Finance & Accounting",
+    "level": "Advanced",
+    "definition": "Removing intragroup transactions and balances in consolidated financial statements.",
+    "example": "Eliminate an internal receivable against an internal payable."
+  },
+  {
+    "term": "Idempotency",
+    "full": "Idempotency",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Property where repeating an operation has the same intended effect as performing it once.",
+    "example": "Retry a payment notification without duplicating the invoice settlement."
+  },
+  {
+    "term": "IDP",
+    "full": "Intelligent Document Processing",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Combining document extraction, classification, validation and automation.",
+    "example": "Extract invoice fields and flag mismatches for review."
+  },
+  {
+    "term": "IFRS",
+    "full": "International Financial Reporting Standards",
+    "category": "Tax, Compliance & Governance",
+    "level": "Advanced",
+    "definition": "Financial reporting standards issued by the IASB, with applicability depending on jurisdiction.",
+    "example": "Apply relevant IFRS requirements when preparing group accounts."
+  },
+  {
+    "term": "IGST",
+    "full": "Integrated Goods and Services Tax",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Indian GST generally applicable to inter-state taxable supplies and imports, subject to rules.",
+    "example": "Calculate applicable IGST on an inter-state sale."
+  },
+  {
+    "term": "IIoT",
+    "full": "Industrial Internet of Things",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Application of connected devices and sensors in industrial environments.",
+    "example": "Track production counters and vibration readings from factory equipment."
+  },
+  {
+    "term": "In-transit",
+    "full": "In-transit inventory",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Goods moving between locations and not yet received at destination.",
+    "example": "A shipment from Mumbai to Delhi is in transit."
+  },
+  {
+    "term": "Incoterms",
+    "full": "International Commercial Terms",
+    "category": "Supply Chain & Logistics",
+    "level": "Advanced",
+    "definition": "ICC rules allocating specified delivery obligations, costs and risks between seller and buyer.",
+    "example": "Under an agreed FCA rule, hand goods over at the named place."
+  },
+  {
+    "term": "Ind AS",
+    "full": "Indian Accounting Standards",
+    "category": "Tax, Compliance & Governance",
+    "level": "Advanced",
+    "definition": "Indian accounting standards notified for applicable entities, substantially converged with IFRS.",
+    "example": "Apply applicable Ind AS to financial reporting."
+  },
+  {
+    "term": "Intercompany",
+    "full": "Intercompany transaction",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "A transaction between legal entities in the same corporate group.",
+    "example": "One subsidiary sells raw materials to another."
+  },
+  {
+    "term": "Internal control",
+    "full": "Internal control",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Policy or activity designed to provide reasonable assurance over operations, reporting or compliance.",
+    "example": "Require approval before releasing large payments."
+  },
+  {
+    "term": "Inventory turnover",
+    "full": "Inventory turnover",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Measure of how often inventory is sold or consumed over a period, often COGS divided by average inventory.",
+    "example": "Annual COGS of ₹12 lakh and average stock of ₹3 lakh gives 4 turns."
+  },
+  {
+    "term": "Invoice",
+    "full": "Sales invoice",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "A billing document showing amounts due for goods or services.",
+    "example": "Bill a customer after dispatch."
+  },
+  {
+    "term": "IoT",
+    "full": "Internet of Things",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Network of connected physical devices collecting or exchanging data.",
+    "example": "Send machine temperature readings to a maintenance platform."
+  },
+  {
+    "term": "IPA",
+    "full": "Intelligent Process Automation",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Combining automation with AI or analytics to handle more complex processes.",
+    "example": "Route invoices using extracted data and confidence scores."
+  },
+  {
+    "term": "iPaaS",
+    "full": "Integration Platform as a Service",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Cloud platform for building, running and monitoring integrations.",
+    "example": "Synchronize ERP customer data with CRM."
+  },
+  {
+    "term": "IPQC",
+    "full": "In-Process Quality Control",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Quality checks performed during production.",
+    "example": "Check weld strength before painting."
+  },
+  {
+    "term": "IQC",
+    "full": "Incoming Quality Control",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Inspection or testing of received materials.",
+    "example": "Test raw material samples before release."
+  },
+  {
+    "term": "IRN",
+    "full": "Invoice Reference Number",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Unique reference generated for a registered invoice under India's GST e-invoicing framework.",
+    "example": "Store the IRN returned for an eligible reported invoice."
+  },
+  {
+    "term": "ITC",
+    "full": "Input Tax Credit",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Credit for eligible input taxes, subject to applicable legal conditions.",
+    "example": "Offset eligible purchase GST against output liability."
+  },
+  {
+    "term": "Item master",
+    "full": "Item master",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Authoritative record of an item and its operational attributes.",
+    "example": "Store item code, description, tax group and UOM."
+  },
+  {
+    "term": "JE",
+    "full": "Journal Entry",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "A balanced accounting record containing debits and credits.",
+    "example": "Debit rent expense and credit bank."
+  },
+  {
+    "term": "JIT",
+    "full": "Just in Time",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Coordinating supply and production to minimize excess inventory and deliver when needed.",
+    "example": "Receive components shortly before assembly."
+  },
+  {
+    "term": "Job card",
+    "full": "Job card",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Record of a specific operation, assigned work and actual execution details.",
+    "example": "Capture labor time on a drilling task."
+  },
+  {
+    "term": "Kanban",
+    "full": "Kanban",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Visual or electronic signal controlling work or replenishment in a pull system.",
+    "example": "An empty parts bin triggers replenishment."
+  },
+  {
+    "term": "KPI",
+    "full": "Key Performance Indicator",
+    "category": "Data, Reporting & Analytics",
+    "level": "Beginner",
+    "definition": "Defined measure used to evaluate progress against an important objective.",
+    "example": "Track on-time delivery against a 95% target."
+  },
+  {
+    "term": "L2C",
+    "full": "Lead to Cash",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "Customer process spanning lead generation through completed sale and collection.",
+    "example": "Convert a website lead to an opportunity and paid order."
+  },
+  {
+    "term": "Lakehouse",
+    "full": "Data lakehouse",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Architecture combining data-lake storage flexibility with warehouse-like management and analytics capabilities.",
+    "example": "Analyze ERP transactions and production sensor data together."
+  },
+  {
+    "term": "Landed cost",
+    "full": "Landed cost",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Total eligible cost of bringing an item to its required location, including relevant freight or duty.",
+    "example": "Allocate import freight and customs duty to purchased inventory."
+  },
+  {
+    "term": "Lead",
+    "full": "Lead",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "A potential customer or initial sales enquiry.",
+    "example": "A visitor submits a product demo request."
+  },
+  {
+    "term": "Lead time",
+    "full": "Lead time",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "Elapsed time from initiating an activity to its completion.",
+    "example": "A supplier delivers 14 days after an order."
+  },
+  {
+    "term": "Lean",
+    "full": "Lean manufacturing",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Approach focused on customer value and systematic waste reduction.",
+    "example": "Reduce waiting and unnecessary movement between workstations."
+  },
+  {
+    "term": "Legal entity",
+    "full": "Legal entity",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "A legally recognized organization with its own obligations and accounts.",
+    "example": "An Indian subsidiary files its own statutory returns."
+  },
+  {
+    "term": "LIFO",
+    "full": "Last In, First Out",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Inventory costing method assigning most recent costs first; not allowed under IFRS.",
+    "example": "Use latest purchase costs first only where permitted."
+  },
+  {
+    "term": "LLM",
+    "full": "Large Language Model",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "A model trained on large text or multimodal datasets to process and generate language.",
+    "example": "Answer questions about an ERP user manual."
+  },
+  {
+    "term": "LMS",
+    "full": "Learning Management System",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Software delivering and tracking employee learning.",
+    "example": "Assign compliance training and track completion."
+  },
+  {
+    "term": "LTL",
+    "full": "Less Than Truckload",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Freight service combining shipments that do not require a full truck.",
+    "example": "Ship three pallets alongside other customers' freight."
+  },
+  {
+    "term": "Maker-checker",
+    "full": "Maker-checker control",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Control requiring independent review or approval of a transaction entered by another person.",
+    "example": "A second user approves a supplier bank change."
+  },
+  {
+    "term": "Master data",
+    "full": "Master data",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "Relatively stable records describing key business entities.",
+    "example": "Customer, supplier and item records are reused in transactions."
+  },
+  {
+    "term": "MBOM",
+    "full": "Manufacturing Bill of Materials",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "BOM structured for how a product is produced and assembled.",
+    "example": "Group components by assembly operation."
+  },
+  {
+    "term": "MCP",
+    "full": "Model Context Protocol",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Open protocol standard for connecting AI applications to exposed tools and contextual resources.",
+    "example": "Expose an authorized ERP invoice lookup tool to an AI application."
+  },
+  {
+    "term": "MDM",
+    "full": "Master Data Management",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Processes and technology for governing and maintaining consistent master data.",
+    "example": "Unify duplicate customer records across applications."
+  },
+  {
+    "term": "Measure",
+    "full": "Analytical measure",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Numerical value or calculation used in analysis.",
+    "example": "Total sales and gross margin are measures."
+  },
+  {
+    "term": "MES",
+    "full": "Manufacturing Execution System",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "System managing and recording shop-floor production execution.",
+    "example": "Capture machine output, operator activity and actual material consumption."
+  },
+  {
+    "term": "Message queue",
+    "full": "Message queue",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Mechanism buffering messages for asynchronous processing by consumers.",
+    "example": "Queue invoices while an external tax service is unavailable."
+  },
+  {
+    "term": "MFA",
+    "full": "Multi-Factor Authentication",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Beginner",
+    "definition": "Authentication requiring evidence from multiple distinct factor categories.",
+    "example": "Require a password plus a hardware security key."
+  },
+  {
+    "term": "Microservices",
+    "full": "Microservices architecture",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Design using independently deployable services aligned to business capabilities.",
+    "example": "Deploy inventory allocation independently of invoicing."
+  },
+  {
+    "term": "Middleware",
+    "full": "Middleware",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Software facilitating interaction between applications or services.",
+    "example": "Translate CRM payloads to ERP data formats."
+  },
+  {
+    "term": "Milestone",
+    "full": "Project milestone",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Significant point or event used to monitor project progress.",
+    "example": "Complete user acceptance testing before go-live."
+  },
+  {
+    "term": "Min-max",
+    "full": "Minimum–maximum planning",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Replenishment policy using lower and upper stock thresholds.",
+    "example": "When stock drops below 20, replenish toward 100."
+  },
+  {
+    "term": "MIS",
+    "full": "Management Information System",
+    "category": "Data, Reporting & Analytics",
+    "level": "Beginner",
+    "definition": "System or reporting approach supplying information for management decisions.",
+    "example": "Provide weekly revenue and inventory reports."
+  },
+  {
+    "term": "ML",
+    "full": "Machine Learning",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Methods that learn patterns from data to make predictions or decisions.",
+    "example": "Predict demand based on historical orders."
+  },
+  {
+    "term": "Module",
+    "full": "Module",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "A functional area of an ERP application.",
+    "example": "The inventory module manages stock movements."
+  },
+  {
+    "term": "Monolith",
+    "full": "Monolithic architecture",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Application whose major functions are built and deployed as one unit.",
+    "example": "Finance and inventory share a single application deployment."
+  },
+  {
+    "term": "MOQ",
+    "full": "Minimum Order Quantity",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "Smallest order quantity permitted by a supplier or planning rule.",
+    "example": "Order at least 100 units per purchase."
+  },
+  {
+    "term": "MPS",
+    "full": "Master Production Schedule",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Time-phased plan of what finished items to produce, in what quantities and when.",
+    "example": "Schedule 500 chairs for week one and 700 for week two."
+  },
+  {
+    "term": "MRP",
+    "full": "Material Requirements Planning",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Time-phased calculation of material needs using demand, BOMs, stock and planned supply.",
+    "example": "Determine how many screws to buy for next week's production."
+  },
+  {
+    "term": "MRP II",
+    "full": "Manufacturing Resource Planning",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "Expanded manufacturing planning approach covering materials, capacity and other production resources.",
+    "example": "Plan machine capacity and labor as well as components."
+  },
+  {
+    "term": "MSS",
+    "full": "Manager Self-Service",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Features allowing managers to handle authorized team-related actions.",
+    "example": "A manager approves a team member's leave."
+  },
+  {
+    "term": "MTBF",
+    "full": "Mean Time Between Failures",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Average operating time between failures of repairable equipment under a defined measure.",
+    "example": "Monitor average hours between pump failures."
+  },
+  {
+    "term": "MTO",
+    "full": "Make to Order",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Starting production in response to a confirmed customer order.",
+    "example": "Build a custom desk after order acceptance."
+  },
+  {
+    "term": "MTS",
+    "full": "Make to Stock",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Producing items in anticipation of demand for inventory.",
+    "example": "Manufacture standard bottles before customer orders."
+  },
+  {
+    "term": "MTTR",
+    "full": "Mean Time to Repair",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Average time required to repair or restore failed equipment; exact measurement boundaries vary.",
+    "example": "Track average time to repair a conveyor."
+  },
+  {
+    "term": "Multi-company",
+    "full": "Multi-company ERP",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "ERP setup supporting multiple companies while separating or consolidating data as needed.",
+    "example": "A group shares item definitions but keeps separate ledgers."
+  },
+  {
+    "term": "Multi-currency",
+    "full": "Multi-currency accounting",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "Recording and reporting transactions in different currencies with exchange rates.",
+    "example": "A USD supplier invoice is recorded in INR books."
+  },
+  {
+    "term": "Multi-tenancy",
+    "full": "Multi-tenancy",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Architecture where multiple tenants use shared application or infrastructure resources with logical isolation.",
+    "example": "Separate customer organizations in one SaaS application."
+  },
+  {
+    "term": "MVP",
+    "full": "Minimum Viable Product",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Smallest usable product delivering enough value to test key assumptions.",
+    "example": "Release basic purchasing and stock management first."
+  },
+  {
+    "term": "NBV",
+    "full": "Net Book Value",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "An asset's carrying amount after accumulated depreciation or amortization and applicable impairment.",
+    "example": "A ₹1 lakh machine has ₹60,000 carrying value after ₹40,000 depreciation."
+  },
+  {
+    "term": "NCR",
+    "full": "Nonconformance Report",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Record documenting a failure to meet a specified requirement.",
+    "example": "Report a defective incoming batch."
+  },
+  {
+    "term": "Net pay",
+    "full": "Net pay",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Take-home amount after deductions and adjustments.",
+    "example": "Gross salary less taxes and statutory deductions."
+  },
+  {
+    "term": "NFR",
+    "full": "Non-Functional Requirement",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Requirement concerning quality attributes or operational constraints.",
+    "example": "ERP pages must meet an agreed response-time target."
+  },
+  {
+    "term": "NLP",
+    "full": "Natural Language Processing",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Techniques for processing and interpreting human language.",
+    "example": "Extract supplier names from email requests."
+  },
+  {
+    "term": "NLQ",
+    "full": "Natural Language Query",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Question expressed in ordinary language that a system translates into a data retrieval operation.",
+    "example": "Ask for last month's sales by region."
+  },
+  {
+    "term": "O2C / OTC",
+    "full": "Order to Cash",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "End-to-end process from customer order through fulfillment, invoicing and collection.",
+    "example": "Take an order, ship it, bill it and receive payment."
+  },
+  {
+    "term": "OAuth 2.0",
+    "full": "OAuth 2.0 authorization framework",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Framework for delegated or limited access to protected resources via access tokens.",
+    "example": "Allow an authorized portal to call inventory APIs without sharing user passwords."
+  },
+  {
+    "term": "OCM",
+    "full": "Organizational Change Management",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Structured approach helping people adopt new systems and working practices.",
+    "example": "Train users and communicate new approval responsibilities."
+  },
+  {
+    "term": "OCR",
+    "full": "Optical Character Recognition",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Technology extracting machine-readable text from images or scanned documents.",
+    "example": "Read invoice numbers from scanned PDFs."
+  },
+  {
+    "term": "OEE",
+    "full": "Overall Equipment Effectiveness",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "Manufacturing effectiveness metric calculated as availability × performance × quality.",
+    "example": "90% × 95% × 98% yields about 83.8% OEE."
+  },
+  {
+    "term": "OIDC",
+    "full": "OpenID Connect",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Identity authentication layer built on OAuth 2.0.",
+    "example": "Use an identity provider to authenticate ERP users."
+  },
+  {
+    "term": "OLAP",
+    "full": "Online Analytical Processing",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Approaches optimized for multidimensional analysis and aggregation.",
+    "example": "Analyze sales by product, location and quarter."
+  },
+  {
+    "term": "OLTP",
+    "full": "Online Transaction Processing",
+    "category": "Data, Reporting & Analytics",
+    "level": "Intermediate",
+    "definition": "Systems optimized for frequent operational transactions.",
+    "example": "Record a sales order and update associated records."
+  },
+  {
+    "term": "Omnichannel",
+    "full": "Omnichannel commerce",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "Coordinated customer experience across digital and physical sales channels.",
+    "example": "A customer buys online and returns in store."
+  },
+  {
+    "term": "OMS",
+    "full": "Order Management System",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "System coordinating customer orders, allocation, fulfillment and returns.",
+    "example": "Route online orders to the appropriate warehouse."
+  },
+  {
+    "term": "On-hand",
+    "full": "On-hand inventory",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Quantity currently recorded as physically held at a location.",
+    "example": "The warehouse has 100 units on hand."
+  },
+  {
+    "term": "On-premises",
+    "full": "On-premises deployment",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Beginner",
+    "definition": "Software deployed on infrastructure managed at an organization's premises or controlled environment.",
+    "example": "Install ERP on company-owned servers."
+  },
+  {
+    "term": "Opening balance",
+    "full": "Opening balance",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Starting quantity or monetary balance for a period or migrated system.",
+    "example": "Load outstanding receivables on the cutover date."
+  },
+  {
+    "term": "OPEX",
+    "full": "Operating Expenditure",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Costs incurred in running ordinary operations.",
+    "example": "Office rent and electricity are operating expenses."
+  },
+  {
+    "term": "Opportunity",
+    "full": "Sales opportunity",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "A qualified potential deal tracked through the sales pipeline.",
+    "example": "A prospect requests pricing for 50 licenses."
+  },
+  {
+    "term": "OTIF",
+    "full": "On Time In Full",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Proportion of deliveries meeting both agreed timing and quantity criteria.",
+    "example": "95 of 100 orders meet both conditions, giving 95% OTIF."
+  },
+  {
+    "term": "P&L",
+    "full": "Profit and Loss Statement",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "Statement of revenue, expenses and profit or loss over a period.",
+    "example": "Monthly sales minus costs shows operating performance."
+  },
+  {
+    "term": "P2P / PTP",
+    "full": "Procure to Pay",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Process from purchase request or order through receipt, invoice and supplier payment.",
+    "example": "Approve a PO, receive goods and settle the vendor bill."
+  },
+  {
+    "term": "PaaS",
+    "full": "Platform as a Service",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Managed platform for building and deploying applications.",
+    "example": "Deploy ERP extensions on a managed application platform."
+  },
+  {
+    "term": "Packing",
+    "full": "Packing",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Preparing picked goods for shipment with packaging and documentation.",
+    "example": "Pack items into labeled cartons."
+  },
+  {
+    "term": "Parallel run",
+    "full": "Parallel run",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Operating old and new processes concurrently for controlled comparison.",
+    "example": "Compare payroll calculations in both systems for one cycle."
+  },
+  {
+    "term": "Payroll",
+    "full": "Payroll",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Calculation, recording and payment of employee compensation and deductions.",
+    "example": "Process monthly salaries and payroll liabilities."
+  },
+  {
+    "term": "Payslip",
+    "full": "Payslip",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Statement detailing an employee's earnings, deductions and net pay.",
+    "example": "Show basic salary and tax deducted."
+  },
+  {
+    "term": "PdM",
+    "full": "Predictive Maintenance",
+    "category": "Quality & Asset Management",
+    "level": "Advanced",
+    "definition": "Condition- or data-driven techniques forecasting likely failures or maintenance needs.",
+    "example": "Analyze vibration patterns to identify bearing wear."
+  },
+  {
+    "term": "Phased rollout",
+    "full": "Phased rollout",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Introducing functionality or locations in planned stages.",
+    "example": "Deploy finance first, then purchasing and manufacturing."
+  },
+  {
+    "term": "Physical inventory",
+    "full": "Physical inventory count",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Actual counting and verification of goods against system records.",
+    "example": "Perform a year-end stocktake."
+  },
+  {
+    "term": "PI",
+    "full": "Pro Forma Invoice",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "A preliminary invoice-like document used to communicate expected charges; normally not the final accounting invoice.",
+    "example": "Send a pro forma before an export shipment."
+  },
+  {
+    "term": "Picking",
+    "full": "Order picking",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Retrieving items from storage to fulfill a demand.",
+    "example": "Collect five products from specified bins."
+  },
+  {
+    "term": "Pilot",
+    "full": "Pilot rollout",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Limited deployment to validate operations before wider rollout.",
+    "example": "Implement ERP in one branch before expanding."
+  },
+  {
+    "term": "Pipeline",
+    "full": "Sales pipeline",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Collection of opportunities organized by sales stage.",
+    "example": "View deals at discovery, proposal and negotiation."
+  },
+  {
+    "term": "Plant",
+    "full": "Plant",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "An organizational or physical site for manufacturing, storage or other operations.",
+    "example": "A Pune plant produces components."
+  },
+  {
+    "term": "PLM",
+    "full": "Product Lifecycle Management",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Managing product information, revisions and lifecycle from design through retirement.",
+    "example": "Control engineering drawings and BOM versions."
+  },
+  {
+    "term": "PM",
+    "full": "Preventive Maintenance",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Planned servicing intended to reduce failure risk.",
+    "example": "Replace filters every 500 operating hours."
+  },
+  {
+    "term": "PMO",
+    "full": "Project Management Office",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Function coordinating project governance, standards and reporting.",
+    "example": "Track scope, risks, milestones and status across ERP workstreams."
+  },
+  {
+    "term": "PMS",
+    "full": "Performance Management System",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "System supporting goals, reviews and employee performance measurement.",
+    "example": "Record annual performance objectives."
+  },
+  {
+    "term": "PO",
+    "full": "Purchase Order",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "A formal order to a supplier specifying agreed goods or services, quantities and terms.",
+    "example": "Order 200 cartons from an approved supplier."
+  },
+  {
+    "term": "POC",
+    "full": "Proof of Concept",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Small experiment assessing technical or functional feasibility.",
+    "example": "Test whether a legacy system can exchange invoices with ERP."
+  },
+  {
+    "term": "POD",
+    "full": "Proof of Delivery",
+    "category": "Supply Chain & Logistics",
+    "level": "Beginner",
+    "definition": "Evidence confirming that a shipment was delivered.",
+    "example": "Capture the recipient's signed delivery acknowledgement."
+  },
+  {
+    "term": "POS",
+    "full": "Point of Sale",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "System used to record retail sales and collect payment.",
+    "example": "A cashier scans products and prints a receipt."
+  },
+  {
+    "term": "PR",
+    "full": "Purchase Requisition",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "Internal request to procure goods or services.",
+    "example": "Maintenance requests five replacement bearings."
+  },
+  {
+    "term": "Predictive analytics",
+    "full": "Predictive analytics",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Using statistical or ML models to estimate future outcomes.",
+    "example": "Estimate likelihood of delayed supplier delivery."
+  },
+  {
+    "term": "Prepayment",
+    "full": "Prepaid expense",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Payment made before the associated expense is recognized.",
+    "example": "Annual insurance is expensed over the coverage period."
+  },
+  {
+    "term": "Prescriptive analytics",
+    "full": "Prescriptive analytics",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Analysis recommending actions based on objectives, constraints and predictions.",
+    "example": "Recommend replenishment quantities subject to budget and lead times."
+  },
+  {
+    "term": "Price list",
+    "full": "Price list",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Defined item or service prices for a customer group, currency or period.",
+    "example": "Wholesale buyers receive separate pricing."
+  },
+  {
+    "term": "Process manufacturing",
+    "full": "Process manufacturing",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Production involving formulas, recipes or transformations, often measured by mass or volume.",
+    "example": "Blend ingredients to produce paint."
+  },
+  {
+    "term": "Process mining",
+    "full": "Process mining",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Analyzing event logs to discover actual process paths, deviations and bottlenecks.",
+    "example": "Identify purchase orders bypassing expected approvals."
+  },
+  {
+    "term": "Production",
+    "full": "Production environment",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Beginner",
+    "definition": "Live environment used for real business operations.",
+    "example": "Actual customer invoices are posted in production."
+  },
+  {
+    "term": "Profit center",
+    "full": "Profit center",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "A unit whose revenues and costs are measured to evaluate profit.",
+    "example": "Measure profitability of each regional division."
+  },
+  {
+    "term": "Provision",
+    "full": "Provision",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "A liability of uncertain timing or amount recognized when applicable criteria are met.",
+    "example": "Estimate an eligible warranty obligation."
+  },
+  {
+    "term": "PSA",
+    "full": "Professional Services Automation",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Software coordinating project delivery, resource utilization, time and billing.",
+    "example": "Generate consulting invoices from approved timesheets."
+  },
+  {
+    "term": "Putaway",
+    "full": "Putaway",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Moving received goods to an assigned storage location.",
+    "example": "Place a received pallet in its allocated rack."
+  },
+  {
+    "term": "Q2C",
+    "full": "Quote to Cash",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "Broader process starting at quotation and ending with payment collection.",
+    "example": "Configure a product quote and collect the final invoice."
+  },
+  {
+    "term": "QA",
+    "full": "Quality Assurance",
+    "category": "Quality & Asset Management",
+    "level": "Beginner",
+    "definition": "Planned activities designed to provide confidence that quality requirements will be met.",
+    "example": "Audit standard manufacturing procedures."
+  },
+  {
+    "term": "QC",
+    "full": "Quality Control",
+    "category": "Quality & Asset Management",
+    "level": "Beginner",
+    "definition": "Operational checks and tests to verify outputs meet quality requirements.",
+    "example": "Measure finished component dimensions."
+  },
+  {
+    "term": "QMS",
+    "full": "Quality Management System",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Processes and software for maintaining quality requirements and improvement controls.",
+    "example": "Track inspections, nonconformances and corrective actions."
+  },
+  {
+    "term": "Quarantine stock",
+    "full": "Quarantine inventory",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Stock segregated from normal use pending inspection or disposition.",
+    "example": "Hold a suspect material lot until QC approves it."
+  },
+  {
+    "term": "Quotation",
+    "full": "Sales quotation",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "A commercial offer specifying prices, items and terms.",
+    "example": "Quote 100 chairs at ₹2,500 each."
+  },
+  {
+    "term": "R2R / RTR",
+    "full": "Record to Report",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "End-to-end process from recording transactions through closing and financial reporting.",
+    "example": "Post journals, reconcile balances and publish statements."
+  },
+  {
+    "term": "RACI",
+    "full": "Responsible, Accountable, Consulted, Informed",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Matrix defining roles and responsibilities for work or decisions.",
+    "example": "Assign finance accountability for ledger design."
+  },
+  {
+    "term": "RAG",
+    "full": "Retrieval-Augmented Generation",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Retrieving relevant external information to provide context for a generative model's response.",
+    "example": "Retrieve approved accounting policy before answering a finance question."
+  },
+  {
+    "term": "RAID log",
+    "full": "Risks, Assumptions, Issues and Dependencies log",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Project register for tracking uncertainties, active problems and dependencies; variants exist.",
+    "example": "Track a pending API dependency and migration risks."
+  },
+  {
+    "term": "Rate contract",
+    "full": "Rate contract",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Agreement establishing prices and other terms for future purchases.",
+    "example": "Fix courier rates for the next 12 months."
+  },
+  {
+    "term": "RBAC",
+    "full": "Role-Based Access Control",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Granting permissions according to assigned roles.",
+    "example": "Allow warehouse staff to receive goods but not post financial journals."
+  },
+  {
+    "term": "RCA",
+    "full": "Root Cause Analysis",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Structured investigation of the underlying cause of an issue.",
+    "example": "Identify incorrect machine calibration behind repeated defects."
+  },
+  {
+    "term": "RCCP",
+    "full": "Rough-Cut Capacity Planning",
+    "category": "Manufacturing & Production",
+    "level": "Advanced",
+    "definition": "High-level capacity validation of the master schedule against critical resources.",
+    "example": "Check monthly bottleneck machine hours before detailed scheduling."
+  },
+  {
+    "term": "RCM",
+    "full": "Reverse Charge Mechanism",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Tax mechanism under which the recipient is liable to pay tax in specified cases.",
+    "example": "Record a qualifying reverse-charge supply."
+  },
+  {
+    "term": "Rebate",
+    "full": "Rebate",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "A payment or credit typically calculated after qualifying purchase or sales conditions are met.",
+    "example": "Reward a distributor after reaching a quarterly volume target."
+  },
+  {
+    "term": "Recipe / Formula",
+    "full": "Production recipe or formula",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Specification of ingredients, proportions and relevant processing requirements.",
+    "example": "Define a 100-litre beverage formulation."
+  },
+  {
+    "term": "Reconciliation",
+    "full": "Account reconciliation",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Comparing records to identify and resolve differences.",
+    "example": "Match bank statement entries to cash ledger transactions."
+  },
+  {
+    "term": "Reference data",
+    "full": "Reference data",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "Controlled lists and codes used to classify records consistently.",
+    "example": "Currency codes and units of measure standardize entry."
+  },
+  {
+    "term": "Regression testing",
+    "full": "Regression testing",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Testing existing behavior after changes to identify unintended failures.",
+    "example": "Retest purchasing after a tax calculation update."
+  },
+  {
+    "term": "Reserved stock",
+    "full": "Reserved stock",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Inventory set aside for a specific demand or purpose.",
+    "example": "Reserve ten units for a confirmed customer order."
+  },
+  {
+    "term": "REST",
+    "full": "Representational State Transfer",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Architectural style often used for resource-oriented HTTP APIs.",
+    "example": "Retrieve an item record using a GET request."
+  },
+  {
+    "term": "Revenue recognition",
+    "full": "Revenue recognition",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Rules determining when and how much revenue to record.",
+    "example": "Recognize service revenue as contractual obligations are satisfied."
+  },
+  {
+    "term": "Reverse logistics",
+    "full": "Reverse logistics",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Movement and handling of returned products for repair, resale, recycling or disposal.",
+    "example": "Collect a defective unit and return it to the service center."
+  },
+  {
+    "term": "Rework",
+    "full": "Rework",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Additional operations to correct nonconforming output.",
+    "example": "Repaint a component failing visual inspection."
+  },
+  {
+    "term": "RFI",
+    "full": "Request for Information",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "A request for information to understand suppliers or possible solutions.",
+    "example": "Ask providers about ERP hosting capabilities."
+  },
+  {
+    "term": "RFP",
+    "full": "Request for Proposal",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "A structured request for proposed solutions, delivery approach and commercial terms.",
+    "example": "Invite vendors to propose an ERP implementation."
+  },
+  {
+    "term": "RFQ",
+    "full": "Request for Quotation",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "A request asking suppliers to submit pricing and commercial terms.",
+    "example": "Ask three vendors to quote for steel."
+  },
+  {
+    "term": "RM",
+    "full": "Raw Materials",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Input materials consumed or transformed in production.",
+    "example": "Steel sheets used to make cabinets."
+  },
+  {
+    "term": "RMA",
+    "full": "Return Merchandise Authorization",
+    "category": "Sales, CRM & Commerce",
+    "level": "Intermediate",
+    "definition": "Controlled authorization and tracking of a product return.",
+    "example": "Issue an RMA number for a defective device."
+  },
+  {
+    "term": "ROI",
+    "full": "Return on Investment",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Measure relating net benefit or gain to investment cost over a defined period.",
+    "example": "Compare expected labor savings against implementation cost."
+  },
+  {
+    "term": "ROP",
+    "full": "Reorder Point",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Inventory threshold that triggers replenishment under a specified rule.",
+    "example": "Reorder when inventory position falls to 50 units."
+  },
+  {
+    "term": "Routing",
+    "full": "Production routing",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Sequence of operations and resources required to manufacture a product.",
+    "example": "Cut, drill, paint and assemble a frame."
+  },
+  {
+    "term": "RPA",
+    "full": "Robotic Process Automation",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Intermediate",
+    "definition": "Software automation mimicking repeatable user interactions with applications.",
+    "example": "Copy approved entries between legacy systems without APIs."
+  },
+  {
+    "term": "RPO",
+    "full": "Recovery Point Objective",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Target maximum acceptable data loss measured in time.",
+    "example": "A 15-minute RPO targets recovery to within 15 minutes of a disruption."
+  },
+  {
+    "term": "RTM",
+    "full": "Requirements Traceability Matrix",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Mapping of requirements to design, implementation and verification evidence.",
+    "example": "Link tax requirements to test cases and acceptance results."
+  },
+  {
+    "term": "RTO",
+    "full": "Recovery Time Objective",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Target duration for restoring a service after disruption.",
+    "example": "A four-hour RTO targets restoring ERP within four hours."
+  },
+  {
+    "term": "S&OP",
+    "full": "Sales and Operations Planning",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Cross-functional planning to align aggregate demand, supply and business objectives.",
+    "example": "Sales and production agree on a monthly demand plan."
+  },
+  {
+    "term": "S2C",
+    "full": "Source to Contract",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Process of identifying suppliers, negotiating and establishing contracts.",
+    "example": "Compare competing bids and sign a supply agreement."
+  },
+  {
+    "term": "S2P",
+    "full": "Source to Pay",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Procurement lifecycle including sourcing, contracting, purchasing and payment.",
+    "example": "Run an RFQ, award a contract and pay invoices."
+  },
+  {
+    "term": "SaaS",
+    "full": "Software as a Service",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Beginner",
+    "definition": "Software delivered as a service, typically operated by the provider.",
+    "example": "Subscribe to cloud-hosted ERP rather than managing servers."
+  },
+  {
+    "term": "SAC",
+    "full": "Services Accounting Code",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Classification code for services under the Indian GST framework.",
+    "example": "Assign the appropriate code to consulting services."
+  },
+  {
+    "term": "Safety stock",
+    "full": "Safety stock",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Buffer inventory maintained against demand or supply uncertainty.",
+    "example": "Keep 20 extra units for unexpected orders."
+  },
+  {
+    "term": "Sales commission",
+    "full": "Sales commission",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "Compensation based on qualifying sales or other performance rules.",
+    "example": "Pay a representative 3% on collected sales."
+  },
+  {
+    "term": "SAML",
+    "full": "Security Assertion Markup Language",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Standard for exchanging authentication and authorization assertions between trusted systems.",
+    "example": "Enable enterprise browser SSO to ERP."
+  },
+  {
+    "term": "Sandbox",
+    "full": "Sandbox environment",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Beginner",
+    "definition": "Isolated environment for experimentation or testing without affecting live operations.",
+    "example": "Test new purchase approval rules safely."
+  },
+  {
+    "term": "SCM",
+    "full": "Supply Chain Management",
+    "category": "Supply Chain & Logistics",
+    "level": "Beginner",
+    "definition": "Coordinating sourcing, production, inventory, distribution and associated information flows.",
+    "example": "Plan supply from factory to retailers."
+  },
+  {
+    "term": "Scope",
+    "full": "Project scope",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Defined boundaries of work, deliverables and exclusions.",
+    "example": "Implement finance and inventory, excluding payroll."
+  },
+  {
+    "term": "Scrap",
+    "full": "Production scrap",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Material or output that cannot be used as intended and is discarded or recovered.",
+    "example": "Record damaged metal cuttings as scrap."
+  },
+  {
+    "term": "Semantic layer",
+    "full": "Semantic layer",
+    "category": "Data, Reporting & Analytics",
+    "level": "Advanced",
+    "definition": "Business-friendly definitions and relationships abstracting underlying data structures.",
+    "example": "Define net revenue consistently across reports."
+  },
+  {
+    "term": "Serial number",
+    "full": "Serial number",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Unique identifier for an individual unit.",
+    "example": "Track each laptop for warranty service."
+  },
+  {
+    "term": "SES",
+    "full": "Service Entry Sheet",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "A record confirming services performed against a purchasing arrangement.",
+    "example": "Approve 40 hours of contracted maintenance."
+  },
+  {
+    "term": "SGST",
+    "full": "State Goods and Services Tax",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Indian state GST component generally applicable to intra-state taxable supplies.",
+    "example": "An eligible Maharashtra sale includes SGST and CGST."
+  },
+  {
+    "term": "Single-tenant",
+    "full": "Single-tenant architecture",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Deployment where a defined application instance or resource set serves one tenant.",
+    "example": "Provide a dedicated ERP instance for one organization."
+  },
+  {
+    "term": "SIT",
+    "full": "System Integration Testing",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Testing interactions between systems or integrated components.",
+    "example": "Verify order creation triggers correct stock and accounting updates."
+  },
+  {
+    "term": "SKU",
+    "full": "Stock Keeping Unit",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "A unique internal identifier for a distinct stock item or variant.",
+    "example": "Blue shirts in size M have their own SKU."
+  },
+  {
+    "term": "SLA",
+    "full": "Service Level Agreement",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Agreement specifying service commitments, measurement and applicable remedies or responsibilities.",
+    "example": "Define availability and incident response targets."
+  },
+  {
+    "term": "SO",
+    "full": "Sales Order",
+    "category": "Sales, CRM & Commerce",
+    "level": "Beginner",
+    "definition": "A record of confirmed customer demand and agreed sales terms.",
+    "example": "Reserve inventory after accepting an order."
+  },
+  {
+    "term": "SOAP",
+    "full": "Simple Object Access Protocol",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "XML-based messaging protocol used by some enterprise integrations.",
+    "example": "Send a structured purchase-order service request."
+  },
+  {
+    "term": "SoD",
+    "full": "Segregation of Duties",
+    "category": "Tax, Compliance & Governance",
+    "level": "Advanced",
+    "definition": "Separating incompatible responsibilities to reduce fraud and error risk.",
+    "example": "Prevent one user from creating and independently paying a vendor bill."
+  },
+  {
+    "term": "SOW",
+    "full": "Statement of Work",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Agreement describing project work, deliverables, responsibilities and other terms.",
+    "example": "Specify implementation milestones and acceptance criteria."
+  },
+  {
+    "term": "SOX",
+    "full": "Sarbanes–Oxley Act",
+    "category": "Tax, Compliance & Governance",
+    "level": "Advanced",
+    "definition": "US law establishing requirements for covered companies, including financial reporting controls.",
+    "example": "Document access and change controls relevant to financial reporting."
+  },
+  {
+    "term": "SPC",
+    "full": "Statistical Process Control",
+    "category": "Quality & Asset Management",
+    "level": "Advanced",
+    "definition": "Using statistical methods and control charts to monitor process variation.",
+    "example": "Detect a shift in component diameter before limits are exceeded."
+  },
+  {
+    "term": "Spend analysis",
+    "full": "Spend analysis",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Analyzing purchasing data to identify cost, concentration and sourcing opportunities.",
+    "example": "Group purchases by supplier and commodity."
+  },
+  {
+    "term": "SRM",
+    "full": "Supplier Relationship Management",
+    "category": "Procurement & Supplier Management",
+    "level": "Intermediate",
+    "definition": "Managing supplier performance, risk and commercial relationships.",
+    "example": "Track defect rates and delivery reliability."
+  },
+  {
+    "term": "SRS",
+    "full": "Software Requirements Specification",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Structured specification of software requirements, including functional and quality requirements.",
+    "example": "Specify invoice creation and performance requirements."
+  },
+  {
+    "term": "SSO",
+    "full": "Single Sign-On",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Authentication allowing a user to access multiple applications through a shared sign-in session or identity.",
+    "example": "Sign into ERP using corporate identity."
+  },
+  {
+    "term": "SSOT",
+    "full": "Single Source of Truth",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "An authoritative source for a particular data domain.",
+    "example": "The item master determines the official product code."
+  },
+  {
+    "term": "Standard cost",
+    "full": "Standard costing",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Predetermined item cost used for valuation and variance measurement under applicable policies.",
+    "example": "Set material standard at ₹50 and analyze purchase differences."
+  },
+  {
+    "term": "Stock adjustment",
+    "full": "Stock adjustment",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "An authorized correction to recorded inventory quantity or value.",
+    "example": "Write off two damaged items after approval."
+  },
+  {
+    "term": "Stock ledger",
+    "full": "Stock ledger",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Chronological record of stock movements, quantities and often values.",
+    "example": "Track receipts, transfers and issues for an item."
+  },
+  {
+    "term": "Stockout",
+    "full": "Stockout",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "Insufficient available stock to meet demand.",
+    "example": "An order cannot ship because no units remain."
+  },
+  {
+    "term": "Subledger",
+    "full": "Subledger",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Detailed transaction records supporting general ledger control accounts.",
+    "example": "Customer balances reconcile to the AR control account."
+  },
+  {
+    "term": "Super user",
+    "full": "Super user",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Business user with advanced process knowledge who assists others and supports adoption.",
+    "example": "A finance champion helps colleagues with posting errors."
+  },
+  {
+    "term": "Supplier invoice",
+    "full": "Supplier invoice",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "A supplier's bill for delivered goods or services.",
+    "example": "Record the vendor's invoice against the PO."
+  },
+  {
+    "term": "Supplier onboarding",
+    "full": "Supplier onboarding",
+    "category": "Procurement & Supplier Management",
+    "level": "Beginner",
+    "definition": "Collecting and validating supplier information before approved transactions.",
+    "example": "Verify tax registration and bank details."
+  },
+  {
+    "term": "Supply planning",
+    "full": "Supply planning",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Determining how to meet demand using sourcing, manufacturing and inventory resources.",
+    "example": "Plan purchases and factory runs for forecast sales."
+  },
+  {
+    "term": "System of record",
+    "full": "System of record",
+    "category": "ERP Fundamentals",
+    "level": "Intermediate",
+    "definition": "The designated authoritative system for a particular record or business process.",
+    "example": "ERP is authoritative for posted journal entries."
+  },
+  {
+    "term": "Takt time",
+    "full": "Takt time",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Available production time divided by customer demand over the same period.",
+    "example": "480 minutes for 120 units gives four minutes per unit."
+  },
+  {
+    "term": "Task mining",
+    "full": "Task mining",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Analyzing recorded user interactions to understand repetitive tasks and improvement opportunities, with appropriate privacy safeguards.",
+    "example": "Identify manual copying between approved business applications."
+  },
+  {
+    "term": "TB",
+    "full": "Trial Balance",
+    "category": "Finance & Accounting",
+    "level": "Beginner",
+    "definition": "List of ledger account balances used to check total debits equal total credits.",
+    "example": "Finance checks the TB before closing the month."
+  },
+  {
+    "term": "TCO",
+    "full": "Total Cost of Ownership",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Estimated full cost of acquiring, operating, maintaining and retiring a solution over a defined period.",
+    "example": "Compare five-year licensing, hosting, support and upgrade costs."
+  },
+  {
+    "term": "TCS",
+    "full": "Tax Collected at Source",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Tax collected by specified sellers or other persons on qualifying transactions under applicable rules.",
+    "example": "Record TCS separately where legally required."
+  },
+  {
+    "term": "TDS",
+    "full": "Tax Deducted at Source",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Withholding of tax from specified payments according to applicable Indian rules.",
+    "example": "Deduct applicable tax from a professional fee."
+  },
+  {
+    "term": "Technical debt",
+    "full": "Technical debt",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Intermediate",
+    "definition": "Future work or risk created by expedient technical choices.",
+    "example": "Heavy customizations make future ERP upgrades harder."
+  },
+  {
+    "term": "Timesheet",
+    "full": "Timesheet",
+    "category": "HR, Payroll & Services",
+    "level": "Beginner",
+    "definition": "Record of hours spent on work or projects.",
+    "example": "A consultant records six billable hours."
+  },
+  {
+    "term": "TMS",
+    "full": "Transportation Management System",
+    "category": "Supply Chain & Logistics",
+    "level": "Intermediate",
+    "definition": "Software for planning, executing and monitoring freight movements.",
+    "example": "Consolidate shipments and select a carrier."
+  },
+  {
+    "term": "TO-BE",
+    "full": "Future-state process",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Description of the intended improved business process.",
+    "example": "Define the future automated purchase approval flow."
+  },
+  {
+    "term": "Traceability",
+    "full": "Product traceability",
+    "category": "Quality & Asset Management",
+    "level": "Intermediate",
+    "definition": "Ability to link products to materials, batches, processes and distribution records.",
+    "example": "Identify all customers receiving a recalled lot."
+  },
+  {
+    "term": "Transaction data",
+    "full": "Transaction data",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "Records of individual business events, usually linked to master data.",
+    "example": "A purchase order for 100 units is a transaction."
+  },
+  {
+    "term": "Transfer pricing",
+    "full": "Transfer pricing",
+    "category": "Finance & Accounting",
+    "level": "Advanced",
+    "definition": "Pricing transactions between related entities under applicable tax and accounting rules.",
+    "example": "Set a documented price for services between subsidiaries."
+  },
+  {
+    "term": "Two-tier ERP",
+    "full": "Two-tier ERP",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Advanced",
+    "definition": "Strategy using different ERP solutions or tiers for headquarters and subsidiaries or divisions.",
+    "example": "Corporate finance uses a global ERP while smaller units use another platform."
+  },
+  {
+    "term": "UAT",
+    "full": "User Acceptance Testing",
+    "category": "ERP Implementation & Project Delivery",
+    "level": "Beginner",
+    "definition": "Business-user validation that a solution meets agreed operational needs.",
+    "example": "Finance staff validate invoice posting and month-end close."
+  },
+  {
+    "term": "UOM / UoM",
+    "full": "Unit of Measure",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "A standard unit for recording quantity.",
+    "example": "Buy in cartons and sell in pieces using a conversion factor."
+  },
+  {
+    "term": "UTGST",
+    "full": "Union Territory Goods and Services Tax",
+    "category": "Tax, Compliance & Governance",
+    "level": "Intermediate",
+    "definition": "Indian GST component applicable in specified union territories under relevant rules.",
+    "example": "Apply UTGST where legally applicable to a local supply."
+  },
+  {
+    "term": "Utilization",
+    "full": "Resource utilization",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Ratio of used or billable capacity to a defined available capacity.",
+    "example": "30 billable hours out of 40 available gives 75% billable utilization."
+  },
+  {
+    "term": "Variance analysis",
+    "full": "Variance analysis",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Comparing actuals with standards, budgets or forecasts and investigating differences.",
+    "example": "Explain why material expenses exceeded budget."
+  },
+  {
+    "term": "VAT",
+    "full": "Value Added Tax",
+    "category": "Tax, Compliance & Governance",
+    "level": "Beginner",
+    "definition": "Tax generally levied on value added at stages of supply under local laws.",
+    "example": "Apply applicable VAT to a taxable sale."
+  },
+  {
+    "term": "Vector database",
+    "full": "Vector database",
+    "category": "AI, Automation & Modern ERP",
+    "level": "Advanced",
+    "definition": "Data store optimized for indexing and searching vector representations.",
+    "example": "Retrieve similar supplier dispute documents."
+  },
+  {
+    "term": "VMI",
+    "full": "Vendor Managed Inventory",
+    "category": "Inventory & Warehousing",
+    "level": "Advanced",
+    "definition": "Replenishment arrangement where suppliers manage stock using agreed inventory and demand information.",
+    "example": "A packaging supplier replenishes stock to agreed levels."
+  },
+  {
+    "term": "WAC",
+    "full": "Weighted Average Cost",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Costing method averaging eligible inventory costs over quantities, under a chosen periodic or moving approach.",
+    "example": "Combine ten units at ₹100 with ten at ₹120 for ₹110 average."
+  },
+  {
+    "term": "Warehouse",
+    "full": "Warehouse",
+    "category": "Inventory & Warehousing",
+    "level": "Beginner",
+    "definition": "A physical or logical location for storing and tracking goods.",
+    "example": "Maintain separate stock for Mumbai and Delhi."
+  },
+  {
+    "term": "WBS",
+    "full": "Work Breakdown Structure",
+    "category": "HR, Payroll & Services",
+    "level": "Intermediate",
+    "definition": "Hierarchical decomposition of project deliverables or scope into manageable components.",
+    "example": "Divide an ERP rollout into finance, inventory and training work packages."
+  },
+  {
+    "term": "Webhook",
+    "full": "Webhook",
+    "category": "Architecture, Integration & Cloud",
+    "level": "Intermediate",
+    "definition": "Event-triggered HTTP notification sent to a configured endpoint.",
+    "example": "Notify the shipping service when an order is confirmed."
+  },
+  {
+    "term": "WIP",
+    "full": "Work in Progress",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "Partially completed products and their associated accumulated costs.",
+    "example": "Painted frames awaiting final assembly."
+  },
+  {
+    "term": "WMS",
+    "full": "Warehouse Management System",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "System optimizing warehouse receiving, storage, picking and shipping operations.",
+    "example": "Direct staff to the correct picking bin."
+  },
+  {
+    "term": "WO / MO",
+    "full": "Work Order / Manufacturing Order",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "An instruction authorizing and tracking production or related work.",
+    "example": "Produce 500 finished units this week."
+  },
+  {
+    "term": "Work center",
+    "full": "Work center",
+    "category": "Manufacturing & Production",
+    "level": "Beginner",
+    "definition": "A resource or group of resources where production operations are performed.",
+    "example": "A welding station processes metal frames."
+  },
+  {
+    "term": "Workflow",
+    "full": "Workflow",
+    "category": "ERP Fundamentals",
+    "level": "Beginner",
+    "definition": "A defined sequence of tasks, rules and decisions.",
+    "example": "An invoice over ₹50,000 goes to a finance manager."
+  },
+  {
+    "term": "Working capital",
+    "full": "Working capital",
+    "category": "Finance & Accounting",
+    "level": "Intermediate",
+    "definition": "Current assets minus current liabilities, indicating short-term financial position.",
+    "example": "Inventory and receivables tie up cash while payables provide funding."
+  },
+  {
+    "term": "XYZ analysis",
+    "full": "XYZ inventory analysis",
+    "category": "Inventory & Warehousing",
+    "level": "Intermediate",
+    "definition": "Classifying items by demand variability or predictability under a defined method.",
+    "example": "Treat stable X-demand items differently from irregular Z items."
+  },
+  {
+    "term": "Yield",
+    "full": "Production yield",
+    "category": "Manufacturing & Production",
+    "level": "Intermediate",
+    "definition": "Ratio of usable output to input or expected output, defined for a process.",
+    "example": "95 accepted units from 100 attempted units gives 95% unit yield."
+  }
+]

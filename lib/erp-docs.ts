@@ -29,6 +29,7 @@ export const erpDocGroups: ErpDocGroup[] = [
     links: [
       { label: "ERP modules", href: "/erp/modules" },
       { label: "ERP periodic table", href: "/erp/modules/periodic-table" },
+      { label: "ERP glossary", href: "/erp/glossary" },
     ],
   },
   {

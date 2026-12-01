@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/erp/implementation/erpnext",
     "/erp/modules",
     "/erp/modules/periodic-table",
+    "/erp/glossary",
     "/erp/architecture/reference",
     "/erp/architecture/data-security",
     "/compare",

@@ -3,6 +3,7 @@ export {
   ErpAiLoop,
 } from "./erp-ai-infographics";
 export { ErpEnvironmentArchitecture } from "./erp-environment-architecture";
+export { ErpGlossary } from "./erp-glossary";
 export { ErpModuleExplorer } from "./erp-module-explorer";
 export {
   ErpCoreOverview,
