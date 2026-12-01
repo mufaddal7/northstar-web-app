@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { CompassMark } from "@/components/icons";
 import { backOfficeNav } from "@/lib/back-office/navigation";
 import type { BackOfficeUser } from "@/lib/back-office/rbac";
@@ -18,6 +18,20 @@ export function BackOfficeShell({
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
+
+  useEffect(() => {
+    const refresh = () => {
+      void fetch("/api/back-office/session/refresh", {
+        method: "POST",
+        credentials: "same-origin",
+        cache: "no-store",
+      }).catch((error: unknown) => {
+        console.error("[back-office] Session refresh failed:", error);
+      });
+    };
+    const interval = window.setInterval(refresh, 90_000);
+    return () => window.clearInterval(interval);
+  }, []);
 
   return (
     <div className="min-h-screen bg-surface-muted text-foreground">

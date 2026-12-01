@@ -61,7 +61,7 @@ export default async function BackOfficeResetPasswordPage({
       userId = await consumeBackOfficePasswordResetToken(submittedToken);
       if (!userId) return { error: "This reset link is invalid or has expired." };
     } else {
-      const user = await getCurrentBackOfficeUser();
+      const user = await getCurrentBackOfficeUser(true);
       userId = user?.id;
       currentUserId = user?.id;
       if (!userId) return { error: "Your reset session is no longer valid. Request a new reset link." };

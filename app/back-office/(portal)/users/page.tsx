@@ -23,7 +23,9 @@ export default async function BackOfficeUsersPage() {
     formData: FormData,
   ) {
     "use server";
-    const actor = await requireBackOfficePermission(PERMISSIONS.usersManage);
+    const actor = await requireBackOfficePermission(PERMISSIONS.usersManage, {
+      fresh: true,
+    });
     const name = String(formData.get("name") || "").trim();
     const email = String(formData.get("email") || "").trim().toLowerCase();
     const password = String(formData.get("password") || "");

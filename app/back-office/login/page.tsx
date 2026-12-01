@@ -21,7 +21,7 @@ export default async function BackOfficeLoginPage() {
     try {
       user = await authenticateBackOfficeUser(email, password);
       if (!user) return { error: "Those credentials could not be verified." };
-      await establishBackOfficeSession(user.id);
+      await establishBackOfficeSession(user.id, user);
       await recordBackOfficeAudit(user.id, "session.created");
     } catch (error) {
       console.error("[back-office] Login failed:", error);

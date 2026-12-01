@@ -10,6 +10,9 @@
 - The restricted back office is entered only through `/back-office/login`; do not add a public navigation link to it.
 - Enforce access with the permission registry in `lib/back-office/rbac.ts` and server-side guards on every portal page or API route. Do not rely on hidden UI links as authorization.
 - Back-office sessions must remain HTTP-only, same-site, revocable and server-validated. Passwords must remain salted and hashed with the existing server-side crypto approach.
+- Use the hybrid back-office session model: verify the two-minute HMAC-signed access token for ordinary portal reads, refresh it through `/api/back-office/session/refresh`, and retain the database-backed opaque session as the source of truth.
+- Never authorize state-changing actions from the access token alone. User management, password changes, lead mutations, logout, refresh, and protected API actions must force fresh database session and permission validation.
+- Keep `BACK_OFFICE_JWT_SECRET` in deployment environment variables; never expose tokens, signing secrets, roles, or permissions through `NEXT_PUBLIC_*` variables.
 - Keep RBAC permissions explicit and least-privilege. Add a permission before adding a new protected capability, and audit changes to user access.
 - The back-office lead inbox is the internal view of website inquiries, maturity scans and newsletter subscriptions. Do not introduce a separate leads micro-app or URL unless the product scope explicitly changes.
 
