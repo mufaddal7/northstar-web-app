@@ -116,8 +116,8 @@
     "full": "Amortization",
     "category": "Finance & Accounting",
     "level": "Intermediate",
-    "definition": "Systematic allocation of an intangible asset's depreciable amount over its useful life, or repayment of debt in lending contexts.",
-    "example": "Expense a qualifying software license over its useful life."
+    "definition": "Systematic allocation of an intangible asset's cost over its useful life; in lending, it can also mean scheduled repayment of principal and interest.",
+    "example": "Expense a qualifying software license over its useful life instead of recording the full cost immediately."
   },
   {
     "term": "Anomaly detection",
@@ -164,8 +164,8 @@
     "full": "Acceptance Quality Limit",
     "category": "Quality & Asset Management",
     "level": "Advanced",
-    "definition": "Sampling-plan parameter associated with acceptable process quality levels, not a guarantee about each lot.",
-    "example": "Choose a defined sampling plan for incoming inspection."
+    "definition": "Sampling-plan parameter used to assess whether a production lot meets a defined quality level; it does not guarantee that every item is defect-free.",
+    "example": "Use the agreed AQL sampling plan to accept or reject an incoming lot based on sampled defects."
   },
   {
     "term": "AR",
@@ -204,8 +204,8 @@
     "full": "Available to Promise",
     "category": "Supply Chain & Logistics",
     "level": "Intermediate",
-    "definition": "Quantity or date that can be committed using available and relevant planned supply after considering commitments.",
-    "example": "Promise 50 units next Friday based on receipts and existing orders."
+    "definition": "Quantity or delivery date that can be committed after considering usable stock, existing commitments and relevant planned supply.",
+    "example": "Promise 50 units next Friday after checking on-hand stock, open orders and expected receipts."
   },
   {
     "term": "ATS",
@@ -1068,8 +1068,8 @@
     "full": "Fixed Assets",
     "category": "Finance & Accounting",
     "level": "Beginner",
-    "definition": "Long-lived tangible or intangible assets managed in an asset register.",
-    "example": "Maintain the purchase date and book value of machinery."
+    "definition": "Long-lived assets tracked in an asset register, usually property and equipment; some ERPs also group eligible intangible assets here.",
+    "example": "Track a machine's purchase date, location, depreciation and book value."
   },
   {
     "term": "FEFO",
@@ -2100,8 +2100,8 @@
     "full": "Opening balance",
     "category": "ERP Implementation & Project Delivery",
     "level": "Beginner",
-    "definition": "Starting quantity or monetary balance for a period or migrated system.",
-    "example": "Load outstanding receivables on the cutover date."
+    "definition": "Starting quantity or monetary balance carried into a new accounting period or loaded during a system migration.",
+    "example": "Load outstanding receivables, payables and bank balances on the ERP cutover date."
   },
   {
     "term": "OPEX",
