@@ -629,4 +629,52 @@ export const insightContent: Record<InsightSlug, InsightContent> = {
       "technology-strategy-practical-roadmap",
     ],
   },
+  "amazon-ergo-ai-economics": {
+    opening:
+      "Amazon Ergo challenges the idea that the AI race is only about building the most intelligent model. Its open-weight design, agentic focus and lower advertised inference cost point toward a more important enterprise question: how can organisations make intelligence economical enough to become part of everyday business operations?",
+    sections: [],
+    decisionPrompt:
+      "Which business workflow would become viable if the cost of reliable AI execution fell significantly?",
+    service: {
+      heading: "Turn AI economics into a practical operating advantage",
+      copy:
+        "Northstar helps teams evaluate AI opportunities around real workflows, measurable outcomes, integration boundaries and the governance needed for responsible automation.",
+      label: "Explore AI and automation",
+      href: "/what-we-do/intelligence/ai-automation",
+    },
+    cta: {
+      title: "Make affordable intelligence useful in your business.",
+      copy:
+        "Bring us a workflow where better context, faster execution or lower operating cost could make a measurable difference.",
+      contactLabel: "Discuss an AI opportunity",
+    },
+    faqs: [
+      {
+        question: "What is Amazon Ergo?",
+        answer:
+          "Amazon Ergo is an open-weight agentic reasoning model developed by Amazon Frontier Model Research for software development, enterprise automation and AI agent workflows.",
+      },
+      {
+        question: "Why is Amazon Ergo significant for enterprise AI?",
+        answer:
+          "Its combination of open weights, a large context window, agentic capabilities and lower advertised token pricing could make some enterprise AI workloads more economical, portable and customisable.",
+      },
+      {
+        question: "Should organisations replace their current AI models with Ergo?",
+        answer:
+          "Not automatically. Teams should evaluate the cost and quality of successfully completed tasks, use a multi-model strategy, and apply stronger models or human approval where the workflow is complex or high risk.",
+      },
+    ],
+    sources: [
+      { label: "Official Amazon Ergo announcement", href: "https://www.aboutamazon.com/amazon-ergo" },
+      { label: "Amazon Ergo on AWS", href: "https://aws.amazon.com/products/ergo/" },
+      { label: "AWS Bedrock model card", href: "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html" },
+      { label: "Independent performance benchmarks", href: "https://artificialanalysis.ai/models/amazon-ergo" },
+    ],
+    related: [
+      "ai-automation-enterprise-value",
+      "ai-in-erp-implementation",
+      "technology-strategy-practical-roadmap",
+    ],
+  },
 };

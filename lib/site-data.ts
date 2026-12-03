@@ -729,6 +729,14 @@ export const insightArticles = [
     summary:
       "Understand SAP Business One, Business ByDesign and S/4HANA deployment options. Compare business fit, implementation factors and what to validate before choosing.",
   },
+  {
+    slug: "amazon-ergo-ai-economics",
+    category: "AI & Automation",
+    title: "Amazon Ergo: The Beginning of a New AI Economics",
+    summary:
+      "Amazon Ergo points to a new phase of enterprise AI, where open weights, lower inference costs and agentic workflows make intelligence more accessible and scalable.",
+    publishedAt: "2026-12-03",
+  },
 ] as const;
 
 export function getPillar(slug: string) {

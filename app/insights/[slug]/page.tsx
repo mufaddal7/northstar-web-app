@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArticleToc } from "@/components/articles";
 import { ArrowUpRight } from "@/components/icons";
 import {
   ErpAiAdoptionRoadmap,
   ErpAiLoop,
 } from "@/components/erp";
+import { AmazonErgoArticle } from "@/components/insights";
 import { SapErpPortfolio } from "@/components/erp";
 import { ContactDialog } from "@/components/lead-capture";
 import {
@@ -28,6 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = insightArticles.find((item) => item.slug === slug);
   if (!article) return {};
+  const publishedAt = "publishedAt" in article ? article.publishedAt : undefined;
 
   const metadata = pageMetadata(
     article.title,
@@ -43,6 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${article.title} | Northstar`,
       description: article.summary,
       url: `${SITE_URL}/insights/${article.slug}`,
+      ...(publishedAt ? { publishedTime: publishedAt } : {}),
       images: [
         {
           url: imageUrl,
@@ -65,6 +69,7 @@ export default async function InsightArticlePage({ params }: Props) {
   const { slug } = await params;
   const article = insightArticles.find((item) => item.slug === slug);
   if (!article) notFound();
+  const publishedAt = "publishedAt" in article ? article.publishedAt : undefined;
 
   const content = insightContent[article.slug];
   const relatedArticles = content.related
@@ -76,6 +81,8 @@ export default async function InsightArticlePage({ params }: Props) {
     "@type": "Article",
     headline: article.title,
     description: article.summary,
+    ...(publishedAt ? { datePublished: publishedAt } : {}),
+    articleSection: article.category,
     author: {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
@@ -123,8 +130,12 @@ export default async function InsightArticlePage({ params }: Props) {
       </PageHero>
 
       <Section>
-        <Shell className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-16">
-          <article className="max-w-3xl">
+        <Shell>
+          {article.slug === "amazon-ergo-ai-economics" ? (
+            <AmazonErgoArticle />
+          ) : (
+            <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-16">
+              <article className="max-w-3xl">
             <p className="text-lg leading-8 text-foreground sm:text-xl sm:leading-9">
               {content.opening}
             </p>
@@ -142,7 +153,7 @@ export default async function InsightArticlePage({ params }: Props) {
             ) : null}
             <div className="mt-10 space-y-10">
               {content.sections.map((section, index) => (
-                <section key={section.heading}>
+                <section id={`section-${index + 1}`} key={section.heading}>
                   <Eyebrow>0{index + 1}</Eyebrow>
                   <h2 className="font-display text-2xl leading-tight sm:text-3xl">
                     {section.heading}
@@ -246,20 +257,30 @@ export default async function InsightArticlePage({ params }: Props) {
                 </Link>
               </aside>
             ) : null}
-          </article>
+              </article>
 
-          <aside className="h-fit rounded-sm border border-border bg-surface-muted p-5 sm:p-6 lg:sticky lg:top-28">
-            <Eyebrow>A question to take back</Eyebrow>
-            <p className="font-display text-xl leading-snug">
-              {content.decisionPrompt}
-            </p>
-            <Link
-              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
-              href={content.service.href}
-            >
-              {content.service.label} <ArrowUpRight />
-            </Link>
-          </aside>
+              <aside className="h-fit space-y-8 lg:sticky lg:top-28">
+                <ArticleToc
+                  items={content.sections.map((section, index) => ({
+                    id: `section-${index + 1}`,
+                    label: section.heading,
+                  }))}
+                />
+                <div className="rounded-sm border border-border bg-surface-muted p-5 sm:p-6">
+                  <Eyebrow>A question to take back</Eyebrow>
+                  <p className="font-display text-xl leading-snug">
+                    {content.decisionPrompt}
+                  </p>
+                  <Link
+                    className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-brand-gold hover:underline"
+                    href={content.service.href}
+                  >
+                    {content.service.label} <ArrowUpRight />
+                  </Link>
+                </div>
+              </aside>
+            </div>
+          )}
         </Shell>
       </Section>
 

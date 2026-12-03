@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import { ArticleToc } from "@/components/articles";
 import { ArrowUpRight } from "@/components/icons";
 import { ContactDialog } from "@/components/lead-capture";
 import { Eyebrow, PageHero, Section, Shell } from "@/components/ui";
@@ -166,7 +167,7 @@ export default async function NewsArticlePage({ params }: Props) {
             )}
             <div className="mt-10 space-y-10">
               {story.sections.map((section, index) => (
-                <section key={section.heading}>
+                <section id={`section-${index + 1}`} key={section.heading}>
                   <Eyebrow>0{index + 1}</Eyebrow>
                   <h2 className="font-display text-2xl leading-tight sm:text-3xl">
                     {section.heading}
@@ -315,19 +316,27 @@ export default async function NewsArticlePage({ params }: Props) {
               </ul>
             </section>
           </article>
-          <aside className="h-fit rounded-sm border border-border bg-surface-muted p-5 sm:p-6 lg:sticky lg:top-28">
-            <Eyebrow>Put the brief to work</Eyebrow>
-            <p className="font-display text-xl leading-snug">
-              Talk through your technology priorities and next steps.
-            </p>
-            <ContactDialog
-              className="mt-5 min-h-11"
-              label="Discuss your priorities"
+          <aside className="h-fit space-y-8 lg:sticky lg:top-28">
+            <ArticleToc
+              items={story.sections.map((section, index) => ({
+                id: `section-${index + 1}`,
+                label: section.heading,
+              }))}
             />
-            <p className="mt-4 text-xs leading-5 text-muted">
-              For organization-specific security advice, involve your security,
-              legal and privacy specialists.
-            </p>
+            <div className="rounded-sm border border-border bg-surface-muted p-5 sm:p-6">
+              <Eyebrow>Put the brief to work</Eyebrow>
+              <p className="font-display text-xl leading-snug">
+                Talk through your technology priorities and next steps.
+              </p>
+              <ContactDialog
+                className="mt-5 min-h-11"
+                label="Discuss your priorities"
+              />
+              <p className="mt-4 text-xs leading-5 text-muted">
+                For organization-specific security advice, involve your security,
+                legal and privacy specialists.
+              </p>
+            </div>
           </aside>
         </Shell>
       </Section>
